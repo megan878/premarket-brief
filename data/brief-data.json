@@ -3,79 +3,82 @@
   {
    "id": "SPX",
    "name": "S&P 500",
-   "ts": 1795642326,
-   "prev": 7201.09,
    "q": {
-    "price": 7182.78,
-    "change": -18.31,
-    "pct": -0.25427,
-    "dayLow": 6970.11,
-    "dayHigh": 7199.31,
+    "price": 7297.49,
+    "change": 114.71,
+    "pct": 1.59701,
+    "dayLow": 7211.46,
+    "dayHigh": 7304.1,
     "yearHigh": 7844.52,
     "yearLow": 6316.91,
     "ma50": 7602.527,
     "ma200": 7352.4907
-   }
+   },
+   "ts": 1795813200
   },
   {
    "id": "DJI",
    "name": "Dow Jones",
-   "ts": 1795642337,
-   "prev": 50018.7,
    "q": {
-    "price": 50182.95,
-    "change": 164.25,
-    "pct": 0.32838,
-    "dayLow": 48913.74,
-    "dayHigh": 50395.24,
+    "price": 50774.9,
+    "change": 592.0,
+    "pct": 1.17968,
+    "dayLow": 50398.29,
+    "dayHigh": 50830.19,
     "yearHigh": 54744.33,
     "yearLow": 45057.28,
     "ma50": 51582.12,
     "ma200": 50773.195
-   }
+   },
+   "ts": 1795813200
   },
   {
    "id": "RUT",
    "name": "Russell 2000",
-   "ts": 1795642213,
-   "prev": 2684.942,
    "q": {
-    "price": 2704.061,
-    "change": 19.119,
-    "pct": 0.71208,
-    "dayLow": 2623.78,
-    "dayHigh": 2710.05,
+    "price": 2750.3,
+    "change": 46.24,
+    "pct": 1.71002,
+    "dayLow": 2704.06113,
+    "dayHigh": 2751.42138,
     "yearHigh": 3069.71,
-    "yearLow": 2404.99,
-    "ma50": 2788.0713,
-    "ma200": 2813.406
-   }
+    "yearLow": 2404.9888,
+    "ma50": 2788.07,
+    "ma200": 2813.41
+   },
+   "ts": 1795813200
   },
   {
    "id": "VIX",
    "name": "Volatility",
-   "ts": 1795779946,
-   "prev": 28.29,
    "q": {
-    "price": 25.34,
-    "change": -2.95,
-    "pct": -10.4276,
-    "dayLow": 24.52,
-    "dayHigh": 25.36,
+    "price": 23.59,
+    "change": -0.22,
+    "pct": -0.92398,
+    "dayLow": 23.21,
+    "dayHigh": 23.68,
     "yearHigh": 40.03,
     "yearLow": 13.38,
-    "ma50": 19.2476,
-    "ma200": 18.8151
-   }
+    "ma50": 19.4276,
+    "ma200": 18.8327
+   },
+   "ts": 1796039176,
+   "prev": 23.81
   }
  ],
  "macro": {
-  "date": "2026-11-25",
-  "y10": 4.85,
-  "y10prev": 4.91,
-  "y2": 4.61,
-  "y30": 5.24,
-  "y10path": "5.04% on 19 Nov, 4.92% on 20 Nov, 4.92% on 23 Nov, 4.91% on 24 Nov, 4.85% on 25 Nov",
+  "y10": 4.94,
+  "y10prev": 4.85,
+  "y2": 4.69,
+  "y30": 5.33,
+  "y10path": "4.92% on 20 Nov, 4.92% on 23 Nov, 4.91% on 24 Nov, 4.85% on 25 Nov, 4.94% on 27 Nov",
+  "y10hist": [
+   {"date": "2026-11-20", "y10": 4.92},
+   {"date": "2026-11-23", "y10": 4.92},
+   {"date": "2026-11-24", "y10": 4.91},
+   {"date": "2026-11-25", "y10": 4.85},
+   {"date": "2026-11-27", "y10": 4.94}
+  ],
   "fed": {
    "range": "3.75-4.00%",
    "move": "hold",
@@ -83,114 +86,99 @@
    "vote": "10-2",
    "note": "FOMC held the target range steady; dissenters Lisa Cook and Beth Hammack both wanted a 25bp hike. Chair Warsh called inflation \"elevated\" and said the Fed will cut the number of rate-setting meetings starting 2027. No new decision since (next meeting 9-10 Dec). No FOMC meeting fell in the last 7 days, so this block is carried forward unchanged. The 10Y eased to 4.92% on 20 Nov from 5.04% on 19 Nov, extending the pullback from the 5.15% high on 13 Nov.",
    "sources": [
-    {
-     "t": "InvestingLive",
-     "u": "https://investinglive.com/central-banks/the-full-statement-from-the-october-2026-fomc-rate-decision/"
-    },
-    {
-     "t": "Admiral Markets",
-     "u": "https://admiralmarkets.com/analytics/traders-blog/fomc-october-2026-fed-holds-rates"
-    }
+    {"t": "InvestingLive", "u": "https://investinglive.com/central-banks/the-full-statement-from-the-october-2026-fomc-rate-decision/"},
+    {"t": "Admiral Markets", "u": "https://admiralmarkets.com/analytics/traders-blog/fomc-october-2026-fed-holds-rates"}
    ]
-  },
-  "y10hist": [
-   {
-    "date": "2026-11-19",
-    "y10": 5.04
-   },
-   {
-    "date": "2026-11-20",
-    "y10": 4.92
-   },
-   {
-    "date": "2026-11-23",
-    "y10": 4.92
-   },
-   {
-    "date": "2026-11-24",
-    "y10": 4.91
-   },
-   {
-    "date": "2026-11-25",
-    "y10": 4.85
-   }
-  ]
+  }
  },
- "catalysts": [],
- "bg": {},
+ "catalysts": [
+  {
+   "tk": "DELL",
+   "name": "Dell Technologies",
+   "industry": "Computer Hardware",
+   "sector": "Technology",
+   "ctype": "Earnings beat + raise",
+   "cdate": "24 Nov",
+   "cdateISO": "2026-11-24",
+   "what": "Fiscal Q3 FY27: revenue $54.9B (+103% y/y) vs ~$49.3B consensus; non-GAAP EPS $9.45 vs ~$6.60 est. Record $132.3B AI-server backlog. Raised FY27 guidance: revenue to $202B (from $192B), non-GAAP EPS to $29.68 (from $25.50).",
+   "sources": [
+    {"t": "Dell Technologies Investor Relations", "u": "https://investors.delltechnologies.com/news-events/press-releases/detail/1665/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results"},
+    {"t": "BigGo Finance", "u": "https://finance.biggo.com/news/US_DELL_2026-11-24"}
+   ],
+   "cap": "$201.5B",
+   "px": 316.96,
+   "pct": 6.69898,
+   "topSector": true
+  },
+  {
+   "tk": "BBY",
+   "name": "Best Buy",
+   "industry": "Specialty Retail",
+   "sector": "Consumer Cyclical",
+   "ctype": "Earnings beat + raise",
+   "cdate": "24 Nov",
+   "cdateISO": "2026-11-24",
+   "what": "Q3 FY27: comparable sales +6.1% (strongest in 5 years); adjusted EPS $1.62 vs $1.49 est; revenue $10.24B vs ~$9.88B est. Raised FY27 comp-sales guidance to 3.4-4.0% (from 1.9-3.0%) and adjusted EPS guidance to $6.90-$7.05.",
+   "sources": [
+    {"t": "Best Buy Investor Relations", "u": "https://investors.bestbuy.com/News--Events/news/news-details/2026/Best-Buy-Reports-Third-Quarter-Results/default.aspx"},
+    {"t": "Investing.com", "u": "https://uk.investing.com/news/stock-market-news/earnings-call-transcript-best-buy-beats-q3-2026-estimates-raises-outlook-93CH-5002008"}
+   ],
+   "cap": "$21.8B",
+   "px": 104.18,
+   "pct": 1.55976,
+   "topSector": false
+  }
+ ],
+ "bg": {
+  "DELL": {
+   "cap": "$201.5B",
+   "what": "Dell Technologies designs, manufactures and sells IT infrastructure (servers, storage, networking), PCs and related services, with a fast-growing AI-server backlog."
+  },
+  "BBY": {
+   "cap": "$21.8B",
+   "what": "Best Buy is a US/Canada consumer-electronics retailer selling computing devices, mobile, appliances, gaming and related installation/support services."
+  }
+ },
  "notices": [
-  "US markets were closed Thursday 26 Nov for Thanksgiving; tonight's session (27 Nov) is a Black Friday half day. Last completed session is Wednesday 25 Nov.",
-  "Regime check: as of the 25 Nov close, the S&P 500 (7182.78), Dow (50182.95) and Russell 2000 (2704.06) are all below their own 50-day AND 200-day averages - 6 of the first 8 regime checks fail.",
-  "VIX closed 25 Nov at 28.29, up from 26.36 on 24 Nov - above 20 and above its own 50-day average (19.25), so both VIX checks fail too (8 of 8 original checks now fail). The live quote at the time of this run (25.34, -10.4% vs the 25 Nov close) is a Black Friday pre-market print (27 Nov 11:45 UTC / 06:45 ET), not a close - the tile and regime score use the 25 Nov close (28.29) instead.",
-  "10Y Treasury yield: FMP's treasury-rates feed's latest row is 25 Nov (4.85%), down from 4.91% on 24 Nov and down from 5.04% five sessions ago (19 Nov) - the regime score's 9th check (rates down/flat over 5 sessions) passes, the only one of 9 checks that passes this run.",
-  "QQQ/NDX tile omitted again this run: WebSearch surfaced one dated figure (633.93, -0.65%, 25 Nov, via stockanalysis.com) but a second independent source could not be found to cross-check it, so it was dropped per the two-source rule.",
-  "Catalysts: Palo Alto Networks (PANW) and Target (TGT), both dated 18 Nov, have aged out of the 5-session window (19-25 Nov) and are removed. An extensive WebSearch sweep this run (earnings beats/raises, contract wins, upgrades >15% upside, approvals/launches, index adds) found nothing new that cleared the bar: Nvidia's 17 Nov beat-and-raise is one session outside the window; Deere's 25 Nov Q4 report beat on EPS/revenue but paired it with a cautious FY2027 outlook and shares fell - a negative reaction, not a qualifying beat+raise. No contract win, upgrade or approval in the window reconciled across two independent, dated sources. No catalyst alerts published this run - a valid result, not a failure.",
-  "Sector ranking, industry drill-down and technical picks remain pinned from the 6 Oct interactive scan (now about 8 weeks old) - due for a fresh interactive refresh."
+  "VIX's quote (23.59, read 30 Nov ~19:46 HKT) is a live/pre-open print, not the 27 Nov close — the regime score uses the previous close (23.81) instead; the tile shows both.",
+  "QQQ (NDX proxy) omitted this run: WebSearch returned no reliably dated 30 Nov quote, only stale mid-November closes, so no tile was published rather than guessing.",
+  "Only 2 catalyst alerts qualified (of a usual 3-4): WebSearch coverage of the Thanksgiving-shortened week (23-27 Nov) was thin and date-inconsistent. Several leads could not be confirmed to a dated event in the last 5 sessions with two independent sources and were dropped — see \"considered and rejected\" below, including a search result that initially looked like Nov 2026 NVIDIA news but cross-checked to Nov 2025.",
+  "FMP's SPX/DJI/RUT quote timestamps read as the standard 4pm ET close even though 27 Nov was a scheduled half trading day (1pm ET close); accepted as this session's close under the existing same-session tolerance window."
  ],
  "rejected": [
-  "<b>QQQ/NDX</b> · one dated figure found (633.93, -0.65%, 25 Nov) but no second independent source to cross-check it; omitted this run.",
-  "<b>NVDA</b> · fiscal Q3 2027 beat + raised Q4 guidance, reported 17 Nov - event date is now one session outside the 19-25 Nov catalyst window.",
-  "<b>DE (Deere)</b> · fiscal Q4 2026 report (25 Nov) beat on EPS and revenue but paired it with a cautious FY2027 outlook; shares fell on the print - not a beat+raise reaction, rejected.",
-  "<b>PANW, TGT</b> · 18 Nov events have aged out of the 5-session window (19-25 Nov); dropped (not re-verified, just stale)."
+  "<b>HP Inc (HPQ)</b> · a fiscal Q4 2026 report was expected in this window, but no dated Nov 2026 result could be confirmed via WebSearch — only stale Aug 2026 Q3 coverage surfaced.",
+  "<b>Analog Devices (ADI)</b> · same issue: no confirmed fiscal Q4 2026 report inside the last 5 sessions; results were from early Nov (the 5 Nov selloff) or earlier quarters.",
+  "<b>Medtronic (MDT)</b> · calendar previews placed a report on 24 Nov, but only year-old Q4 FY26 coverage surfaced; a 24 Nov event could not be confirmed.",
+  "<b>Marvell (MRVL)</b> · fiscal Q3 FY26 report expected late Nov/early Dec, but no dated Nov 2026 release was found.",
+  "<b>Workday (WDAY)</b> · reported inside the window, but guidance disappointed and shares fell — sell-the-news, not a catalyst.",
+  "<b>NVIDIA (NVDA)</b> · an Evercore $352 price-target search result initially read as Nov 2026 news; cross-checking a second source dated it to 20 Nov 2025, a full year earlier — dropped."
  ],
  "sections": {
-  "indices": {
-   "asOf": "2026-11-25",
-   "source": "FMP index-quote + index-historical-price-eod-full (^GSPC ^DJI ^RUT ^VIX); VIX quote is a live Black-Friday pre-market print, not the 25 Nov close"
-  },
-  "macro": {
-   "asOf": "2026-11-25",
-   "source": "FMP economics/treasury-rates (latest row 25 Nov)"
-  },
-  "catalysts": {
-   "asOf": "2026-11-25",
-   "source": "WebSearch (earnings/upgrades/contracts/approvals/index-adds) + FMP company/profile-symbol; no candidate cleared the window/source/reaction bar this run"
-  }
+  "indices": {"asOf": "2026-11-27", "source": "FMP indexes/index-quote (VIX read as a live print; previous close used for regime)"},
+  "macro": {"asOf": "2026-11-27", "source": "FMP economics/treasury-rates (latest row 27 Nov)"},
+  "catalysts": {"asOf": "2026-11-27", "source": "WebSearch (dated events, 24 Nov) + FMP company/profile-symbol"}
  },
  "fetchlog": [
-  {
-   "id": "artifact.read.BRIEF",
-   "ok": true,
-   "note": "recovered last published page for carry-forward state"
-  },
-  {
-   "id": "fmp.index.SPX",
-   "ok": true,
-   "note": "7182.78, -0.25% (25 Nov close)"
-  },
-  {
-   "id": "fmp.index.DJI",
-   "ok": true,
-   "note": "50182.95, +0.33% (25 Nov close)"
-  },
-  {
-   "id": "fmp.index.RUT",
-   "ok": true,
-   "note": "2704.06, +0.71% (25 Nov close)"
-  },
-  {
-   "id": "fmp.index.VIX",
-   "ok": true,
-   "note": "live quote 25.34 (27 Nov 11:45 UTC) mismatched the 25 Nov close; pulled eod-full history and used 28.29 (25 Nov close) for the tile/regime instead"
-  },
-  {
-   "id": "websearch.qqq",
-   "ok": false,
-   "note": "one source (stockanalysis.com, 633.93/-0.65%, 25 Nov) found; no 2nd source reconciled - omitted"
-  },
-  {
-   "id": "fmp.economics.treasuryRates",
-   "ok": true,
-   "note": "latest row 25 Nov, y10 4.85%, down from 5.04% five sessions ago"
-  },
-  {
-   "id": "websearch.catalysts",
-   "ok": true,
-   "note": "~10 targeted searches across earnings/contracts/upgrades/approvals/index-adds for the 19-25 Nov window; NVDA (17 Nov) out of window, Deere (25 Nov) rejected as a miss-reaction, nothing else reconciled across 2 sources in-window - 0 new catalysts published"
-  }
+  {"id": "fmp.index.SPX", "ok": true, "note": "27 Nov close"},
+  {"id": "fmp.index.DJI", "ok": true, "note": "27 Nov close"},
+  {"id": "fmp.index.RUT", "ok": true, "note": "27 Nov close"},
+  {"id": "fmp.index.VIX", "ok": true, "note": "live print 30 Nov 11:46 UTC; prev close 23.81 used for regime"},
+  {"id": "fmp.economics.treasury-rates", "ok": true, "note": "latest row 27 Nov"},
+  {"id": "websearch.qqq.quote", "ok": false, "note": "no reliably dated 30 Nov QQQ quote found; tile omitted"},
+  {"id": "websearch.catalyst.dell", "ok": true, "note": "Q3 FY27 beat+raise, 24 Nov, 2 sources"},
+  {"id": "websearch.catalyst.bby", "ok": true, "note": "Q3 FY27 beat+raise, 24 Nov, 2 sources"},
+  {"id": "websearch.catalyst.hpq", "ok": false, "note": "no dated Nov 2026 report found"},
+  {"id": "websearch.catalyst.adi", "ok": false, "note": "no dated Nov 2026 report found"},
+  {"id": "websearch.catalyst.mdt", "ok": false, "note": "24 Nov event not confirmed"},
+  {"id": "websearch.catalyst.mrvl", "ok": false, "note": "no dated Nov 2026 release found"},
+  {"id": "websearch.catalyst.wday", "ok": true, "note": "reported in-window but rejected: sell-the-news"},
+  {"id": "websearch.catalyst.nvda-upgrade", "ok": false, "note": "Evercore $352 target is dated 20 Nov 2025, not 2026; rejected"},
+  {"id": "fmp.profile.DELL", "ok": true, "note": "price/cap for catalyst alert"},
+  {"id": "fmp.profile.BBY", "ok": true, "note": "price/cap for catalyst alert"},
+  {"id": "websearch.fed-decision", "ok": true, "note": "next FOMC meeting 9-10 Dec; no decision in last 7 days, fed block carried forward unchanged"}
  ],
  "meta": {
-  "targetSession": "2026-11-27",
-  "lastSession": "2026-11-25"
+  "targetSession": "2026-11-30",
+  "lastSession": "2026-11-27"
  }
 }
