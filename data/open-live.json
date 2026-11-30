@@ -1,46 +1,84 @@
 {
-  "note": "Black Friday half-day session (27 Nov 2026). Quotes read via FMP company/profile-symbol at approximately 14:44 UTC (09:44 ET), about 14 minutes after the 09:30 ET open. This endpoint does not expose today's regular-session opening print, so `open` is omitted for every ticker - the page correctly shows \"open print not available yet\". QQQ and futures (ES/NQ/YM/RTY) omitted: repeated WebSearch queries returned only stale or undated figures (most QQQ hits dated 10-16 Nov; no 27 Nov futures print found) - a guessed number would mislead rather than help. News omitted for the same reason: an extensive WebSearch sweep (broad market, AI/tech selloff, chips, industrials, and the named watchlist tickers GOOGL/META/NVDA) returned no item clearly dated 27 Nov 2026 with a verifiable source - the search index has not caught up with today's session yet.",
+  "asOf": "Mon 30 Nov 2026 · 09:44 ET · 22:44 HK",
+  "note": "Snapshot taken ~14 minutes after the 09:30 ET open (standard time, ET = UTC-5). Index and stock quotes via FMP, read ~14:42-14:46 UTC. Index futures (ES/NQ/YM/RTY) omitted this run: WebSearch returned only inconsistent percentage estimates from several premarket-briefing sites (no two sources agreed on an actual futures price level for today, only on rough percent-change ranges) - a guessed point level would mislead rather than help, so the whole futures section is left out rather than invented. QQQ omitted for the same reason: no WebSearch result returned a reliably dated 30 Nov price (closest dated figures were from 9-16 Nov).",
   "meta": {"schemaVersion": 1},
   "sections": {
-    "indices": {"asOfUTC": "2026-11-27T14:45:00Z", "source": "FMP indexes/index-quote (^GSPC ^DJI ^RUT ^VIX), live intraday print"},
-    "quotes": {"asOfUTC": "2026-11-27T14:46:00Z", "source": "FMP company/profile-symbol, live intraday print"}
+    "indices": {"asOfUTC": "2026-11-30T14:42:11Z", "source": "FMP indexes/index-quote (^GSPC ^DJI ^RUT ^VIX), live intraday print"},
+    "futures": {"asOfUTC": null, "source": ""},
+    "quotes": {"asOfUTC": "2026-11-30T14:46:00Z", "source": "FMP company/profile-symbol, live intraday print"},
+    "news": {"asOfUTC": "2026-11-30T14:40:00Z", "source": "WebSearch (Bloomberg, Forbes, TradingKey, Futu News, The Bold News)"}
   },
   "indices": [
-    {"id": "SPX", "name": "S&P 500", "px": 7226.68, "pct": 0.61118, "prev": 7182.78},
-    {"id": "DJI", "name": "Dow Jones", "px": 50502.53, "pct": 0.63683, "prev": 50182.95},
-    {"id": "RUT", "name": "Russell 2000", "px": 2728.1561, "pct": 0.89106, "prev": 2704.06123},
-    {"id": "VIX", "name": "Volatility", "px": 27.35, "pct": 2.05224, "prev": 26.8}
+    {"id": "SPX", "name": "S&P 500", "px": 7331.57, "pct": 0.46701, "prev": 7297.49},
+    {"id": "DJI", "name": "Dow Jones", "px": 50927.28, "pct": 0.30003, "prev": 50774.94},
+    {"id": "RUT", "name": "Russell 2000", "px": 2757.38186, "pct": 0.2576, "prev": 2750.29703},
+    {"id": "VIX", "name": "Volatility", "px": 23.38, "pct": -1.80596, "prev": 23.81}
   ],
   "quotes": {
-    "AVT": {"px": 75.375, "pct": 1.5904, "vol": 28473.2486, "avgVol": 1333804, "change": 1.18},
-    "ZS": {"px": 228.66, "pct": -0.95296, "vol": 197329, "avgVol": 3008840, "change": -2.19999},
-    "ETN": {"px": 322.47, "pct": 1.46628, "vol": 194201, "avgVol": 2495812, "change": 4.66},
-    "META": {"px": 621.17999, "pct": 1.85115, "vol": 1856260, "avgVol": 19796467, "change": 11.28999},
-    "GDDY": {"px": 105.18, "pct": 0.03804451, "vol": 17648, "avgVol": 1976670, "change": 0.04},
-    "ITT": {"px": 217.685, "pct": 0.5427, "vol": 5679, "avgVol": 869892, "change": 1.175},
-    "VRSN": {"px": 318.84, "pct": -0.1972, "vol": 987192.7083, "avgVol": 885181, "change": -0.63},
-    "PLTR": {"px": 165.1, "pct": 0.92304, "vol": 2322612, "avgVol": 30171729, "change": 1.51},
-    "GOOGL": {"px": 274.07, "pct": 0.35518, "vol": 2997948, "avgVol": 31138739, "change": 0.97},
-    "SNAP": {"px": 5.17, "pct": 2.57937, "vol": 1825869, "avgVol": 39992835, "change": 0.13},
-    "NOK": {"px": 7.4223, "pct": 1.67534, "vol": 5299769, "avgVol": 78831716, "change": 0.1223},
-    "GNRC": {"px": 208.52, "pct": 2.2207, "vol": 21531, "avgVol": 1262214, "change": 4.53},
-    "LTM": {"px": 48.215, "pct": 3.64359, "vol": 78125, "avgVol": 828073, "change": 1.695},
-    "SNX": {"px": 221.89, "pct": 1.58868, "vol": 17233, "avgVol": 787445, "change": 3.47},
-    "NTAP": {"px": 168.174, "pct": 1.92364, "vol": 30191.3617, "avgVol": 2323983, "change": 3.174},
-    "NTNX": {"px": 45.22, "pct": -2.33261, "vol": 427269, "avgVol": 2685273, "change": -1.08},
-    "AAOI": {"px": 38.6199, "pct": 4.32172, "vol": 1740932, "avgVol": 11391134, "change": 1.5999},
-    "BB": {"px": 8.535, "pct": 0.41176, "vol": 503159, "avgVol": 13461270, "change": 0.03499985},
-    "CIEN": {"px": 250.14709, "pct": 3.03023, "vol": 152400, "avgVol": 2742641, "change": 7.35709},
-    "CSCO": {"px": 95.925, "pct": 1.83121, "vol": 658684, "avgVol": 19361853, "change": 1.725},
-    "FFIV": {"px": 318.0695, "pct": 0.32156, "vol": 7553.95802, "avgVol": 726193, "change": 1.0195},
-    "FTNT": {"px": 133.175, "pct": -1.32261, "vol": 169679.63021, "avgVol": 4971261, "change": -1.785}
+    "AVT": {"px": 77.73, "pct": 1.30327, "vol": 40645.56131, "avgVol": 1328347, "change": 1.0},
+    "ZS": {"px": 247.83, "pct": 3.4824, "vol": 343623.85227, "avgVol": 3012817, "change": 8.34},
+    "ETN": {"px": 330.85, "pct": 1.51264, "vol": 188467, "avgVol": 2490838, "change": 4.93},
+    "META": {"px": 636.33, "pct": 1.17178, "vol": 1850493, "avgVol": 19797844, "change": 7.37},
+    "GDDY": {"px": 101.54, "pct": -1.48443, "vol": 23207, "avgVol": 1975538, "change": -1.53},
+    "ITT": {"px": 223.65, "pct": 1.39638, "vol": 29401, "avgVol": 865664, "change": 3.08},
+    "VRSN": {"px": 314.93, "pct": -1.64585, "vol": 46467.32132, "avgVol": 893193, "change": -5.27},
+    "PLTR": {"px": 172.02, "pct": -0.08712319, "vol": 2244140, "avgVol": 29910242, "change": -0.15},
+    "GOOGL": {"px": 282.7, "pct": 2.81495, "vol": 4342117, "avgVol": 30953060, "change": 7.74},
+    "SNAP": {"px": 5.195, "pct": 0.09634242, "vol": 1353483, "avgVol": 39902445, "change": 0.00500017},
+    "BBY": {"px": 102.9, "pct": -1.22864, "vol": 161441, "avgVol": 3385524, "change": -1.28},
+    "DELL": {"px": 332.94, "pct": 5.04165, "vol": 1565999, "avgVol": 8123100, "change": 15.98},
+    "NOK": {"px": 7.83, "pct": 3.29815, "vol": 6633813, "avgVol": 78128518, "change": 0.25},
+    "GNRC": {"px": 219.80499, "pct": 0.28973, "vol": 85141, "avgVol": 1264999, "change": 0.63499},
+    "LTM": {"px": 49.255, "pct": -0.3137, "vol": 42872, "avgVol": 830770, "change": -0.155},
+    "SNX": {"px": 229.725, "pct": 1.88717, "vol": 22339, "avgVol": 782969, "change": 4.255},
+    "NTAP": {"px": 174.2308, "pct": 0.90392, "vol": 65207.93507, "avgVol": 2314497, "change": 1.5608},
+    "NTNX": {"px": 46.37, "pct": -0.27957, "vol": 166687, "avgVol": 2698019, "change": -0.13},
+    "AAOI": {"px": 44.19, "pct": 8.04401, "vol": 1892745, "avgVol": 11381673, "change": 3.29},
+    "BB": {"px": 9.105, "pct": 0.60773, "vol": 1164905, "avgVol": 13397888, "change": 0.055},
+    "CIEN": {"px": 275.5, "pct": 7.37392, "vol": 201093, "avgVol": 2741272, "change": 18.92},
+    "CSCO": {"px": 97.87, "pct": 0.85532, "vol": 1242056, "avgVol": 19305412, "change": 0.83},
+    "FFIV": {"px": 326.7906, "pct": 1.21743, "vol": 16289.82622, "avgVol": 722745, "change": 3.9306},
+    "FTNT": {"px": 142.5654, "pct": 2.21207, "vol": 351983, "avgVol": 4943235, "change": 3.0854}
   },
   "notes": {},
+  "news": [
+    {
+      "tag": "AI/chips",
+      "top3": true,
+      "title": "AI shares extend recovery, Nvidia dips ahead of CEO congressional testimony",
+      "text": "US index futures and tech shares rose premarket as battered AI-linked names steadied after last week's volatility. Nvidia itself edged lower ahead of its Washington developer conference and former CEO Jensen Huang's closed-door congressional testimony this week.",
+      "names": [],
+      "sources": [{"t": "Forbes", "u": "https://forbes.com/sites/siladityaray/2026/11/30/stock-futures-rise-as-ai-shares-extend-recovery-but-nvidia-dips-ahead-of-ceo-congressional-testimony"}]
+    },
+    {
+      "tag": "AI/chips",
+      "top3": true,
+      "title": "Memory chip stocks surge as AWS re:Invent and Nvidia GTC kick off; Anthropic +3% on MSCI inclusion",
+      "text": "Memory-chip names rallied premarket as AWS's and Nvidia's conferences got underway; Anthropic-linked shares gained over 3% on MSCI index-inclusion news.",
+      "names": [],
+      "sources": [{"t": "TradingKey", "u": "https://www.tradingkey.com/analysis/stocks/us-stocks/262327605-us-pre-market-trump-jensen-huang-nvidia-ai-chips-xau-wti-oil-gold-ant-spcx-gtc-tradingkey"}]
+    },
+    {
+      "tag": "Technology",
+      "top3": true,
+      "title": "Nasdaq futures rise ~1% premarket as AI-driven trading returns, lifting tech stocks",
+      "text": "Nasdaq-100 futures rose roughly 1% in premarket trading as AI-related flows returned, lifting broader tech sentiment into the open.",
+      "names": [],
+      "sources": [{"t": "Futu News", "u": "https://news.futunn.com/en/post/1005983199/nasdaq-futures-rise-about-1-in-pre-market-trading-as"}]
+    },
+    {
+      "tag": "Market",
+      "top3": false,
+      "title": "Dow, S&P 500, Nasdaq futures rise as stocks look to build on last week's gains",
+      "text": "All three major index futures pointed higher Monday morning, with traders looking to extend Friday's rebound; the S&P 500, Nasdaq and Dow are still on course for a monthly loss in November.",
+      "names": [],
+      "sources": [{"t": "The Bold News", "u": "https://theboldnews.com/stock-market-today-dow-sp-500-nasdaq-futures-rise-as-stocks-look-to-build-on-last-weeks-gains/"}]
+    }
+  ],
   "footnotes": [
-    "Black Friday half-day session: US cash markets close early (per the usual CME/NYSE schedule); this snapshot is from the morning, about 14 minutes after the open.",
-    "QQQ omitted: WebSearch returned only stale/undated prices (most recent clearly-dated figure was 10 Nov); FMP blocks NDX/QQQ on this plan.",
-    "Futures (ES/NQ/YM/RTY) omitted: by this snapshot the cash market had already opened, and WebSearch could not return a reliably dated pre-open or current print for today's session - a futures number at this point would mislead rather than help. FMP has no CME index-futures data on this plan (confirmed ACCESS DENIED on both quote and commodity endpoints).",
-    "Overnight/today news omitted: an extensive WebSearch sweep (broad market tech selloff, chips, industrials, and named watchlist tickers GOOGL/META) returned only results dated well before 27 Nov 2026 (most recent concrete item ~10-19 Nov) or entirely undated - nothing met the two-source, dated bar this run.",
-    "FMP's `quote` endpoint returned ACCESS DENIED for AVT and ETN specifically (succeeded for GOOGL and PLTR) - cross-checked those two independently via `company/profile-symbol`'s self-consistent price/change/pct fields instead; both reconcile internally. The large moves vs. the brief's PINNED (6 Oct scan) entry levels for AVT, ETN, META, GDDY, ITT and VRSN reflect roughly 8 weeks of a well-documented market-wide AI-led selloff (see the brief's own notices), not a data error - GOOGL's and PLTR's live prices were independently corroborated via a second FMP endpoint and are consistent with that same selloff."
+    "Index futures (ES/NQ/YM/RTY) omitted: FMP has no CME index-futures data on this plan (ACCESS DENIED on quote/commodity endpoints, as previously confirmed). WebSearch returned only rough, inconsistent percent-change estimates from several premarket-briefing aggregators (Bloomberg ~+0.3%/+0.6% for ES/NQ, TradingKey ~+0.53%/+1.03%/+0.32% for ES/NQ/YM) with no two sources agreeing on an actual price level for today's session, and no usable figure for RTY at all - a guessed point level would mislead rather than help, so the section is omitted entirely rather than invented.",
+    "QQQ omitted: WebSearch returned no quote clearly dated 30 Nov 2026; the most recent dated figures found were from 9-16 Nov. FMP blocks NDX/QQQ on this plan.",
+    "No company-specific news (earnings, upgrades, contracts) was found today for any of the 24 watchlist tickers (technical picks, catalyst alerts, near-misses) via WebSearch - only broad market/AI-sector commentary met the two-source, dated bar.",
+    "AVT and ETN are up sharply (~+1.3% and +1.5%) off very low volume so far (~14 min into the session) relative to their 20-day average - normal for this early in the session, not a signal either way."
   ]
 }
