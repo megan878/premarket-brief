@@ -1,184 +1,308 @@
 {
- "indices": [
-  {
-   "id": "SPX",
-   "name": "S&P 500",
-   "q": {
-    "price": 7297.49,
-    "change": 114.71,
-    "pct": 1.59701,
-    "dayLow": 7211.46,
-    "dayHigh": 7304.1,
-    "yearHigh": 7844.52,
-    "yearLow": 6316.91,
-    "ma50": 7602.527,
-    "ma200": 7352.4907
-   },
-   "ts": 1795813200
-  },
-  {
-   "id": "DJI",
-   "name": "Dow Jones",
-   "q": {
-    "price": 50774.9,
-    "change": 592.0,
-    "pct": 1.17968,
-    "dayLow": 50398.29,
-    "dayHigh": 50830.19,
-    "yearHigh": 54744.33,
-    "yearLow": 45057.28,
-    "ma50": 51582.12,
-    "ma200": 50773.195
-   },
-   "ts": 1795813200
-  },
-  {
-   "id": "RUT",
-   "name": "Russell 2000",
-   "q": {
-    "price": 2750.3,
-    "change": 46.24,
-    "pct": 1.71002,
-    "dayLow": 2704.06113,
-    "dayHigh": 2751.42138,
-    "yearHigh": 3069.71,
-    "yearLow": 2404.9888,
-    "ma50": 2788.07,
-    "ma200": 2813.41
-   },
-   "ts": 1795813200
-  },
-  {
-   "id": "VIX",
-   "name": "Volatility",
-   "q": {
-    "price": 23.59,
-    "change": -0.22,
-    "pct": -0.92398,
-    "dayLow": 23.21,
-    "dayHigh": 23.68,
-    "yearHigh": 40.03,
-    "yearLow": 13.38,
-    "ma50": 19.4276,
-    "ma200": 18.8327
-   },
-   "ts": 1796039176,
-   "prev": 23.81
-  }
- ],
- "macro": {
-  "y10": 4.94,
-  "y10prev": 4.85,
-  "y2": 4.69,
-  "y30": 5.33,
-  "y10path": "4.92% on 20 Nov, 4.92% on 23 Nov, 4.91% on 24 Nov, 4.85% on 25 Nov, 4.94% on 27 Nov",
-  "y10hist": [
-   {"date": "2026-11-20", "y10": 4.92},
-   {"date": "2026-11-23", "y10": 4.92},
-   {"date": "2026-11-24", "y10": 4.91},
-   {"date": "2026-11-25", "y10": 4.85},
-   {"date": "2026-11-27", "y10": 4.94}
+  "indices": [
+    {
+      "id": "SPX",
+      "name": "S&P 500",
+      "q": {
+        "price": 7344.73,
+        "change": 47.24,
+        "pct": 0.64735,
+        "dayLow": 7304.94,
+        "dayHigh": 7372.7,
+        "yearHigh": 7844.52,
+        "yearLow": 6316.91,
+        "ma50": 7589.606,
+        "ma200": 7356.8306
+      },
+      "ts": 1796074890
+    },
+    {
+      "id": "DJI",
+      "name": "Dow Jones",
+      "q": {
+        "price": 50823.73,
+        "change": 48.79,
+        "pct": 0.09609071,
+        "dayLow": 50754.22,
+        "dayHigh": 51073.18,
+        "yearHigh": 54744.33,
+        "yearLow": 45057.28,
+        "ma50": 51544.88,
+        "ma200": 50783.32
+      },
+      "ts": 1796074987
+    },
+    {
+      "id": "RUT",
+      "name": "Russell 2000",
+      "q": {
+        "price": 2751.2593,
+        "change": 0.96227,
+        "pct": 0.03498789,
+        "dayLow": 2738.2656,
+        "dayHigh": 2765.7468,
+        "yearHigh": 3069.71,
+        "yearLow": 2404.99,
+        "ma50": 2783.402,
+        "ma200": 2814.4873
+      },
+      "ts": 1796074211
+    },
+    {
+      "id": "VIX",
+      "name": "Volatility",
+      "q": {
+        "price": 20.32,
+        "change": -1.64,
+        "pct": -7.46812,
+        "dayLow": 20.28,
+        "dayHigh": 21.41,
+        "yearHigh": 40.03,
+        "yearLow": 13.38,
+        "ma50": 19.5694,
+        "ma200": 18.8444
+      },
+      "ts": 1796125606,
+      "prev": 21.96
+    }
   ],
-  "fed": {
-   "range": "3.75-4.00%",
-   "move": "hold",
-   "date": "28 Oct",
-   "vote": "10-2",
-   "note": "FOMC held the target range steady; dissenters Lisa Cook and Beth Hammack both wanted a 25bp hike. Chair Warsh called inflation \"elevated\" and said the Fed will cut the number of rate-setting meetings starting 2027. No new decision since (next meeting 9-10 Dec). No FOMC meeting fell in the last 7 days, so this block is carried forward unchanged. The 10Y eased to 4.92% on 20 Nov from 5.04% on 19 Nov, extending the pullback from the 5.15% high on 13 Nov.",
-   "sources": [
-    {"t": "InvestingLive", "u": "https://investinglive.com/central-banks/the-full-statement-from-the-october-2026-fomc-rate-decision/"},
-    {"t": "Admiral Markets", "u": "https://admiralmarkets.com/analytics/traders-blog/fomc-october-2026-fed-holds-rates"}
-   ]
-  }
- },
- "catalysts": [
-  {
-   "tk": "DELL",
-   "name": "Dell Technologies",
-   "industry": "Computer Hardware",
-   "sector": "Technology",
-   "ctype": "Earnings beat + raise",
-   "cdate": "24 Nov",
-   "cdateISO": "2026-11-24",
-   "what": "Fiscal Q3 FY27: revenue $54.9B (+103% y/y) vs ~$49.3B consensus; non-GAAP EPS $9.45 vs ~$6.60 est. Record $132.3B AI-server backlog. Raised FY27 guidance: revenue to $202B (from $192B), non-GAAP EPS to $29.68 (from $25.50).",
-   "sources": [
-    {"t": "Dell Technologies Investor Relations", "u": "https://investors.delltechnologies.com/news-events/press-releases/detail/1665/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results"},
-    {"t": "BigGo Finance", "u": "https://finance.biggo.com/news/US_DELL_2026-11-24"}
-   ],
-   "cap": "$201.5B",
-   "px": 316.96,
-   "pct": 6.69898,
-   "topSector": true
+  "macro": {
+    "y10": 4.93,
+    "y10prev": 4.94,
+    "y2": 4.74,
+    "y30": 5.31,
+    "y10path": "4.92% on 23 Nov, 4.91% on 24 Nov, 4.85% on 25 Nov, 4.94% on 27 Nov, 4.93% on 30 Nov",
+    "y10hist": [
+      {
+        "date": "2026-11-23",
+        "y10": 4.92
+      },
+      {
+        "date": "2026-11-24",
+        "y10": 4.91
+      },
+      {
+        "date": "2026-11-25",
+        "y10": 4.85
+      },
+      {
+        "date": "2026-11-27",
+        "y10": 4.94
+      },
+      {
+        "date": "2026-11-30",
+        "y10": 4.93
+      }
+    ],
+    "fed": {
+      "range": "3.75-4.00%",
+      "move": "hold",
+      "date": "28 Oct",
+      "vote": "10-2",
+      "note": "FOMC held the target range steady; dissenters Lisa Cook and Beth Hammack both wanted a 25bp hike. Chair Warsh called inflation \"elevated\" and said the Fed will cut the number of rate-setting meetings starting 2027. No new decision since (next meeting 9-10 Dec). No FOMC meeting fell in the last 7 days, so this block is carried forward unchanged. The 10Y eased to 4.93% on 30 Nov from 4.94% on 27 Nov, extending the pullback from the 5.15% high on 13 Nov.",
+      "sources": [
+        {
+          "t": "InvestingLive",
+          "u": "https://investinglive.com/central-banks/the-full-statement-from-the-october-2026-fomc-rate-decision/"
+        },
+        {
+          "t": "Admiral Markets",
+          "u": "https://admiralmarkets.com/analytics/traders-blog/fomc-october-2026-fed-holds-rates"
+        }
+      ]
+    }
   },
-  {
-   "tk": "BBY",
-   "name": "Best Buy",
-   "industry": "Specialty Retail",
-   "sector": "Consumer Cyclical",
-   "ctype": "Earnings beat + raise",
-   "cdate": "24 Nov",
-   "cdateISO": "2026-11-24",
-   "what": "Q3 FY27: comparable sales +6.1% (strongest in 5 years); adjusted EPS $1.62 vs $1.49 est; revenue $10.24B vs ~$9.88B est. Raised FY27 comp-sales guidance to 3.4-4.0% (from 1.9-3.0%) and adjusted EPS guidance to $6.90-$7.05.",
-   "sources": [
-    {"t": "Best Buy Investor Relations", "u": "https://investors.bestbuy.com/News--Events/news/news-details/2026/Best-Buy-Reports-Third-Quarter-Results/default.aspx"},
-    {"t": "Investing.com", "u": "https://uk.investing.com/news/stock-market-news/earnings-call-transcript-best-buy-beats-q3-2026-estimates-raises-outlook-93CH-5002008"}
-   ],
-   "cap": "$21.8B",
-   "px": 104.18,
-   "pct": 1.55976,
-   "topSector": false
-  }
- ],
- "bg": {
-  "DELL": {
-   "cap": "$201.5B",
-   "what": "Dell Technologies designs, manufactures and sells IT infrastructure (servers, storage, networking), PCs and related services, with a fast-growing AI-server backlog."
+  "catalysts": [
+    {
+      "tk": "DELL",
+      "name": "Dell Technologies",
+      "industry": "Computer Hardware",
+      "sector": "Technology",
+      "ctype": "Earnings beat + raise",
+      "cdate": "24 Nov",
+      "cdateISO": "2026-11-24",
+      "what": "Fiscal Q3 FY27: revenue $54.9B (+103% y/y) vs ~$49.3B consensus; non-GAAP EPS $9.45 vs ~$6.60 est. Record $132.3B AI-server backlog. Raised FY27 guidance: revenue to $202B (from $192B), non-GAAP EPS to $29.68 (from $25.50).",
+      "sources": [
+        {
+          "t": "SEC EDGAR (Dell Technologies 8-K, Q3 FY27 exhibit)",
+          "u": "https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000050/exhibit991earnings8kq3fy27.htm"
+        },
+        {
+          "t": "ConstellationR",
+          "u": "https://www.constellationr.com/insights/news/dell-technologies-ups-ai-server-shipment-outlook-amid-strong-q3"
+        }
+      ],
+      "cap": "$208.8B",
+      "px": 328.37,
+      "pct": 3.59982,
+      "topSector": true
+    },
+    {
+      "tk": "BBY",
+      "name": "Best Buy",
+      "industry": "Specialty Retail",
+      "sector": "Consumer Cyclical",
+      "ctype": "Earnings beat + raise",
+      "cdate": "24 Nov",
+      "cdateISO": "2026-11-24",
+      "what": "Q3 FY27: comparable sales +6.1% (strongest in 5 years); adjusted EPS $1.62 vs $1.49 est; revenue $10.24B vs ~$9.88B est. Raised FY27 comp-sales guidance to 3.4-4.0% (from 1.9-3.0%) and adjusted EPS guidance to $6.90-$7.05.",
+      "sources": [
+        {
+          "t": "SEC EDGAR (Best Buy 8-K, Q3 FY27 exhibit)",
+          "u": "https://www.sec.gov/Archives/edgar/data/0000764478/000076447826000045/bby-fy27q3xexx99.htm"
+        },
+        {
+          "t": "Best Buy Investor Relations (Q3 FY27 earnings call transcript)",
+          "u": "https://s204.q4cdn.com/864376893/files/doc_earnings/2026/q3/transcript/BBY-Q3-Transcript.pdf"
+        }
+      ],
+      "cap": "$21.5B",
+      "px": 102.75,
+      "pct": -1.37262,
+      "topSector": false
+    }
+  ],
+  "bg": {
+    "DELL": {
+      "cap": "$208.8B",
+      "what": "Dell Technologies designs, manufactures and sells IT infrastructure (servers, storage, networking), PCs and related services, with a fast-growing AI-server backlog."
+    },
+    "BBY": {
+      "cap": "$21.5B",
+      "what": "Best Buy is a US/Canada consumer-electronics retailer selling computing devices, mobile, appliances, gaming and related installation/support services."
+    }
   },
-  "BBY": {
-   "cap": "$21.8B",
-   "what": "Best Buy is a US/Canada consumer-electronics retailer selling computing devices, mobile, appliances, gaming and related installation/support services."
+  "notices": [
+    "VIX's quote (20.32, read 1 Dec ~19:46 HKT) is a live/pre-open print, not the 30 Nov close — the regime score uses the previous close (21.96) instead; the tile shows both.",
+    "QQQ (NDX proxy) omitted this run: WebSearch returned no reliably dated 30 Nov close — only stale, mutually inconsistent November prints — so no tile was published rather than guessing.",
+    "Only 2 catalyst alerts qualified (of a usual 3-4): both (DELL, BBY) are the same 24 Nov beat-and-raise events as the last run, re-confirmed today against each company's own SEC 8-K exhibit and re-priced with fresh FMP quotes — 24 Nov is the oldest date still inside the 5-session window and both will roll off tomorrow. Several fresh leads (a Goldman Sachs upgrade claim, a Texas Instruments upgrade claim, SanDisk analyst targets that didn't reconcile with FMP's live price, a Dollar Tree report that didn't reconcile across sources) could not be corroborated by a second source this run and were dropped — see \"considered and rejected\" below."
+  ],
+  "rejected": [
+    "<b>Goldman Sachs (GS)</b> · a single-source claim of a 30 Nov UBS upgrade to Buy (target raised to $1,010) could not be corroborated by a second source; other UBS actions on GS found this year were earlier downgrades/retargets, not a 30 Nov upgrade — dropped.",
+    "<b>Texas Instruments (TXN)</b> · a claimed 23 Nov Cantor Fitzgerald upgrade to Overweight is contradicted by multiple other 2026 sources showing Cantor has held TXN at Neutral all year (most recently a $340 target, rating unchanged) — dropped as unreliable.",
+    "<b>SanDisk (SNDK)</b> · WebSearch analyst-target figures ($1,600–$3,000) do not reconcile with FMP's live price (~$90) — the numbers look garbled by the summarizer — dropped.",
+    "<b>Dollar Tree (DLTR)</b> · the SEC 8-K for the quarter ended 31 Oct 2026 gives sales/comp figures but no EPS or guidance change; separate beat-and-raise coverage (EPS $1.21, raised guidance) reconciles to last year's Dec 2025 report, not this window — dropped, date/figures don't reconcile.",
+    "<b>Workday (WDAY)</b> · reported 24 Nov inside the window, but no fresh, date-matched coverage of this cycle's result could be confirmed either way this run — dropped for lack of verification.",
+    "<b>Alphabet (GOOGL)</b> · a Morgan Stanley \"Fresh Money Buy List\" / upgrade claim for 30 Nov could not be confirmed, and GOOGL is already a pinned technical pick — dropped (duplicate + unconfirmed)."
+  ],
+  "sections": {
+    "indices": {
+      "asOf": "2026-11-30",
+      "source": "FMP indexes/index-quote (VIX read as a live print; previous close used for regime)"
+    },
+    "macro": {
+      "asOf": "2026-11-30",
+      "source": "FMP economics/treasury-rates (latest row 30 Nov)"
+    },
+    "catalysts": {
+      "asOf": "2026-11-30",
+      "source": "WebSearch (dated events, 24 Nov) + FMP company/profile-symbol, cross-checked against SEC EDGAR 8-K exhibits"
+    }
+  },
+  "fetchlog": [
+    {
+      "id": "fmp.index.SPX",
+      "ok": true,
+      "note": "30 Nov close"
+    },
+    {
+      "id": "fmp.index.DJI",
+      "ok": true,
+      "note": "30 Nov close"
+    },
+    {
+      "id": "fmp.index.RUT",
+      "ok": true,
+      "note": "30 Nov close"
+    },
+    {
+      "id": "fmp.index.VIX",
+      "ok": true,
+      "note": "live print 1 Dec 11:46 UTC; prev close 21.96 used for regime"
+    },
+    {
+      "id": "fmp.economics.treasury-rates",
+      "ok": true,
+      "note": "latest row 30 Nov"
+    },
+    {
+      "id": "websearch.qqq.quote",
+      "ok": false,
+      "note": "no reliably dated 30 Nov QQQ quote found; tile omitted"
+    },
+    {
+      "id": "websearch.catalyst.dell",
+      "ok": true,
+      "note": "Q3 FY27 beat+raise, 24 Nov, confirmed via SEC 8-K + ConstellationR"
+    },
+    {
+      "id": "websearch.catalyst.bby",
+      "ok": true,
+      "note": "Q3 FY27 beat+raise, 24 Nov, confirmed via SEC 8-K + IR transcript"
+    },
+    {
+      "id": "websearch.catalyst.dltr",
+      "ok": false,
+      "note": "8-K figures don't include EPS/guidance; other coverage reconciles to Dec 2025 report, not this window"
+    },
+    {
+      "id": "websearch.catalyst.wday",
+      "ok": false,
+      "note": "reported in-window but no fresh confirmation of this cycle's result"
+    },
+    {
+      "id": "websearch.catalyst.gs-upgrade",
+      "ok": false,
+      "note": "single-source 30 Nov UBS-upgrade claim not corroborated by a second source"
+    },
+    {
+      "id": "websearch.catalyst.txn-upgrade",
+      "ok": false,
+      "note": "claimed 23 Nov Cantor upgrade contradicted by other 2026 sources (Cantor held Neutral)"
+    },
+    {
+      "id": "websearch.catalyst.sndk-targets",
+      "ok": false,
+      "note": "analyst-target figures don't reconcile with FMP live price; rejected"
+    },
+    {
+      "id": "websearch.catalyst.googl-upgrade",
+      "ok": false,
+      "note": "Morgan Stanley buy-list claim unconfirmed; also a duplicate of pinned pick GOOGL"
+    },
+    {
+      "id": "fmp.profile.DELL",
+      "ok": true,
+      "note": "price/cap refresh for catalyst alert"
+    },
+    {
+      "id": "fmp.profile.BBY",
+      "ok": true,
+      "note": "price/cap refresh for catalyst alert"
+    },
+    {
+      "id": "fmp.profile.SNDK",
+      "ok": true,
+      "note": "price check only, used to reject conflicting analyst-target search data"
+    },
+    {
+      "id": "fmp.profile.GS",
+      "ok": true,
+      "note": "price check only, used in rejecting unconfirmed upgrade claim"
+    },
+    {
+      "id": "fmp.profile.TXN",
+      "ok": true,
+      "note": "price check only, used in rejecting unconfirmed upgrade claim"
+    },
+    {
+      "id": "websearch.fed-decision",
+      "ok": true,
+      "note": "next FOMC meeting 9-10 Dec; no decision in last 7 days, fed block carried forward unchanged"
+    }
+  ],
+  "meta": {
+    "targetSession": "2026-12-01",
+    "lastSession": "2026-11-30"
   }
- },
- "notices": [
-  "VIX's quote (23.59, read 30 Nov ~19:46 HKT) is a live/pre-open print, not the 27 Nov close — the regime score uses the previous close (23.81) instead; the tile shows both.",
-  "QQQ (NDX proxy) omitted this run: WebSearch returned no reliably dated 30 Nov quote, only stale mid-November closes, so no tile was published rather than guessing.",
-  "Only 2 catalyst alerts qualified (of a usual 3-4): WebSearch coverage of the Thanksgiving-shortened week (23-27 Nov) was thin and date-inconsistent. Several leads could not be confirmed to a dated event in the last 5 sessions with two independent sources and were dropped — see \"considered and rejected\" below, including a search result that initially looked like Nov 2026 NVIDIA news but cross-checked to Nov 2025.",
-  "FMP's SPX/DJI/RUT quote timestamps read as the standard 4pm ET close even though 27 Nov was a scheduled half trading day (1pm ET close); accepted as this session's close under the existing same-session tolerance window."
- ],
- "rejected": [
-  "<b>HP Inc (HPQ)</b> · a fiscal Q4 2026 report was expected in this window, but no dated Nov 2026 result could be confirmed via WebSearch — only stale Aug 2026 Q3 coverage surfaced.",
-  "<b>Analog Devices (ADI)</b> · same issue: no confirmed fiscal Q4 2026 report inside the last 5 sessions; results were from early Nov (the 5 Nov selloff) or earlier quarters.",
-  "<b>Medtronic (MDT)</b> · calendar previews placed a report on 24 Nov, but only year-old Q4 FY26 coverage surfaced; a 24 Nov event could not be confirmed.",
-  "<b>Marvell (MRVL)</b> · fiscal Q3 FY26 report expected late Nov/early Dec, but no dated Nov 2026 release was found.",
-  "<b>Workday (WDAY)</b> · reported inside the window, but guidance disappointed and shares fell — sell-the-news, not a catalyst.",
-  "<b>NVIDIA (NVDA)</b> · an Evercore $352 price-target search result initially read as Nov 2026 news; cross-checking a second source dated it to 20 Nov 2025, a full year earlier — dropped."
- ],
- "sections": {
-  "indices": {"asOf": "2026-11-27", "source": "FMP indexes/index-quote (VIX read as a live print; previous close used for regime)"},
-  "macro": {"asOf": "2026-11-27", "source": "FMP economics/treasury-rates (latest row 27 Nov)"},
-  "catalysts": {"asOf": "2026-11-27", "source": "WebSearch (dated events, 24 Nov) + FMP company/profile-symbol"}
- },
- "fetchlog": [
-  {"id": "fmp.index.SPX", "ok": true, "note": "27 Nov close"},
-  {"id": "fmp.index.DJI", "ok": true, "note": "27 Nov close"},
-  {"id": "fmp.index.RUT", "ok": true, "note": "27 Nov close"},
-  {"id": "fmp.index.VIX", "ok": true, "note": "live print 30 Nov 11:46 UTC; prev close 23.81 used for regime"},
-  {"id": "fmp.economics.treasury-rates", "ok": true, "note": "latest row 27 Nov"},
-  {"id": "websearch.qqq.quote", "ok": false, "note": "no reliably dated 30 Nov QQQ quote found; tile omitted"},
-  {"id": "websearch.catalyst.dell", "ok": true, "note": "Q3 FY27 beat+raise, 24 Nov, 2 sources"},
-  {"id": "websearch.catalyst.bby", "ok": true, "note": "Q3 FY27 beat+raise, 24 Nov, 2 sources"},
-  {"id": "websearch.catalyst.hpq", "ok": false, "note": "no dated Nov 2026 report found"},
-  {"id": "websearch.catalyst.adi", "ok": false, "note": "no dated Nov 2026 report found"},
-  {"id": "websearch.catalyst.mdt", "ok": false, "note": "24 Nov event not confirmed"},
-  {"id": "websearch.catalyst.mrvl", "ok": false, "note": "no dated Nov 2026 release found"},
-  {"id": "websearch.catalyst.wday", "ok": true, "note": "reported in-window but rejected: sell-the-news"},
-  {"id": "websearch.catalyst.nvda-upgrade", "ok": false, "note": "Evercore $352 target is dated 20 Nov 2025, not 2026; rejected"},
-  {"id": "fmp.profile.DELL", "ok": true, "note": "price/cap for catalyst alert"},
-  {"id": "fmp.profile.BBY", "ok": true, "note": "price/cap for catalyst alert"},
-  {"id": "websearch.fed-decision", "ok": true, "note": "next FOMC meeting 9-10 Dec; no decision in last 7 days, fed block carried forward unchanged"}
- ],
- "meta": {
-  "targetSession": "2026-11-30",
-  "lastSession": "2026-11-27"
- }
 }
