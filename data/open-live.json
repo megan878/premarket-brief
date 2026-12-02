@@ -1,58 +1,77 @@
 {
-  "asOf": "2026-12-01",
-  "note": "Snapshot taken ~15 minutes after the 09:30 ET open (standard time, ET = UTC-5). Index and stock quotes via FMP, read ~14:42 UTC. Index futures (ES/NQ/YM/RTY) omitted this run: WebSearch returned only rough, mutually inconsistent premarket percentage estimates from several aggregators across different snapshot times (readings for ES ranged from +0.24% to +0.7%, for NQ +0.20% to +0.9%, for YM +0.13% to +0.3%, with no usable figure for RTY at all) and no source gave an actual futures price level for today - a guessed point level would mislead rather than help, so the section is omitted entirely rather than invented.",
+  "asOf": "2026-12-02",
+  "note": "Snapshot read ~12 min before the 09:30 ET open (standard time, ET = UTC-5). Index and stock quotes via FMP, read ~14:48-14:55 UTC. Futures (ES/NQ/YM/RTY) omitted this run: WebSearch returned only rough, mutually inconsistent premarket percentage reads for the Nasdaq/S&P/Dow across different capture times (Nasdaq-100 futures -0.52% to -0.71%, S&P 500 futures -0.28% to roughly flat, Dow futures +0.3% to +0.4%) and no two sources gave the same point level for the same contract at the same time; no usable figure for RTY was found at all after two retries. A guessed point level would mislead rather than help, so the section is omitted entirely rather than invented, same as the prior run.",
   "meta": {"schemaVersion": 1},
   "sections": {
-    "indices": {"asOfUTC": "2026-12-01T14:42:16Z", "source": "FMP indexes/index-quote (^GSPC, ^DJI, ^RUT, ^VIX); QQQ via WebSearch"},
-    "futures": {"asOfUTC": "2026-12-01T14:46:00Z", "source": "omitted - see note"},
-    "quotes": {"asOfUTC": "2026-12-01T14:44:00Z", "source": "FMP company/profile-symbol, per ticker"},
-    "news": {"asOfUTC": "2026-12-01T14:46:00Z", "source": "WebSearch"}
+    "indices": {"asOfUTC": "2026-12-02T14:42:00Z", "source": "FMP indexes/index-quote (SPX, DJI, RUT, VIX); QQQ via WebSearch (approximate)"},
+    "futures": {"asOfUTC": null, "source": "omitted - no reconciled two-source figure for any of ES/NQ/YM/RTY after two retries"},
+    "quotes": {"asOfUTC": "2026-12-02T14:44:00Z", "source": "FMP company/profile-symbol, per ticker in the brief's watch block (technical picks + catalyst-alert tickers + near-misses, 24 names)"},
+    "news": {"asOfUTC": "2026-12-02T14:46:00Z", "source": "WebSearch"}
   },
   "indices": [
-    {"id": "SPX", "name": "S&P 500", "px": 7370.09, "pct": 0.34528, "prev": 7344.73},
-    {"id": "DJI", "name": "Dow Jones", "px": 50880.84, "pct": 0.11237, "prev": 50823.73},
-    {"id": "RUT", "name": "Russell 2000", "px": 2757.70768, "pct": 0.23438, "prev": 2751.25932},
-    {"id": "VIX", "name": "Volatility", "px": 20.66, "pct": -5.91985, "prev": 21.96},
-    {"id": "QQQ", "name": "Nasdaq-100 ETF", "proxyFor": "NDX", "px": 658.15, "pct": 1.1003, "prev": 650.99, "src": "WebSearch (SEC 424B2 filing + stockanalysis.com + Futunn, three sources agree on the 30 Nov close)", "asOfKind": "carried", "asOfNote": "30 Nov close, not live - no reliably dated 1 Dec premarket print found after a retry", "inRegime": false}
+    {"id": "SPX", "name": "S&P 500", "px": 7390.76, "pct": -0.18152, "prev": 7404.2},
+    {"id": "DJI", "name": "Dow Jones", "px": 51199.05, "pct": 0.51775, "prev": 50935.33},
+    {"id": "RUT", "name": "Russell 2000", "px": 2766.25563, "pct": 0.00721, "prev": 2766.05629},
+    {"id": "VIX", "name": "Volatility", "px": 19.56, "pct": 1.55763, "prev": 19.26},
+    {"id": "QQQ", "name": "Nasdaq-100 ETF", "proxyFor": "NDX", "px": 666.5, "pct": -0.52, "prev": 670.01, "src": "WebSearch (24/7 Wall St + Unusual Whales premarket briefs, both dated 2 Dec 2026, agree to within $1 on a ~$666-667 premarket print, -0.5%)", "asOfKind": "live", "asOfNote": "premarket print 2 Dec, not a close", "inRegime": false}
   ],
   "futures": {},
   "quotes": {
-    "AVT": {"px": 78.54, "pct": 1.18526, "vol": 15765.83655, "avgVol": 1328347, "change": 0.92},
-    "ZS": {"px": 262.1, "pct": 0.62966, "vol": 281121.13759, "avgVol": 3050633, "change": 1.64},
-    "ETN": {"px": 340.99, "pct": 3.18647, "vol": 177065, "avgVol": 2490838, "change": 10.53},
-    "META": {"px": 638.79999, "pct": 0.8414, "vol": 1015690, "avgVol": 19797844, "change": 5.32999},
-    "GDDY": {"px": 103.16, "pct": -0.12586, "vol": 38636, "avgVol": 1975538, "change": -0.13},
-    "ITT": {"px": 225.58, "pct": 0.48107, "vol": 22193, "avgVol": 865664, "change": 1.08},
-    "VRSN": {"px": 324.41, "pct": 0.35575, "vol": 21810.51999, "avgVol": 893193, "change": 1.15},
-    "PLTR": {"px": 175.09, "pct": 3.97886, "vol": 2638261, "avgVol": 29910242, "change": 6.7},
-    "GOOGL": {"px": 297.26999, "pct": 0.71486, "vol": 3690599, "avgVol": 30948952, "change": 2.10999},
-    "SNAP": {"px": 5.57, "pct": 4.11215, "vol": 2700866, "avgVol": 39923246, "change": 0.22},
-    "BBY": {"px": 102.62, "pct": -0.12652, "vol": 204946, "avgVol": 3403953, "change": -0.13},
-    "DELL": {"px": 335.92, "pct": 2.28989, "vol": 844007, "avgVol": 8184008, "change": 7.52},
-    "NOK": {"px": 7.955, "pct": 0.5689, "vol": 6610763, "avgVol": 76785017, "change": 0.04499992},
-    "GNRC": {"px": 222.47501, "pct": 1.36459, "vol": 50050, "avgVol": 1270566, "change": 2.99501},
-    "LTM": {"px": 50.22, "pct": 0.60096, "vol": 75157, "avgVol": 836516, "change": 0.3},
-    "SNX": {"px": 230.625, "pct": 0.52524, "vol": 26151, "avgVol": 782969, "change": 1.205},
-    "NTAP": {"px": 169.085, "pct": -0.0679669, "vol": 168349, "avgVol": 2338105, "change": -0.115},
-    "NTNX": {"px": 47.0499, "pct": 0.49103, "vol": 141568, "avgVol": 2756018, "change": 0.2299},
-    "AAOI": {"px": 42.13, "pct": 0.11882, "vol": 1451264, "avgVol": 11443878, "change": 0.05},
-    "BB": {"px": 9.63, "pct": 0.8377, "vol": 880346, "avgVol": 13341285, "change": 0.08000011},
-    "CIEN": {"px": 278.0, "pct": 0.57523, "vol": 159590, "avgVol": 2753861, "change": 1.59},
-    "CSCO": {"px": 99.165, "pct": 1.05472, "vol": 1733083, "avgVol": 19305412, "change": 1.035},
-    "FFIV": {"px": 329.879, "pct": 0.37701, "vol": 15906, "avgVol": 740799, "change": 1.239},
-    "FTNT": {"px": 144.95, "pct": 0.36698, "vol": 251482, "avgVol": 4964344, "change": 0.53}
+    "AVT": {"px": 79.23, "pct": -1.38163, "vol": 11219.08, "avgVol": 1337998, "change": -1.11},
+    "ZS": {"px": 246.7268, "pct": -4.32867, "vol": 156673.16, "avgVol": 3073882, "change": -11.1632},
+    "ETN": {"px": 353.55, "pct": 0.62329, "vol": 113814, "avgVol": 2509314, "change": 2.19},
+    "META": {"px": 650.85, "pct": 0.44447, "vol": 1115427, "avgVol": 19841028, "change": 2.88},
+    "GDDY": {"px": 103.06, "pct": 1.53695, "vol": 110074, "avgVol": 1989288, "change": 1.56},
+    "ITT": {"px": 228.01, "pct": -0.25809, "vol": 11651, "avgVol": 871333, "change": -0.59},
+    "VRSN": {"px": 331.941, "pct": 1.24165, "vol": 16098.61, "avgVol": 906205, "change": 4.071},
+    "PLTR": {"px": 181.61, "pct": 0.58709, "vol": 1875653.6, "avgVol": 29913414, "change": 1.06},
+    "GOOGL": {"px": 294.95999, "pct": -1.67181, "vol": 2332185, "avgVol": 31075887, "change": -5.01501},
+    "SNAP": {"px": 5.875, "pct": -1.09428, "vol": 3538236, "avgVol": 39924595, "change": -0.065},
+    "ANF": {"px": 188.41499, "pct": -1.54413, "vol": 67744, "avgVol": 1502604, "change": -2.95501},
+    "BE": {"px": 218.74, "pct": -3.73207, "vol": 3460743, "avgVol": 16579529, "change": -8.48},
+    "NOK": {"px": 7.9784, "pct": -1.98526, "vol": 6064017, "avgVol": 76136956, "change": -0.1616},
+    "GNRC": {"px": 228.91, "pct": -0.70704, "vol": 45941, "avgVol": 1274521, "change": -1.63},
+    "LTM": {"px": 48.84, "pct": -2.39808, "vol": 63669, "avgVol": 836934, "change": -1.2},
+    "SNX": {"px": 234.63, "pct": -0.89546, "vol": 17185, "avgVol": 786205, "change": -2.12},
+    "NTAP": {"px": 167.985, "pct": -6.54, "vol": 335113, "avgVol": 2362632, "change": -11.755},
+    "NTNX": {"px": 46.54, "pct": -0.99979, "vol": 74134.97, "avgVol": 2765040, "change": -0.47},
+    "AAOI": {"px": 42.33, "pct": -3.35616, "vol": 1350260.4, "avgVol": 11499904, "change": -1.47},
+    "BB": {"px": 9.94, "pct": -0.99602, "vol": 1579548, "avgVol": 13339671, "change": -0.1},
+    "CIEN": {"px": 291.09, "pct": -1.64217, "vol": 65006, "avgVol": 2777439, "change": -4.86},
+    "CSCO": {"px": 100.89, "pct": -0.77695, "vol": 827545, "avgVol": 19571911, "change": -0.79},
+    "FFIV": {"px": 326.26, "pct": -2.10927, "vol": 14541.19, "avgVol": 741407, "change": -7.03},
+    "FTNT": {"px": 142.17523, "pct": -2.28507, "vol": 176237.94, "avgVol": 4977497, "change": -3.32477}
   },
   "notes": {},
   "news": [
-    {"tag": "AI/chips", "top3": true, "title": "Nvidia, AMD, Broadcom rebound as Huang testifies before Congress", "text": "Nvidia rose ~4% premarket (near $159) after closing Monday's session at $152.55, with AMD up ~3% and Broadcom up ~2%. The move follows Jensen Huang's congressional testimony today and a national-security compliance upgrade, even as investor Michael Burry flagged a reported 30-40% drop in AI-chip rental rates over recent weeks.", "names": [], "sources": [{"t": "24/7 Wall St", "u": "https://247wallst.com/investing/2026/12/01/nvidia-rises-4-despite-michael-burrys-warning-on-falling-ai-chip-rental-prices-amd-gains-3-broadcom-advances-2/"}, {"t": "TradingKey", "u": "https://www.tradingkey.com/analysis/stocks/us-stocks/262329466-us-pre-market-trump-jensen-huang-nvidia-ai-chips-xau-wti-oil-gold-ant-mrvl-spcx-gtc-tradingkey"}]},
-    {"tag": "Market", "top3": true, "title": "Futures point higher to open December, Nasdaq leads", "text": "All three major index futures rose premarket, with Nasdaq-100 futures outpacing the S&P 500 and Dow across several snapshots (readings ranged roughly +0.2% to +0.9% depending on capture time) as AI-linked names extended their recovery into December.", "names": [], "sources": [{"t": "TechFlow", "u": "https://www.techflowpost.com/en-US/newsletter/147683/us-premarket-index-futures-rally-nasdaq-0-9-mstr-9"}, {"t": "Seeking Alpha", "u": "https://seekingalpha.com/news/4677752-sp500-nasdaq-dow-jones-outlook-stock-market"}]},
-    {"tag": "Macro", "top3": false, "title": "Nasdaq caps a volatile November with a 1.5% gain, but the month still finished red", "text": "The Nasdaq added 1.5% on 30 Nov as AI, chip and cybersecurity names kept recovering, but the S&P 500, Nasdaq and Dow all still closed November lower - a third straight monthly loss for the S&P. The 10-year yield sits near 4.9%, with the Fed's next decision due 9-10 Dec (per the brief's own macro block).", "names": [], "sources": [{"t": "Yahoo Finance", "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html"}, {"t": "Chartmill", "u": "https://www.chartmill.com/news/WDC/Chartmill-59323-stock-market-today-tech-rebound-tesla-spacex-merger-november-loss-2026-11-30"}]},
-    {"tag": "AI/chips", "top3": true, "title": "Memory-chip names rally as AWS re:Invent, Nvidia GTC open; Anthropic +3% on MSCI inclusion", "text": "Memory-chip stocks rallied premarket as Amazon's AWS re:Invent and Nvidia's GTC developer conferences got underway; Anthropic-linked shares gained over 3% on news of MSCI index inclusion.", "names": [], "sources": [{"t": "TradingKey", "u": "https://www.tradingkey.com/analysis/stocks/us-stocks/262327605-us-pre-market-trump-jensen-huang-nvidia-ai-chips-xau-wti-oil-gold-ant-spcx-gtc-tradingkey"}]}
+    {
+      "tag": "AI/chips",
+      "top3": true,
+      "title": "Nvidia slides, chip rally loses steam after Huang's congressional testimony",
+      "text": "Nvidia fell in premarket trading Wednesday after CEO Jensen Huang testified to Congress on chip export controls; lawmakers said Huang effectively acknowledged some Nvidia chips had been diverted to China, which Huang's side disputes. The dayslong AI-chip rebound is fading as a result, dragging Nasdaq-100 futures with it.",
+      "names": [],
+      "sources": [
+        {"t": "Invezz", "u": "https://invezz.com/ng/news/2026/12/02/nvidia-stock-falls-in-premarket-as-jensen-huang-admits-chip-diversion-to-china/"},
+        {"t": "The Library (markets brief)", "u": "https://thelibraryestate.com/united-states-markets-pre-market-briefing-nasdaq-futures-slip-as-ai-rebound-loses-momentum-dec-2-2026/"}
+      ]
+    },
+    {
+      "tag": "Market/Rates",
+      "top3": false,
+      "title": "Futures mixed, S&P 500 cautious into the open as yields rise",
+      "text": "Dow futures were the firmest leg into Wednesday's open (+0.3-0.4%) while S&P 500 and Nasdaq futures were flat to lower, with the pullback in chip names and a renewed rise in Treasury yields cited as the drag. The S&P 500 closed Tuesday at 7,404.20 (+0.81%).",
+      "names": [],
+      "sources": [
+        {"t": "JournalArta", "u": "https://journalarta.com/en/2026/12/02/sp-500-faces-a-cautious-open-as-futures-slip-and-yields-rise/"},
+        {"t": "24/7 Wall St.", "u": "https://247wallst.com/investing/2026/12/02/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-4/"}
+      ]
+    }
   ],
   "footnotes": [
-    "Index futures (ES/NQ/YM/RTY) omitted: FMP has no CME index-futures data on this plan (ACCESS DENIED on quote/commodity endpoints, as previously confirmed). WebSearch gave only rough, time-inconsistent percentage estimates with no two sources agreeing on a price level for today, and no usable figure for RTY at all - omitted rather than invented, per a retry on both ES/NQ/YM and RTY specifically.",
-    "QQQ: no reliably dated 1 Dec premarket price was found after a retry; the 30 Nov close ($658.15, +1.10% vs the 27 Nov close) is corroborated by three independent sources (an SEC 424B2 filing, stockanalysis.com, Futunn) and used instead, labelled as a close, not a live print.",
-    "No company-specific news (earnings, upgrades, contracts) was found today for any of the 24 watchlist tickers (technical picks, catalyst-alert tickers, near-misses) via WebSearch - only broad market/AI-sector commentary met the two-source, dated bar; items below are sector/macro context, not ticker-specific catalysts.",
-    "A claimed '95% chance of a December Fed rate hike' from a single source (24/7 Wall St) was dropped from the news section - it contradicts the brief's own macro block (Fed on hold, 10Y easing) and could not be corroborated by a second source."
+    "Index futures (ES/NQ/YM/RTY) omitted: no two sources agreed on a point level for the same contract at the same capture time, and no usable RTY figure was found at all after a retry - omitted rather than invented, same as the prior run.",
+    "QQQ: FMP blocks NDX/QQQ on the free plan. WebSearch premarket reads ranged $663-$667 depending on capture time; the two reads dated and timestamped closest together (24/7 Wall St. and Unusual Whales, both 2 Dec premarket briefs) agree to within $1 on ~$666-667, -0.5%, so that pair was used and earlier/later reads from Moomoo and Webull were dropped as not reconciling.",
+    "No company-specific news (earnings, upgrades, contracts) was found today for any of the 24 watchlist tickers (technical picks, catalyst-alert tickers, near-misses) via WebSearch after retries on several of them (GOOGL, ETN/ITT, Bloom Energy follow-up) - only broad market/AI-sector commentary met the two-source, dated bar; the items above are sector/macro context, not ticker-specific catalysts.",
+    "A widely-indexed headline that 'investors mourn Warren Buffett' / 'Warren Buffett dies at age 96' was investigated and dropped: a direct search for an obituary found no corroborating report from any outlet, only September 2026 coverage of Buffett stepping down as Berkshire Hathaway chairman (staying on as chairman emeritus) with no health issue mentioned. Treated as an unverified/garbled search result, not reported.",
+    "Several technical picks (AVT, ZS, PLTR, GOOGL, META, ETN) show large gaps between their pinned entry/stop/target levels and today's live FMP quote - the pinned levels may predate today by more than one session under the hybrid design; see each card's level-check status on the page (the build computes DEAD/IN ZONE/ABOVE ENTRY from the gap, not this routine)."
   ]
 }
