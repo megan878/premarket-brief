@@ -4,79 +4,86 @@
       "id": "SPX",
       "name": "S&P 500",
       "q": {
-        "price": 7344.73,
-        "change": 47.24,
-        "pct": 0.64735,
-        "dayLow": 7304.94,
-        "dayHigh": 7372.7,
+        "price": 7404.2,
+        "change": 59.47,
+        "pct": 0.8097,
+        "dayLow": 7350.23,
+        "dayHigh": 7417.36,
         "yearHigh": 7844.52,
         "yearLow": 6316.91,
         "ma50": 7589.606,
         "ma200": 7356.8306
       },
-      "ts": 1796074890
+      "ts": 1796161835
     },
     {
       "id": "DJI",
       "name": "Dow Jones",
       "q": {
-        "price": 50823.73,
-        "change": 48.79,
-        "pct": 0.09609071,
-        "dayLow": 50754.22,
-        "dayHigh": 51073.18,
+        "price": 50935.33,
+        "change": 111.6,
+        "pct": 0.21958,
+        "dayLow": 50703.33,
+        "dayHigh": 51070.89,
         "yearHigh": 54744.33,
         "yearLow": 45057.28,
         "ma50": 51544.88,
         "ma200": 50783.32
       },
-      "ts": 1796074987
+      "ts": 1796161831
     },
     {
       "id": "RUT",
       "name": "Russell 2000",
       "q": {
-        "price": 2751.2593,
-        "change": 0.96227,
-        "pct": 0.03498789,
-        "dayLow": 2738.2656,
-        "dayHigh": 2765.7468,
+        "price": 2766.0564,
+        "change": 14.7971,
+        "pct": 0.53783,
+        "dayLow": 2740.9678,
+        "dayHigh": 2778.1343,
         "yearHigh": 3069.71,
         "yearLow": 2404.99,
         "ma50": 2783.402,
         "ma200": 2814.4873
       },
-      "ts": 1796074211
+      "ts": 1796160612
     },
     {
       "id": "VIX",
       "name": "Volatility",
       "q": {
-        "price": 20.32,
-        "change": -1.64,
-        "pct": -7.46812,
-        "dayLow": 20.28,
-        "dayHigh": 21.41,
+        "price": 19.55,
+        "change": 0.29,
+        "pct": 1.50571,
+        "dayLow": 19.55,
+        "dayHigh": 19.93,
         "yearHigh": 40.03,
         "yearLow": 13.38,
-        "ma50": 19.5694,
-        "ma200": 18.8444
+        "ma50": 19.6704,
+        "ma200": 18.83955
       },
-      "ts": 1796125606,
-      "prev": 21.96
+      "ts": 1796211946,
+      "prev": 19.26
+    },
+    {
+      "id": "QQQ",
+      "name": "Nasdaq 100 (QQQ)",
+      "proxyFor": "NDX",
+      "q": {
+        "price": 670.01,
+        "change": 11.86,
+        "pct": 1.80
+      },
+      "src": "WebSearch (stockanalysis.com + stocktitan.net agree on the 1 Dec close, $670.01, +1.80%, prev close $658.15) — approximate, search-sourced since FMP/Finviz block NDX/QQQ on the free plan"
     }
   ],
   "macro": {
-    "y10": 4.93,
-    "y10prev": 4.94,
-    "y2": 4.74,
-    "y30": 5.31,
-    "y10path": "4.92% on 23 Nov, 4.91% on 24 Nov, 4.85% on 25 Nov, 4.94% on 27 Nov, 4.93% on 30 Nov",
+    "y10": 5.06,
+    "y10prev": 4.93,
+    "y2": 4.84,
+    "y30": 5.41,
+    "y10path": "4.91% on 24 Nov, 4.85% on 25 Nov, 4.94% on 27 Nov, 4.93% on 30 Nov, 5.06% on 1 Dec",
     "y10hist": [
-      {
-        "date": "2026-11-23",
-        "y10": 4.92
-      },
       {
         "date": "2026-11-24",
         "y10": 4.91
@@ -92,6 +99,10 @@
       {
         "date": "2026-11-30",
         "y10": 4.93
+      },
+      {
+        "date": "2026-12-01",
+        "y10": 5.06
       }
     ],
     "fed": {
@@ -99,7 +110,7 @@
       "move": "hold",
       "date": "28 Oct",
       "vote": "10-2",
-      "note": "FOMC held the target range steady; dissenters Lisa Cook and Beth Hammack both wanted a 25bp hike. Chair Warsh called inflation \"elevated\" and said the Fed will cut the number of rate-setting meetings starting 2027. No new decision since (next meeting 9-10 Dec). No FOMC meeting fell in the last 7 days, so this block is carried forward unchanged. The 10Y eased to 4.93% on 30 Nov from 4.94% on 27 Nov, extending the pullback from the 5.15% high on 13 Nov.",
+      "note": "FOMC held the target range steady; dissenters Lisa Cook and Beth Hammack both wanted a 25bp hike. Chair Warsh called inflation \"elevated\" and said the Fed will cut the number of rate-setting meetings starting 2027. No new decision since — the next meeting is confirmed for 8-9 Dec on the Fed's own calendar. No FOMC meeting fell in the last 7 trading sessions, so this block is carried forward unchanged except for the yield path. The 10Y rose to 5.06% on 1 Dec from 4.93% on 30 Nov, erasing most of the pullback from the 5.15% high on 13 Nov.",
       "sources": [
         {
           "t": "InvestingLive",
@@ -108,201 +119,206 @@
         {
           "t": "Admiral Markets",
           "u": "https://admiralmarkets.com/analytics/traders-blog/fomc-october-2026-fed-holds-rates"
+        },
+        {
+          "t": "Federal Reserve (meeting calendar)",
+          "u": "https://www.federalreserve.gov/newsevents/2026-december.htm"
         }
       ]
     }
   },
   "catalysts": [
     {
-      "tk": "DELL",
-      "name": "Dell Technologies",
-      "industry": "Computer Hardware",
-      "sector": "Technology",
-      "ctype": "Earnings beat + raise",
-      "cdate": "24 Nov",
-      "cdateISO": "2026-11-24",
-      "what": "Fiscal Q3 FY27: revenue $54.9B (+103% y/y) vs ~$49.3B consensus; non-GAAP EPS $9.45 vs ~$6.60 est. Record $132.3B AI-server backlog. Raised FY27 guidance: revenue to $202B (from $192B), non-GAAP EPS to $29.68 (from $25.50).",
-      "sources": [
-        {
-          "t": "SEC EDGAR (Dell Technologies 8-K, Q3 FY27 exhibit)",
-          "u": "https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000050/exhibit991earnings8kq3fy27.htm"
-        },
-        {
-          "t": "ConstellationR",
-          "u": "https://www.constellationr.com/insights/news/dell-technologies-ups-ai-server-shipment-outlook-amid-strong-q3"
-        }
-      ],
-      "cap": "$208.8B",
-      "px": 328.37,
-      "pct": 3.59982,
-      "topSector": true
-    },
-    {
-      "tk": "BBY",
-      "name": "Best Buy",
-      "industry": "Specialty Retail",
+      "tk": "ANF",
+      "name": "Abercrombie & Fitch",
+      "industry": "Apparel - Retail",
       "sector": "Consumer Cyclical",
       "ctype": "Earnings beat + raise",
       "cdate": "24 Nov",
       "cdateISO": "2026-11-24",
-      "what": "Q3 FY27: comparable sales +6.1% (strongest in 5 years); adjusted EPS $1.62 vs $1.49 est; revenue $10.24B vs ~$9.88B est. Raised FY27 comp-sales guidance to 3.4-4.0% (from 1.9-3.0%) and adjusted EPS guidance to $6.90-$7.05.",
+      "what": "Fiscal Q3: EPS $3.82 vs $3.08 est.; revenue $1,435.4M vs $1,369.1M est., +11% y/y — 16th straight quarter of growth (Americas +11%, EMEA +12%, APAC +24%). Operating margin 15.5%, above the company's own outlook. Raised FY guidance to ~6% net-sales growth and diluted EPS of $13.70-$13.90; shares surged on the print toward their best day in three months.",
       "sources": [
         {
-          "t": "SEC EDGAR (Best Buy 8-K, Q3 FY27 exhibit)",
-          "u": "https://www.sec.gov/Archives/edgar/data/0000764478/000076447826000045/bby-fy27q3xexx99.htm"
+          "t": "SEC EDGAR (Abercrombie & Fitch 8-K, Q3 FY2026 exhibit)",
+          "u": "https://www.sec.gov/Archives/edgar/data/0001018840/000101884026000052/q32026pressrelease.htm"
         },
         {
-          "t": "Best Buy Investor Relations (Q3 FY27 earnings call transcript)",
-          "u": "https://s204.q4cdn.com/864376893/files/doc_earnings/2026/q3/transcript/BBY-Q3-Transcript.pdf"
+          "t": "Financial Modeling Prep",
+          "u": "https://financialmodelingprep.com/market-news/abercrombie-fitch-anf-posts-strong-earnings-raises-full-year-outlook"
         }
       ],
-      "cap": "$21.5B",
-      "px": 102.75,
-      "pct": -1.37262,
+      "cap": "$8.1B",
+      "px": 191.36,
+      "pct": 2.81539,
       "topSector": false
+    },
+    {
+      "tk": "BE",
+      "name": "Bloom Energy",
+      "industry": "Electrical Equipment & Parts",
+      "sector": "Industrials",
+      "ctype": "Major contract",
+      "cdate": "1 Dec",
+      "cdateISO": "2026-12-01",
+      "what": "Shares rose 17% intraday on 1 Dec after Bloomberg (citing a Texas air-quality permit filing dated 13 Nov) and Proactive Investors reported SpaceX plans to use 4.3GW of Bloom's fuel-cell capacity to power a ~$24B AI data-center complex at its Starbase, Texas site, supporting a planned Starmind AI/orbital data-center network. This is reported-deal news, not yet a joint press release from either company.",
+      "sources": [
+        {
+          "t": "Financial Modeling Prep (citing Bloomberg + Proactive Investors)",
+          "u": "https://financialmodelingprep.com/market-news/bloom-energy-nyse-be-shares-surge-on-spacex-ai-data-center-plans"
+        },
+        {
+          "t": "The Motley Fool",
+          "u": "https://fool.com/investing/2026/12/01/why-bloom-energy-exploded-higher-today"
+        }
+      ],
+      "cap": "$67.2B",
+      "px": 227.22,
+      "pct": 18.08544,
+      "topSector": true
     }
   ],
   "bg": {
-    "DELL": {
-      "cap": "$208.8B",
-      "what": "Dell Technologies designs, manufactures and sells IT infrastructure (servers, storage, networking), PCs and related services, with a fast-growing AI-server backlog."
+    "ANF": {
+      "cap": "$8.1B",
+      "what": "Abercrombie & Fitch is an omnichannel apparel retailer operating the Abercrombie, abercrombie kids, Hollister and Gilly Hicks brands through stores, wholesale/licensing and e-commerce."
     },
-    "BBY": {
-      "cap": "$21.5B",
-      "what": "Best Buy is a US/Canada consumer-electronics retailer selling computing devices, mobile, appliances, gaming and related installation/support services."
+    "BE": {
+      "cap": "$67.2B",
+      "what": "Bloom Energy designs, manufactures and installs solid-oxide fuel cell systems for on-site electricity generation, increasingly sold into AI data-center and other critical-infrastructure power deals."
     }
   },
   "notices": [
-    "VIX's quote (20.32, read 1 Dec ~19:46 HKT) is a live/pre-open print, not the 30 Nov close — the regime score uses the previous close (21.96) instead; the tile shows both.",
-    "QQQ (NDX proxy) omitted this run: WebSearch returned no reliably dated 30 Nov close — only stale, mutually inconsistent November prints — so no tile was published rather than guessing.",
-    "Only 2 catalyst alerts qualified (of a usual 3-4): both (DELL, BBY) are the same 24 Nov beat-and-raise events as the last run, re-confirmed today against each company's own SEC 8-K exhibit and re-priced with fresh FMP quotes — 24 Nov is the oldest date still inside the 5-session window and both will roll off tomorrow. Several fresh leads (a Goldman Sachs upgrade claim, a Texas Instruments upgrade claim, SanDisk analyst targets that didn't reconcile with FMP's live price, a Dollar Tree report that didn't reconcile across sources) could not be corroborated by a second source this run and were dropped — see \"considered and rejected\" below."
+    "VIX's quote (19.55, read 2 Dec ~11:46 UTC / 19:46 HKT) is a live/pre-open print, not the 1 Dec close — the regime score uses the previous close (19.26) instead; the tile shows both.",
+    "QQQ (NDX proxy): WebSearch found a consistent 1 Dec close of $670.01 (+1.80%), agreed by stockanalysis.com and stocktitan.net, so the tile is published and labelled search-sourced.",
+    "Only 2 catalyst alerts qualified this run (of the usual 3-4): Abercrombie & Fitch (ANF, 24 Nov beat-and-raise) and Bloom Energy (BE, 1 Dec, +17% on reported SpaceX fuel-cell deal). Several other leads were investigated and dropped — see \"considered and rejected\" below, including Dollar Tree, where today's read of the same 8-K conflicts with yesterday's run's explicit non-reconciliation finding.",
+    "No FOMC meeting fell in the last 7 trading sessions (next meeting confirmed 8-9 Dec on the Fed's own calendar) — macro.fed is carried forward unchanged except for the yield path, which was refreshed."
   ],
   "rejected": [
-    "<b>Goldman Sachs (GS)</b> · a single-source claim of a 30 Nov UBS upgrade to Buy (target raised to $1,010) could not be corroborated by a second source; other UBS actions on GS found this year were earlier downgrades/retargets, not a 30 Nov upgrade — dropped.",
-    "<b>Texas Instruments (TXN)</b> · a claimed 23 Nov Cantor Fitzgerald upgrade to Overweight is contradicted by multiple other 2026 sources showing Cantor has held TXN at Neutral all year (most recently a $340 target, rating unchanged) — dropped as unreliable.",
-    "<b>SanDisk (SNDK)</b> · WebSearch analyst-target figures ($1,600–$3,000) do not reconcile with FMP's live price (~$90) — the numbers look garbled by the summarizer — dropped.",
-    "<b>Dollar Tree (DLTR)</b> · the SEC 8-K for the quarter ended 31 Oct 2026 gives sales/comp figures but no EPS or guidance change; separate beat-and-raise coverage (EPS $1.21, raised guidance) reconciles to last year's Dec 2025 report, not this window — dropped, date/figures don't reconcile.",
-    "<b>Workday (WDAY)</b> · reported 24 Nov inside the window, but no fresh, date-matched coverage of this cycle's result could be confirmed either way this run — dropped for lack of verification.",
-    "<b>Alphabet (GOOGL)</b> · a Morgan Stanley \"Fresh Money Buy List\" / upgrade claim for 30 Nov could not be confirmed, and GOOGL is already a pinned technical pick — dropped (duplicate + unconfirmed)."
+    "<b>MongoDB (MDB)</b> · fiscal Q3 (reported 1 Dec) beat estimates and raised full-year guidance, but Financial Modeling Prep's own coverage says shares slipped in late trading despite the beat — sell-the-news, dropped per the hard rule against publishing catalysts the market didn't reward.",
+    "<b>Dollar Tree (DLTR)</b> · today's SEC 8-K read (adjusted EPS $1.16 vs $0.91 est., revenue +6.9% to ~$5.1B, FY adjusted EPS guidance raised to $8.05-$8.25) looks like a clean beat-and-raise, but yesterday's run explicitly found the same 8-K \"gives sales/comp figures but no EPS or guidance change\" and attributed the beat-and-raise story to last year's Dec 2025 report instead. The two reads conflict and WebFetch isn't available to settle it — dropped pending a clean verification next run rather than publishing a number that might be wrong.",
+    "<b>HP Inc (HPQ)</b> · fiscal Q4 (24 Nov) beat EPS/revenue estimates, but guidance for FY27 was explicitly \"conservative\" amid high memory/storage costs, not raised — doesn't meet the beat-and-raise bar, dropped.",
+    "<b>Autodesk (ADSK)</b> · fiscal Q3 (24 Nov) beat EPS/revenue estimates and carries a Loop Capital Buy rating with a $310 target (+25% above the latest price), but that upgrade appears to date to 13 Nov — outside the 5-session catalyst window — and no full-year guidance raise could be confirmed this run. Dropped.",
+    "<b>Workday (WDAY)</b> · reported 24 Nov inside the window, but only pre-earnings preview coverage (acquisitions, estimates) could be found this run — no confirmed actual result either way. Dropped for lack of verification, same as yesterday's run.",
+    "<b>Meta Platforms (META)</b> · a Scotia Bank upgrade with a raised price target (1 Dec) surfaced in FMP market-news, but META is already a pinned technical pick — dropped as a duplicate."
   ],
   "sections": {
     "indices": {
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "source": "FMP indexes/index-quote (VIX read as a live print; previous close used for regime)"
     },
     "macro": {
-      "asOf": "2026-11-30",
-      "source": "FMP economics/treasury-rates (latest row 30 Nov)"
+      "asOf": "2026-12-01",
+      "source": "FMP economics/treasury-rates (latest row 1 Dec)"
     },
     "catalysts": {
-      "asOf": "2026-11-30",
-      "source": "WebSearch (dated events, 24 Nov) + FMP company/profile-symbol, cross-checked against SEC EDGAR 8-K exhibits"
+      "asOf": "2026-12-01",
+      "source": "FMP company/profile-symbol + FMP market-news (fmp-articles), cross-checked against SEC EDGAR 8-K exhibits and named outlets (Bloomberg, Proactive Investors)"
     }
   },
   "fetchlog": [
     {
       "id": "fmp.index.SPX",
       "ok": true,
-      "note": "30 Nov close"
+      "note": "1 Dec close"
     },
     {
       "id": "fmp.index.DJI",
       "ok": true,
-      "note": "30 Nov close"
+      "note": "1 Dec close"
     },
     {
       "id": "fmp.index.RUT",
       "ok": true,
-      "note": "30 Nov close"
+      "note": "1 Dec close"
     },
     {
       "id": "fmp.index.VIX",
       "ok": true,
-      "note": "live print 1 Dec 11:46 UTC; prev close 21.96 used for regime"
+      "note": "live print 2 Dec ~11:46 UTC; prev close 19.26 used for regime"
     },
     {
       "id": "fmp.economics.treasury-rates",
       "ok": true,
-      "note": "latest row 30 Nov"
+      "note": "latest row 1 Dec; y10hist = 24 Nov-1 Dec"
     },
     {
       "id": "websearch.qqq.quote",
-      "ok": false,
-      "note": "no reliably dated 30 Nov QQQ quote found; tile omitted"
+      "ok": true,
+      "note": "670.01 close 1 Dec, +1.80%; stockanalysis.com + stocktitan.net agree"
     },
     {
-      "id": "websearch.catalyst.dell",
+      "id": "fmp.news.fmp-articles",
       "ok": true,
-      "note": "Q3 FY27 beat+raise, 24 Nov, confirmed via SEC 8-K + ConstellationR"
+      "note": "40 recent market-news articles pulled for catalyst screening"
     },
     {
-      "id": "websearch.catalyst.bby",
+      "id": "fmp.company.profile.MDB",
       "ok": true,
-      "note": "Q3 FY27 beat+raise, 24 Nov, confirmed via SEC 8-K + IR transcript"
+      "note": "cap $27.0B; rejected — sell-the-news (shares slipped despite beat+raise)"
+    },
+    {
+      "id": "fmp.company.profile.DLTR",
+      "ok": true,
+      "note": "cap $26.5B; rejected — conflicts with previous run's explicit non-reconciliation finding, see rejected[]"
+    },
+    {
+      "id": "fmp.company.profile.ANF",
+      "ok": true,
+      "note": "cap $8.1B; accepted catalyst"
+    },
+    {
+      "id": "fmp.company.profile.BE",
+      "ok": true,
+      "note": "cap $67.2B; accepted catalyst"
+    },
+    {
+      "id": "fmp.company.profile.ADSK",
+      "ok": true,
+      "note": "cap $51.5B; rejected — upgrade date (13 Nov) outside window, no raise confirmed"
+    },
+    {
+      "id": "websearch.catalyst.mdb",
+      "ok": true,
+      "note": "SEC 8-K (1 Dec) confirms beat+raise but shares slipped — sell-the-news, rejected"
     },
     {
       "id": "websearch.catalyst.dltr",
-      "ok": false,
-      "note": "8-K figures don't include EPS/guidance; other coverage reconciles to Dec 2025 report, not this window"
+      "ok": true,
+      "note": "SEC 8-K + FMP confirm beat+raise but contradicts yesterday's explicit rejection — dropped pending reconciliation"
+    },
+    {
+      "id": "websearch.catalyst.anf",
+      "ok": true,
+      "note": "SEC 8-K + FMP confirm beat+raise and a same-day surge, 24 Nov — accepted"
+    },
+    {
+      "id": "websearch.catalyst.be",
+      "ok": true,
+      "note": "Bloomberg/Proactive Investors (via FMP + Fool.com) confirm SpaceX fuel-cell deal report, 1 Dec — accepted"
+    },
+    {
+      "id": "websearch.catalyst.hpq",
+      "ok": true,
+      "note": "beat confirmed but FY27 guidance explicitly conservative, not raised — rejected"
     },
     {
       "id": "websearch.catalyst.wday",
-      "ok": false,
-      "note": "reported in-window but no fresh confirmation of this cycle's result"
-    },
-    {
-      "id": "websearch.catalyst.gs-upgrade",
-      "ok": false,
-      "note": "single-source 30 Nov UBS-upgrade claim not corroborated by a second source"
-    },
-    {
-      "id": "websearch.catalyst.txn-upgrade",
-      "ok": false,
-      "note": "claimed 23 Nov Cantor upgrade contradicted by other 2026 sources (Cantor held Neutral)"
-    },
-    {
-      "id": "websearch.catalyst.sndk-targets",
-      "ok": false,
-      "note": "analyst-target figures don't reconcile with FMP live price; rejected"
-    },
-    {
-      "id": "websearch.catalyst.googl-upgrade",
-      "ok": false,
-      "note": "Morgan Stanley buy-list claim unconfirmed; also a duplicate of pinned pick GOOGL"
-    },
-    {
-      "id": "fmp.profile.DELL",
       "ok": true,
-      "note": "price/cap refresh for catalyst alert"
+      "note": "pre-earnings preview only, no confirmed actual result — rejected"
     },
     {
-      "id": "fmp.profile.BBY",
+      "id": "websearch.catalyst.adsk",
       "ok": true,
-      "note": "price/cap refresh for catalyst alert"
+      "note": "beat confirmed but upgrade date ambiguous/outside window, no raise confirmed — rejected"
     },
     {
-      "id": "fmp.profile.SNDK",
+      "id": "websearch.fed.fomc-calendar",
       "ok": true,
-      "note": "price check only, used to reject conflicting analyst-target search data"
-    },
-    {
-      "id": "fmp.profile.GS",
-      "ok": true,
-      "note": "price check only, used in rejecting unconfirmed upgrade claim"
-    },
-    {
-      "id": "fmp.profile.TXN",
-      "ok": true,
-      "note": "price check only, used in rejecting unconfirmed upgrade claim"
-    },
-    {
-      "id": "websearch.fed-decision",
-      "ok": true,
-      "note": "next FOMC meeting 9-10 Dec; no decision in last 7 days, fed block carried forward unchanged"
+      "note": "confirms next FOMC 8-9 Dec (federalreserve.gov); no decision in last 7 sessions, fed block carried forward with yields updated"
     }
   ],
   "meta": {
-    "targetSession": "2026-12-01",
-    "lastSession": "2026-11-30"
+    "targetSession": "2026-12-02",
+    "lastSession": "2026-12-01"
   }
 }
