@@ -1,77 +1,110 @@
 {
-  "asOf": "2026-12-02",
-  "note": "Snapshot read ~12 min before the 09:30 ET open (standard time, ET = UTC-5). Index and stock quotes via FMP, read ~14:48-14:55 UTC. Futures (ES/NQ/YM/RTY) omitted this run: WebSearch returned only rough, mutually inconsistent premarket percentage reads for the Nasdaq/S&P/Dow across different capture times (Nasdaq-100 futures -0.52% to -0.71%, S&P 500 futures -0.28% to roughly flat, Dow futures +0.3% to +0.4%) and no two sources gave the same point level for the same contract at the same time; no usable figure for RTY was found at all after two retries. A guessed point level would mislead rather than help, so the section is omitted entirely rather than invented, same as the prior run.",
-  "meta": {"schemaVersion": 1},
+  "asOf": "Thu 03 Dec 2026 · 09:44 ET · 22:44 HK",
+  "note": "Snapshot taken ~14 minutes after the 09:30 ET open (standard time). Index/VIX quotes and all 25 watchlist quotes are live FMP reads at 14:44 UTC, so these are regular-session prices, not premarket. QQQ and ES/NQ/YM/RTY futures are omitted this run: WebSearch returned premarket-era reads from several outlets dated 3 Dec 2026 that did not reconcile with each other (Nasdaq-100/QQQ premarket percentage changes ranged from about -0.07% to -1.20% depending on source and capture time, with no two sources agreeing), and by the time of this snapshot the market had already opened, making those premarket reads stale as well as unreconciled. Per the hard rule against inventing numbers, both sections are left out rather than guessed.",
   "sections": {
-    "indices": {"asOfUTC": "2026-12-02T14:42:00Z", "source": "FMP indexes/index-quote (SPX, DJI, RUT, VIX); QQQ via WebSearch (approximate)"},
-    "futures": {"asOfUTC": null, "source": "omitted - no reconciled two-source figure for any of ES/NQ/YM/RTY after two retries"},
-    "quotes": {"asOfUTC": "2026-12-02T14:44:00Z", "source": "FMP company/profile-symbol, per ticker in the brief's watch block (technical picks + catalyst-alert tickers + near-misses, 24 names)"},
-    "news": {"asOfUTC": "2026-12-02T14:46:00Z", "source": "WebSearch"}
+    "indices": {"asOfUTC": "2026-12-03T14:44:00Z", "source": "FMP indexes/index-quote (SPX, DJI, RUT, VIX); QQQ omitted - no reconciling source"},
+    "quotes": {"asOfUTC": "2026-12-03T14:44:00Z", "source": "FMP company/profile-symbol, per ticker in the brief's watch block (technical picks + catalyst-alert tickers + near-misses, 25 names)"},
+    "news": {"asOfUTC": "2026-12-03T14:47:00Z", "source": "WebSearch"}
   },
   "indices": [
-    {"id": "SPX", "name": "S&P 500", "px": 7390.76, "pct": -0.18152, "prev": 7404.2},
-    {"id": "DJI", "name": "Dow Jones", "px": 51199.05, "pct": 0.51775, "prev": 50935.33},
-    {"id": "RUT", "name": "Russell 2000", "px": 2766.25563, "pct": 0.00721, "prev": 2766.05629},
-    {"id": "VIX", "name": "Volatility", "px": 19.56, "pct": 1.55763, "prev": 19.26},
-    {"id": "QQQ", "name": "Nasdaq-100 ETF", "proxyFor": "NDX", "px": 666.5, "pct": -0.52, "prev": 670.01, "src": "WebSearch (24/7 Wall St + Unusual Whales premarket briefs, both dated 2 Dec 2026, agree to within $1 on a ~$666-667 premarket print, -0.5%)", "asOfKind": "live", "asOfNote": "premarket print 2 Dec, not a close", "inRegime": false}
+    {"id": "SPX", "name": "S&P 500", "px": 7366.93, "pct": -0.46384, "prev": 7401.26},
+    {"id": "DJI", "name": "Dow Jones", "px": 50879.65, "pct": -0.73681, "prev": 51257.32},
+    {"id": "RUT", "name": "Russell 2000", "px": 2753.7763, "pct": -0.98742, "prev": 2781.2388},
+    {"id": "VIX", "name": "Volatility", "px": 19.45, "pct": 5.82155, "prev": 18.38}
   ],
-  "futures": {},
   "quotes": {
-    "AVT": {"px": 79.23, "pct": -1.38163, "vol": 11219.08, "avgVol": 1337998, "change": -1.11},
-    "ZS": {"px": 246.7268, "pct": -4.32867, "vol": 156673.16, "avgVol": 3073882, "change": -11.1632},
-    "ETN": {"px": 353.55, "pct": 0.62329, "vol": 113814, "avgVol": 2509314, "change": 2.19},
-    "META": {"px": 650.85, "pct": 0.44447, "vol": 1115427, "avgVol": 19841028, "change": 2.88},
-    "GDDY": {"px": 103.06, "pct": 1.53695, "vol": 110074, "avgVol": 1989288, "change": 1.56},
-    "ITT": {"px": 228.01, "pct": -0.25809, "vol": 11651, "avgVol": 871333, "change": -0.59},
-    "VRSN": {"px": 331.941, "pct": 1.24165, "vol": 16098.61, "avgVol": 906205, "change": 4.071},
-    "PLTR": {"px": 181.61, "pct": 0.58709, "vol": 1875653.6, "avgVol": 29913414, "change": 1.06},
-    "GOOGL": {"px": 294.95999, "pct": -1.67181, "vol": 2332185, "avgVol": 31075887, "change": -5.01501},
-    "SNAP": {"px": 5.875, "pct": -1.09428, "vol": 3538236, "avgVol": 39924595, "change": -0.065},
-    "ANF": {"px": 188.41499, "pct": -1.54413, "vol": 67744, "avgVol": 1502604, "change": -2.95501},
-    "BE": {"px": 218.74, "pct": -3.73207, "vol": 3460743, "avgVol": 16579529, "change": -8.48},
-    "NOK": {"px": 7.9784, "pct": -1.98526, "vol": 6064017, "avgVol": 76136956, "change": -0.1616},
-    "GNRC": {"px": 228.91, "pct": -0.70704, "vol": 45941, "avgVol": 1274521, "change": -1.63},
-    "LTM": {"px": 48.84, "pct": -2.39808, "vol": 63669, "avgVol": 836934, "change": -1.2},
-    "SNX": {"px": 234.63, "pct": -0.89546, "vol": 17185, "avgVol": 786205, "change": -2.12},
-    "NTAP": {"px": 167.985, "pct": -6.54, "vol": 335113, "avgVol": 2362632, "change": -11.755},
-    "NTNX": {"px": 46.54, "pct": -0.99979, "vol": 74134.97, "avgVol": 2765040, "change": -0.47},
-    "AAOI": {"px": 42.33, "pct": -3.35616, "vol": 1350260.4, "avgVol": 11499904, "change": -1.47},
-    "BB": {"px": 9.94, "pct": -0.99602, "vol": 1579548, "avgVol": 13339671, "change": -0.1},
-    "CIEN": {"px": 291.09, "pct": -1.64217, "vol": 65006, "avgVol": 2777439, "change": -4.86},
-    "CSCO": {"px": 100.89, "pct": -0.77695, "vol": 827545, "avgVol": 19571911, "change": -0.79},
-    "FFIV": {"px": 326.26, "pct": -2.10927, "vol": 14541.19, "avgVol": 741407, "change": -7.03},
-    "FTNT": {"px": 142.17523, "pct": -2.28507, "vol": 176237.94, "avgVol": 4977497, "change": -3.32477}
+    "AVT": {"px": 78.6, "pct": 0.6402, "vol": 20577.39667, "avgVol": 1342215, "change": 0.5},
+    "ZS": {"px": 299.47, "pct": 13.03314, "vol": 1275150, "avgVol": 3088644, "change": 34.53},
+    "ETN": {"px": 356.38501, "pct": 1.21411, "vol": 71132, "avgVol": 2526575, "change": 4.27501},
+    "META": {"px": 634.1, "pct": -1.88767, "vol": 871259, "avgVol": 19878969, "change": -12.2},
+    "GDDY": {"px": 99.82, "pct": -3.36883, "vol": 139706, "avgVol": 1993791, "change": -3.48},
+    "ITT": {"px": 230.16, "pct": 0.27447, "vol": 8245, "avgVol": 883832, "change": 0.63},
+    "VRSN": {"px": 331.794, "pct": -0.68129, "vol": 12947.11676, "avgVol": 900822, "change": -2.276},
+    "PLTR": {"px": 183.015, "pct": -0.44876, "vol": 1490979, "avgVol": 29980290, "change": -0.825},
+    "GOOGL": {"px": 290.6375, "pct": -0.34033, "vol": 2779621.8453, "avgVol": 31155765, "change": -0.9925},
+    "SNAP": {"px": 5.57, "pct": -3.96552, "vol": 1902334, "avgVol": 40226145, "change": -0.23},
+    "BE": {"px": 229.48, "pct": 1.63426, "vol": 2251019, "avgVol": 16864620, "change": 3.69},
+    "PSX": {"px": 252.63, "pct": -0.06329364, "vol": 59274, "avgVol": 3023735, "change": -0.16},
+    "SN": {"px": 253.49, "pct": -0.9998, "vol": 74435, "avgVol": 1853529, "change": -2.56},
+    "NOK": {"px": 8.14, "pct": 2.00501, "vol": 5198760, "avgVol": 75555602, "change": 0.16},
+    "GNRC": {"px": 232.24001, "pct": 1.00026, "vol": 23050, "avgVol": 1268370, "change": 2.30001},
+    "LTM": {"px": 49.0, "pct": -0.08156607, "vol": 17158, "avgVol": 835948, "change": -0.04},
+    "SNX": {"px": 238.245, "pct": 0.88715, "vol": 6175, "avgVol": 783071, "change": 2.095},
+    "NTAP": {"px": 170.68, "pct": 1.8681, "vol": 154664, "avgVol": 2385531, "change": 3.13},
+    "NTNX": {"px": 47.142, "pct": 0.49456, "vol": 100350.3509, "avgVol": 2772937, "change": 0.232},
+    "AAOI": {"px": 43.91, "pct": 2.11628, "vol": 1069823, "avgVol": 11534355, "change": 0.91},
+    "BB": {"px": 10.89, "pct": 2.44591, "vol": 4617023, "avgVol": 13343842, "change": 0.26},
+    "CIEN": {"px": 298.13, "pct": 2.33061, "vol": 163207, "avgVol": 2782725, "change": 6.79},
+    "CSCO": {"px": 108.02, "pct": 6.48659, "vol": 5356983, "avgVol": 19638462, "change": 6.58},
+    "FFIV": {"px": 382.1192, "pct": 15.1933, "vol": 388897, "avgVol": 729004, "change": 50.3992},
+    "FTNT": {"px": 164.97, "pct": 11.58685, "vol": 1267694, "avgVol": 4971854, "change": 17.13}
   },
-  "notes": {},
+  "notes": {
+    "ZS": "Not a technical breakout - Zscaler agreed to be acquired by CrowdStrike in an all-stock deal (~$43.9B, 1.135 CRWD shares per ZS share, announced 23 Nov) and is trading on deal terms, far above its pinned pivot/entry/target. Treat the pinned levels as moot for this name.",
+    "GOOGL": "Still well below its pinned pivot/entry - extending a weeks-long slide tied to investor worry about hyperscaler AI-capex spending after Alphabet raised 2026 capex guidance to $195-205B; no single new dated catalyst today, the overhang is the carryover story.",
+    "FTNT": "Sharp move today alongside CSCO/FFIV/CIEN (all network-security names); one outlet (StockTitan, single-sourced, not cross-checked) ties the group's strength to a fresh NSA post-quantum-encryption advisory - flagged as unverified cause, the price move itself is a live FMP read.",
+    "FFIV": "See FTNT note - part of the same network-security group move; cause unverified against a second source.",
+    "CSCO": "See FTNT note - part of the same network-security group move; cause unverified against a second source."
+  },
   "news": [
     {
       "tag": "AI/chips",
       "top3": true,
-      "title": "Nvidia slides, chip rally loses steam after Huang's congressional testimony",
-      "text": "Nvidia fell in premarket trading Wednesday after CEO Jensen Huang testified to Congress on chip export controls; lawmakers said Huang effectively acknowledged some Nvidia chips had been diverted to China, which Huang's side disputes. The dayslong AI-chip rebound is fading as a result, dragging Nasdaq-100 futures with it.",
+      "title": "Nvidia CEO Jensen Huang testifies before the Senate Banking Committee today on chip exports to China",
+      "text": "Huang's public testimony was scheduled for Thursday 3 Dec after closed-door House sessions earlier this week, part of a widening congressional probe into whether advanced Nvidia chips reached China via Megaspeed. Nvidia says it is tightening export-control compliance ahead of the hearing. The chip-rally rebound has been losing steam into the testimony.",
       "names": [],
       "sources": [
-        {"t": "Invezz", "u": "https://invezz.com/ng/news/2026/12/02/nvidia-stock-falls-in-premarket-as-jensen-huang-admits-chip-diversion-to-china/"},
-        {"t": "The Library (markets brief)", "u": "https://thelibraryestate.com/united-states-markets-pre-market-briefing-nasdaq-futures-slip-as-ai-rebound-loses-momentum-dec-2-2026/"}
+        {"t": "Axios", "u": "https://axios.com/2026/11/30/inside-this-weeks-jensen-palooza-on-the-hill"},
+        {"t": "SCMP", "u": "https://www.scmp.com/news/china/diplomacy/article/3374412/us-congress-widens-nvidia-probe-seeking-testimony-jensen-huang-and-trump-officials"}
       ]
     },
     {
-      "tag": "Market/Rates",
+      "tag": "M&A",
       "top3": false,
-      "title": "Futures mixed, S&P 500 cautious into the open as yields rise",
-      "text": "Dow futures were the firmest leg into Wednesday's open (+0.3-0.4%) while S&P 500 and Nasdaq futures were flat to lower, with the pullback in chip names and a renewed rise in Treasury yields cited as the drag. The S&P 500 closed Tuesday at 7,404.20 (+0.81%).",
+      "title": "Zscaler (pinned technical pick) is being acquired by CrowdStrike, not breaking out technically",
+      "text": "CrowdStrike's all-stock deal for Zscaler (~$43.9B, 1.135 CRWD shares per ZS share) was announced 23 Nov and remains pending; ZS now trades on deal/arb terms, which is why it sits far above its pinned entry/target. The pinned swing-trade levels no longer apply to this name.",
+      "names": ["ZS"],
+      "sources": [
+        {"t": "The Motley Fool", "u": "https://fool.com/investing/2026/11/23/why-zscaler-stock-rocketed-higher-today"}
+      ]
+    },
+    {
+      "tag": "Crypto/risk",
+      "top3": false,
+      "title": "Bitcoin at a two-year low keeps risk appetite fragile",
+      "text": "Bitcoin's slide to its lowest level in two years (down more than 50% from its Oct 2025 peak) continued into today's session; crypto-linked equities Robinhood and Strategy both fell sharply in premarket/early trade while Cloudflare rose, a reminder that AI-valuation anxiety is spilling into risk assets broadly, not just mega-cap tech.",
       "names": [],
       "sources": [
-        {"t": "JournalArta", "u": "https://journalarta.com/en/2026/12/02/sp-500-faces-a-cautious-open-as-futures-slip-and-yields-rise/"},
-        {"t": "24/7 Wall St.", "u": "https://247wallst.com/investing/2026/12/02/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-4/"}
+        {"t": "Wisevoter", "u": "https://wisevoter.com/world/us/2026/12/03/robinhood-stock-falls-bitcoin-selloff"},
+        {"t": "Wisevoter", "u": "https://wisevoter.com/world/us/2026/12/03/crypto-stocks-slide-cloudflare-climbs-premarket"}
+      ]
+    },
+    {
+      "tag": "Tech",
+      "top3": true,
+      "title": "Network-security names (Fortinet, Cisco, F5, Ciena - all near-miss watchlist names) jumped sharply today",
+      "text": "FTNT +11.6%, FFIV +15.2%, CSCO +6.5%, CIEN +2.3% on live FMP reads. One outlet links the group move to a fresh NSA post-quantum-encryption advisory, but that specific causal claim could not be cross-checked against a second source - treat the cause as unverified even though the price moves themselves are confirmed live quotes.",
+      "names": ["FTNT", "FFIV", "CSCO", "CIEN"],
+      "sources": [
+        {"t": "StockTitan", "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-3-2026"}
+      ]
+    },
+    {
+      "tag": "AI/megacap",
+      "top3": true,
+      "title": "Alphabet (pinned technical pick) remains well under its pivot, still weighed by AI-capex worry",
+      "text": "GOOGL is roughly 20% below the pivot it was picked from; the drag traces to a weeks-long hyperscaler AI-capex overhang (Alphabet's 2026 capex guidance raised to $195-205B) rather than any single dated event today.",
+      "names": ["GOOGL"],
+      "sources": [
+        {"t": "The Motley Fool", "u": "https://fool.com/investing/2026/11/25/why-alphabet-stock-fell-today"}
       ]
     }
   ],
   "footnotes": [
-    "Index futures (ES/NQ/YM/RTY) omitted: no two sources agreed on a point level for the same contract at the same capture time, and no usable RTY figure was found at all after a retry - omitted rather than invented, same as the prior run.",
-    "QQQ: FMP blocks NDX/QQQ on the free plan. WebSearch premarket reads ranged $663-$667 depending on capture time; the two reads dated and timestamped closest together (24/7 Wall St. and Unusual Whales, both 2 Dec premarket briefs) agree to within $1 on ~$666-667, -0.5%, so that pair was used and earlier/later reads from Moomoo and Webull were dropped as not reconciling.",
-    "No company-specific news (earnings, upgrades, contracts) was found today for any of the 24 watchlist tickers (technical picks, catalyst-alert tickers, near-misses) via WebSearch after retries on several of them (GOOGL, ETN/ITT, Bloom Energy follow-up) - only broad market/AI-sector commentary met the two-source, dated bar; the items above are sector/macro context, not ticker-specific catalysts.",
-    "A widely-indexed headline that 'investors mourn Warren Buffett' / 'Warren Buffett dies at age 96' was investigated and dropped: a direct search for an obituary found no corroborating report from any outlet, only September 2026 coverage of Buffett stepping down as Berkshire Hathaway chairman (staying on as chairman emeritus) with no health issue mentioned. Treated as an unverified/garbled search result, not reported.",
-    "Several technical picks (AVT, ZS, PLTR, GOOGL, META, ETN) show large gaps between their pinned entry/stop/target levels and today's live FMP quote - the pinned levels may predate today by more than one session under the hybrid design; see each card's level-check status on the page (the build computes DEAD/IN ZONE/ABOVE ENTRY from the gap, not this routine)."
+    "QQQ omitted: WebSearch premarket reads for 3 Dec 2026 ranged from about -0.07% to -1.20% across outlets and capture times with no two agreeing, and the market had already opened by the time of this snapshot, making even a reconciled premarket figure stale. Omitted rather than invented.",
+    "Futures (ES/NQ/YM/RTY) omitted for the same reason: no two WebSearch sources agreed on a point level or percentage for the same contract at a comparable capture time, and the regular session had already opened by the time of this snapshot.",
+    "All 25 watchlist quotes (10 technical picks, 3 catalyst-alert tickers, 12 near-misses) are live FMP company/profile-symbol reads taken at 14:44 UTC (09:44 ET), about 14 minutes after the open - this is the full set from the brief's watch block, not a fixed count.",
+    "`open` (today's regular-session opening print) is not exposed by the FMP profile-symbol endpoint on the free plan and is omitted for every ticker; the page's 'open print not available yet' state is correct, not a bug.",
+    "The FTNT/CSCO/FFIV/CIEN group move's tie to an NSA post-quantum-encryption advisory could not be cross-checked against a second source and should be read as unverified narrative, distinct from the quote data itself."
   ]
 }
