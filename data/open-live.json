@@ -1,110 +1,70 @@
 {
-  "asOf": "Thu 03 Dec 2026 · 09:44 ET · 22:44 HK",
-  "note": "Snapshot taken ~14 minutes after the 09:30 ET open (standard time). Index/VIX quotes and all 25 watchlist quotes are live FMP reads at 14:44 UTC, so these are regular-session prices, not premarket. QQQ and ES/NQ/YM/RTY futures are omitted this run: WebSearch returned premarket-era reads from several outlets dated 3 Dec 2026 that did not reconcile with each other (Nasdaq-100/QQQ premarket percentage changes ranged from about -0.07% to -1.20% depending on source and capture time, with no two sources agreeing), and by the time of this snapshot the market had already opened, making those premarket reads stale as well as unreconciled. Per the hard rule against inventing numbers, both sections are left out rather than guessed.",
+  "asOf": "Fri 04 Dec 2026 · 09:41 ET · 22:41 HK",
+  "note": "Snapshot taken ~11 minutes after the 09:30 ET open (standard time). Index/VIX quotes and all 25 watchlist quotes are live FMP reads at 14:41 UTC, so these are regular-session prices, not premarket. QQQ and ES/NQ/YM/RTY futures are omitted this run: WebSearch could not return a reliable, dated, two-source QQQ price for today, and by the time of this snapshot the regular session had already opened, making any premarket futures read stale as well as unverifiable. Per the hard rule against inventing numbers, both sections are left out rather than guessed.",
+  "meta": {"schemaVersion": 1},
   "sections": {
-    "indices": {"asOfUTC": "2026-12-03T14:44:00Z", "source": "FMP indexes/index-quote (SPX, DJI, RUT, VIX); QQQ omitted - no reconciling source"},
-    "quotes": {"asOfUTC": "2026-12-03T14:44:00Z", "source": "FMP company/profile-symbol, per ticker in the brief's watch block (technical picks + catalyst-alert tickers + near-misses, 25 names)"},
-    "news": {"asOfUTC": "2026-12-03T14:47:00Z", "source": "WebSearch"}
+    "indices": {"asOfUTC": "2026-12-04T14:41:40Z", "source": "FMP index-quote (^GSPC/^DJI/^RUT/^VIX)"},
+    "quotes": {"asOfUTC": "2026-12-04T14:41:40Z", "source": "FMP company/profile-symbol, one call per ticker"},
+    "news": {"asOfUTC": "2026-12-04T14:44:00Z", "source": "WebSearch"}
   },
   "indices": [
-    {"id": "SPX", "name": "S&P 500", "px": 7366.93, "pct": -0.46384, "prev": 7401.26},
-    {"id": "DJI", "name": "Dow Jones", "px": 50879.65, "pct": -0.73681, "prev": 51257.32},
-    {"id": "RUT", "name": "Russell 2000", "px": 2753.7763, "pct": -0.98742, "prev": 2781.2388},
-    {"id": "VIX", "name": "Volatility", "px": 19.45, "pct": 5.82155, "prev": 18.38}
+    {"id": "SPX", "name": "S&P 500", "px": 7356.32, "pct": -0.67054, "prev": 7405.98},
+    {"id": "DJI", "name": "Dow Jones", "px": 51304.97, "pct": 0.2895, "prev": 51156.87},
+    {"id": "RUT", "name": "Russell 2000", "px": 2787.58107, "pct": 0.31973, "prev": 2778.69663},
+    {"id": "VIX", "name": "Volatility", "px": 19.71, "pct": 6.7714, "prev": 18.46}
   ],
+  "futures": {},
   "quotes": {
-    "AVT": {"px": 78.6, "pct": 0.6402, "vol": 20577.39667, "avgVol": 1342215, "change": 0.5},
-    "ZS": {"px": 299.47, "pct": 13.03314, "vol": 1275150, "avgVol": 3088644, "change": 34.53},
-    "ETN": {"px": 356.38501, "pct": 1.21411, "vol": 71132, "avgVol": 2526575, "change": 4.27501},
-    "META": {"px": 634.1, "pct": -1.88767, "vol": 871259, "avgVol": 19878969, "change": -12.2},
-    "GDDY": {"px": 99.82, "pct": -3.36883, "vol": 139706, "avgVol": 1993791, "change": -3.48},
-    "ITT": {"px": 230.16, "pct": 0.27447, "vol": 8245, "avgVol": 883832, "change": 0.63},
-    "VRSN": {"px": 331.794, "pct": -0.68129, "vol": 12947.11676, "avgVol": 900822, "change": -2.276},
-    "PLTR": {"px": 183.015, "pct": -0.44876, "vol": 1490979, "avgVol": 29980290, "change": -0.825},
-    "GOOGL": {"px": 290.6375, "pct": -0.34033, "vol": 2779621.8453, "avgVol": 31155765, "change": -0.9925},
-    "SNAP": {"px": 5.57, "pct": -3.96552, "vol": 1902334, "avgVol": 40226145, "change": -0.23},
-    "BE": {"px": 229.48, "pct": 1.63426, "vol": 2251019, "avgVol": 16864620, "change": 3.69},
-    "PSX": {"px": 252.63, "pct": -0.06329364, "vol": 59274, "avgVol": 3023735, "change": -0.16},
-    "SN": {"px": 253.49, "pct": -0.9998, "vol": 74435, "avgVol": 1853529, "change": -2.56},
-    "NOK": {"px": 8.14, "pct": 2.00501, "vol": 5198760, "avgVol": 75555602, "change": 0.16},
-    "GNRC": {"px": 232.24001, "pct": 1.00026, "vol": 23050, "avgVol": 1268370, "change": 2.30001},
-    "LTM": {"px": 49.0, "pct": -0.08156607, "vol": 17158, "avgVol": 835948, "change": -0.04},
-    "SNX": {"px": 238.245, "pct": 0.88715, "vol": 6175, "avgVol": 783071, "change": 2.095},
-    "NTAP": {"px": 170.68, "pct": 1.8681, "vol": 154664, "avgVol": 2385531, "change": 3.13},
-    "NTNX": {"px": 47.142, "pct": 0.49456, "vol": 100350.3509, "avgVol": 2772937, "change": 0.232},
-    "AAOI": {"px": 43.91, "pct": 2.11628, "vol": 1069823, "avgVol": 11534355, "change": 0.91},
-    "BB": {"px": 10.89, "pct": 2.44591, "vol": 4617023, "avgVol": 13343842, "change": 0.26},
-    "CIEN": {"px": 298.13, "pct": 2.33061, "vol": 163207, "avgVol": 2782725, "change": 6.79},
-    "CSCO": {"px": 108.02, "pct": 6.48659, "vol": 5356983, "avgVol": 19638462, "change": 6.58},
-    "FFIV": {"px": 382.1192, "pct": 15.1933, "vol": 388897, "avgVol": 729004, "change": 50.3992},
-    "FTNT": {"px": 164.97, "pct": 11.58685, "vol": 1267694, "avgVol": 4971854, "change": 17.13}
+    "AVT": {"px": 76.28, "pct": -2.80326, "vol": 41937.19819, "avgVol": 1349423, "change": -2.2},
+    "ZS": {"px": 299.17, "pct": -1.18249, "vol": 319300.62198, "avgVol": 3139191, "change": -3.58},
+    "ETN": {"px": 347.685, "pct": -2.33842, "vol": 188129, "avgVol": 2526087, "change": -8.325},
+    "META": {"px": 643.01, "pct": 2.47008, "vol": 1681567, "avgVol": 19888714, "change": 15.50002},
+    "GDDY": {"px": 102.3779, "pct": 4.30759, "vol": 57073, "avgVol": 1997625, "change": 4.2279},
+    "ITT": {"px": 230.96, "pct": -0.68116, "vol": 13640, "avgVol": 886981, "change": -1.584},
+    "VRSN": {"px": 339.01, "pct": 3.80293, "vol": 46044.6987, "avgVol": 901556, "change": 12.42},
+    "PLTR": {"px": 181.14, "pct": -0.34659, "vol": 1936896, "avgVol": 29775635, "change": -0.63},
+    "GOOGL": {"px": 292.41, "pct": 0.23996, "vol": 3055891, "avgVol": 31136258, "change": 0.7},
+    "SNAP": {"px": 5.565, "pct": -0.80214, "vol": 1413044, "avgVol": 40296934, "change": -0.04499994},
+    "BE": {"px": 215.16, "pct": -5.29096, "vol": 2557453, "avgVol": 16875415, "change": -12.02},
+    "PSX": {"px": 249.73, "pct": -0.59706, "vol": 44454.46167, "avgVol": 3024290, "change": -1.5},
+    "SN": {"px": 259.0, "pct": 0.39149, "vol": 45926, "avgVol": 1873343, "change": 1.01},
+    "NOK": {"px": 7.895, "pct": -4.18689, "vol": 6752427, "avgVol": 75067147, "change": -0.345},
+    "GNRC": {"px": 229.63, "pct": -2.18938, "vol": 45030, "avgVol": 1254363, "change": -5.14},
+    "LTM": {"px": 48.75, "pct": -0.59135, "vol": 15040, "avgVol": 838093, "change": -0.29},
+    "SNX": {"px": 233.28, "pct": -3.84964, "vol": 25523, "avgVol": 778969, "change": -9.34},
+    "NTAP": {"px": 171.76, "pct": -1.95787, "vol": 61546.29362, "avgVol": 2395279, "change": -3.43},
+    "NTNX": {"px": 47.19, "pct": -0.81967, "vol": 42891.22984, "avgVol": 2775389, "change": -0.39},
+    "AAOI": {"px": 39.2, "pct": -10.35902, "vol": 1493547, "avgVol": 11506900, "change": -4.53},
+    "BB": {"px": 10.79, "pct": -0.36934, "vol": 1195073, "avgVol": 13412610, "change": -0.04},
+    "CIEN": {"px": 272.66, "pct": -7.06885, "vol": 234404, "avgVol": 2764662, "change": -20.74},
+    "CSCO": {"px": 108.16, "pct": -0.82523, "vol": 817207.092, "avgVol": 19656504, "change": -0.9},
+    "FFIV": {"px": 385.885, "pct": -1.53483, "vol": 90794.53461, "avgVol": 742698, "change": -6.015},
+    "FTNT": {"px": 172.78, "pct": 4.98238, "vol": 879105.96115, "avgVol": 5025535, "change": 8.2}
   },
   "notes": {
-    "ZS": "Not a technical breakout - Zscaler agreed to be acquired by CrowdStrike in an all-stock deal (~$43.9B, 1.135 CRWD shares per ZS share, announced 23 Nov) and is trading on deal terms, far above its pinned pivot/entry/target. Treat the pinned levels as moot for this name.",
-    "GOOGL": "Still well below its pinned pivot/entry - extending a weeks-long slide tied to investor worry about hyperscaler AI-capex spending after Alphabet raised 2026 capex guidance to $195-205B; no single new dated catalyst today, the overhang is the carryover story.",
-    "FTNT": "Sharp move today alongside CSCO/FFIV/CIEN (all network-security names); one outlet (StockTitan, single-sourced, not cross-checked) ties the group's strength to a fresh NSA post-quantum-encryption advisory - flagged as unverified cause, the price move itself is a live FMP read.",
-    "FFIV": "See FTNT note - part of the same network-security group move; cause unverified against a second source.",
-    "CSCO": "See FTNT note - part of the same network-security group move; cause unverified against a second source."
+    "AVT": "Far below its pinned pivot/entry (108.64) and stop (102.62) - the 2 Oct scan's levels are stale for this name; no single new dated catalyst found, treat as a continuing slide rather than today's news.",
+    "ZS": "Still trading on CrowdStrike deal terms (all-stock, ~$43.9B, 1.135 CRWD/ZS, announced 23 Nov) - the pinned technical levels are moot for this name.",
+    "AAOI": "Part of a broad pre-market optical-communications selloff alongside CIEN - see news below.",
+    "CIEN": "Part of the same optical-communications selloff as AAOI - see news below.",
+    "FTNT": "Up sharply while most of the watchlist is red; no second source found tying this to a specific dated event - flagged as unverified cause."
   },
   "news": [
     {
-      "tag": "AI/chips",
+      "tag": "Technology",
       "top3": true,
-      "title": "Nvidia CEO Jensen Huang testifies before the Senate Banking Committee today on chip exports to China",
-      "text": "Huang's public testimony was scheduled for Thursday 3 Dec after closed-door House sessions earlier this week, part of a widening congressional probe into whether advanced Nvidia chips reached China via Megaspeed. Nvidia says it is tightening export-control compliance ahead of the hearing. The chip-rally rebound has been losing steam into the testimony.",
-      "names": [],
+      "title": "Optical-networking names fall broadly in early trading",
+      "text": "Applied Optoelectronics and Ciena led a broad pre-market decline across optical-communications names; two outlets reported the group move this morning but gave different magnitudes (one had AAOI -6.3% and CIEN -5.2%, the other AAOI -6.2% and CIEN -7.6%, plus Lumentum and Coherent also lower). Live FMP reads at 14:41 UTC show the move deepened into the session: AAOI -10.4%, CIEN -7.1%, NOK -4.2%, SNX -3.8%. No single confirmed cause found - treat as sector-wide risk-off in the AI-optics trade, not a company-specific event.",
+      "names": ["AAOI", "CIEN", "NOK", "SNX"],
       "sources": [
-        {"t": "Axios", "u": "https://axios.com/2026/11/30/inside-this-weeks-jensen-palooza-on-the-hill"},
-        {"t": "SCMP", "u": "https://www.scmp.com/news/china/diplomacy/article/3374412/us-congress-widens-nvidia-probe-seeking-testimony-jensen-huang-and-trump-officials"}
-      ]
-    },
-    {
-      "tag": "M&A",
-      "top3": false,
-      "title": "Zscaler (pinned technical pick) is being acquired by CrowdStrike, not breaking out technically",
-      "text": "CrowdStrike's all-stock deal for Zscaler (~$43.9B, 1.135 CRWD shares per ZS share) was announced 23 Nov and remains pending; ZS now trades on deal/arb terms, which is why it sits far above its pinned entry/target. The pinned swing-trade levels no longer apply to this name.",
-      "names": ["ZS"],
-      "sources": [
-        {"t": "The Motley Fool", "u": "https://fool.com/investing/2026/11/23/why-zscaler-stock-rocketed-higher-today"}
-      ]
-    },
-    {
-      "tag": "Crypto/risk",
-      "top3": false,
-      "title": "Bitcoin at a two-year low keeps risk appetite fragile",
-      "text": "Bitcoin's slide to its lowest level in two years (down more than 50% from its Oct 2025 peak) continued into today's session; crypto-linked equities Robinhood and Strategy both fell sharply in premarket/early trade while Cloudflare rose, a reminder that AI-valuation anxiety is spilling into risk assets broadly, not just mega-cap tech.",
-      "names": [],
-      "sources": [
-        {"t": "Wisevoter", "u": "https://wisevoter.com/world/us/2026/12/03/robinhood-stock-falls-bitcoin-selloff"},
-        {"t": "Wisevoter", "u": "https://wisevoter.com/world/us/2026/12/03/crypto-stocks-slide-cloudflare-climbs-premarket"}
-      ]
-    },
-    {
-      "tag": "Tech",
-      "top3": true,
-      "title": "Network-security names (Fortinet, Cisco, F5, Ciena - all near-miss watchlist names) jumped sharply today",
-      "text": "FTNT +11.6%, FFIV +15.2%, CSCO +6.5%, CIEN +2.3% on live FMP reads. One outlet links the group move to a fresh NSA post-quantum-encryption advisory, but that specific causal claim could not be cross-checked against a second source - treat the cause as unverified even though the price moves themselves are confirmed live quotes.",
-      "names": ["FTNT", "FFIV", "CSCO", "CIEN"],
-      "sources": [
-        {"t": "StockTitan", "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-3-2026"}
-      ]
-    },
-    {
-      "tag": "AI/megacap",
-      "top3": true,
-      "title": "Alphabet (pinned technical pick) remains well under its pivot, still weighed by AI-capex worry",
-      "text": "GOOGL is roughly 20% below the pivot it was picked from; the drag traces to a weeks-long hyperscaler AI-capex overhang (Alphabet's 2026 capex guidance raised to $195-205B) rather than any single dated event today.",
-      "names": ["GOOGL"],
-      "sources": [
-        {"t": "The Motley Fool", "u": "https://fool.com/investing/2026/11/25/why-alphabet-stock-fell-today"}
+        {"t": "iTiger (Tiger Brokers)", "u": "https://www.itiger.com/news/1160156081"},
+        {"t": "Longbridge", "u": "https://longbridge.com/en/news/307463285"}
       ]
     }
   ],
   "footnotes": [
-    "QQQ omitted: WebSearch premarket reads for 3 Dec 2026 ranged from about -0.07% to -1.20% across outlets and capture times with no two agreeing, and the market had already opened by the time of this snapshot, making even a reconciled premarket figure stale. Omitted rather than invented.",
-    "Futures (ES/NQ/YM/RTY) omitted for the same reason: no two WebSearch sources agreed on a point level or percentage for the same contract at a comparable capture time, and the regular session had already opened by the time of this snapshot.",
-    "All 25 watchlist quotes (10 technical picks, 3 catalyst-alert tickers, 12 near-misses) are live FMP company/profile-symbol reads taken at 14:44 UTC (09:44 ET), about 14 minutes after the open - this is the full set from the brief's watch block, not a fixed count.",
-    "`open` (today's regular-session opening print) is not exposed by the FMP profile-symbol endpoint on the free plan and is omitted for every ticker; the page's 'open print not available yet' state is correct, not a bug.",
-    "The FTNT/CSCO/FFIV/CIEN group move's tie to an NSA post-quantum-encryption advisory could not be cross-checked against a second source and should be read as unverified narrative, distinct from the quote data itself."
+    "QQQ (NDX proxy) omitted: WebSearch returned only undated or clearly stale quotes for today; no reliable, two-source current price found.",
+    "Futures (ES/NQ/YM/RTY) omitted: the regular session had already opened by the time of this snapshot, so a premarket futures read would be stale rather than informative, and no two WebSearch sources agreed on a same-time figure.",
+    "A broader WebSearch sweep for dated, two-source news on META, PLTR, GOOGL, SNAP, BE, PSX, SN, GDDY, VRSN, ETN, ITT and the Cisco/Fortinet/F5 group turned up nothing dated to today with independent corroboration - omitted per the hard rule against inventing sourced news rather than padding to a target count.",
+    "`open` (today's regular-session opening print) is not exposed by the FMP profile-symbol endpoint on the free plan and is omitted for every ticker; the page's 'open print not available yet' state is correct, not a bug."
   ]
 }
