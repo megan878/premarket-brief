@@ -4,93 +4,125 @@
       "id": "SPX",
       "name": "S&P 500",
       "q": {
-        "price": 7405.98,
-        "change": 4.72,
-        "pct": 0.06377293,
-        "dayLow": 7345.47,
-        "dayHigh": 7421.78,
+        "price": 7297.07,
+        "change": -108.91,
+        "pct": -1.47057,
+        "dayLow": 7297.07,
+        "dayHigh": 7297.07,
         "yearHigh": 7844.52,
         "yearLow": 6316.91,
-        "ma50": 7575.1284,
-        "ma200": 7362.461
+        "ma50": 7560.9863,
+        "ma200": 7367.2603
       },
-      "ts": 1796333961
+      "ts": 1796420725
     },
     {
       "id": "DJI",
       "name": "Dow Jones",
       "q": {
-        "price": 51156.87,
-        "change": -100.45,
-        "pct": -0.19597,
-        "dayLow": 50736.04,
-        "dayHigh": 51245.97,
+        "price": 50760.79,
+        "change": -396.11,
+        "pct": -0.7743,
+        "dayLow": 50760.79,
+        "dayHigh": 50760.79,
         "yearHigh": 54744.33,
         "yearLow": 45057.28,
-        "ma50": 51503.387,
-        "ma200": 50806.586
+        "ma50": 51491.605,
+        "ma200": 50813.414
       },
-      "ts": 1796333960
+      "ts": 1796420914
     },
     {
       "id": "RUT",
       "name": "Russell 2000",
       "q": {
-        "price": 2778.6965,
-        "change": -2.5425,
-        "pct": -0.09141609,
-        "dayLow": 2750.1077,
-        "dayHigh": 2781.127,
+        "price": 2772.9048,
+        "change": -5.7952,
+        "pct": -0.20856,
+        "dayLow": 2772.9048,
+        "dayHigh": 2772.9048,
         "yearHigh": 3069.71,
         "yearLow": 2404.99,
-        "ma50": 2779.0425,
-        "ma200": 2815.7576
+        "ma50": 2776.59,
+        "ma200": 2816.897
       },
-      "ts": 1796333412
+      "ts": 1796419812
     },
     {
       "id": "VIX",
       "name": "Volatility",
       "q": {
-        "price": 20.05,
-        "change": 1.59,
-        "pct": 8.61322,
-        "dayLow": 20.03,
-        "dayHigh": 21.53,
+        "price": 21.56,
+        "change": -0.11,
+        "pct": -0.50761,
+        "dayLow": 21.33,
+        "dayHigh": 22.29,
         "yearHigh": 40.03,
         "yearLow": 13.38,
-        "ma50": 19.7902,
-        "ma200": 18.82325
+        "ma50": 19.9262,
+        "ma200": 18.83385
       },
-      "ts": 1796384761,
-      "prev": 18.46
+      "ts": 1796643961,
+      "prev": 21.67,
+      "asOfKind": "live",
+      "asOfNote": "live print (7 Dec ~11:46 UTC / 19:46 HKT), not the 4 Dec close",
+      "inRegime": "previous close",
+      "regimeQ": {
+        "price": 21.67,
+        "ma50": 19.9262,
+        "ma200": 18.83385
+      }
     }
   ],
   "macro": {
-    "date": "2026-12-03",
-    "y10": 5.08,
-    "y10prev": 5.07,
-    "y2": 4.86,
-    "y30": 5.42,
-    "y10path": "4.94% on 27 Nov, 4.93% on 30 Nov, 5.06% on 1 Dec, 5.07% on 2 Dec, 5.08% on 3 Dec",
+    "date": "2026-12-04",
+    "y10": 5.01,
+    "y10prev": 5.08,
+    "y2": 4.79,
+    "y30": 5.37,
+    "y10path": "4.93% on 30 Nov, 5.06% on 1 Dec, 5.07% on 2 Dec, 5.08% on 3 Dec, 5.01% on 4 Dec",
     "fed": {
       "range": "3.75-4.00%",
       "move": "hold",
       "date": "28 Oct",
       "vote": "10-2",
-      "note": "FOMC held the target range steady; dissenters Lisa Cook and Beth Hammack both wanted a 25bp hike. Chair Warsh called inflation \"elevated\" and said the Fed will cut the number of rate-setting meetings starting 2027. No new decision since — the next meeting is confirmed for 8-9 Dec on the Fed's own calendar. No FOMC meeting fell in the last 7 trading sessions, so this block is carried forward unchanged except for the yield path. The 10Y ticked up to 5.08% on 3 Dec from 5.07% on 2 Dec, extending the rise off the 4.85% low on 25 Nov.",
+      "note": "FOMC held the target range steady; dissenters Lisa Cook and Beth Hammack both wanted a 25bp hike. Chair Warsh called inflation \"elevated\" and said the Fed will cut the number of rate-setting meetings starting 2027. No new decision since — the next meeting is confirmed for 8-9 Dec on the Fed's own calendar. No FOMC meeting fell in the last 7 trading sessions, so this block is carried forward unchanged except for the yield path. The 10Y eased to 5.01% on 4 Dec from 5.08% on 3 Dec, pulling back from the run-up off the 4.85% low on 25 Nov.",
       "sources": [
-        {"t": "InvestingLive", "u": "https://investinglive.com/central-banks/the-full-statement-from-the-october-2026-fomc-rate-decision/"},
-        {"t": "Admiral Markets", "u": "https://admiralmarkets.com/analytics/traders-blog/fomc-october-2026-fed-holds-rates"},
-        {"t": "Federal Reserve (meeting calendar)", "u": "https://www.federalreserve.gov/newsevents/2026-december.htm"}
+        {
+          "t": "InvestingLive",
+          "u": "https://investinglive.com/central-banks/the-full-statement-from-the-october-2026-fomc-rate-decision/"
+        },
+        {
+          "t": "Admiral Markets",
+          "u": "https://admiralmarkets.com/analytics/traders-blog/fomc-october-2026-fed-holds-rates"
+        },
+        {
+          "t": "Federal Reserve (meeting calendar)",
+          "u": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+        }
       ]
     },
     "y10hist": [
-      {"date": "2026-11-27", "y10": 4.94},
-      {"date": "2026-11-30", "y10": 4.93},
-      {"date": "2026-12-01", "y10": 5.06},
-      {"date": "2026-12-02", "y10": 5.07},
-      {"date": "2026-12-03", "y10": 5.08}
+      {
+        "date": "2026-11-30",
+        "y10": 4.93
+      },
+      {
+        "date": "2026-12-01",
+        "y10": 5.06
+      },
+      {
+        "date": "2026-12-02",
+        "y10": 5.07
+      },
+      {
+        "date": "2026-12-03",
+        "y10": 5.08
+      },
+      {
+        "date": "2026-12-04",
+        "y10": 5.01
+      }
     ]
   },
   "catalysts": [
@@ -102,16 +134,19 @@
       "ctype": "Major contract",
       "cdate": "1 Dec",
       "cdateISO": "2026-12-01",
-      "what": "Shares surged 17-18% intraday on 1 Dec after Bloomberg (citing a Texas air-quality permit filing dated 13 Nov) and Proactive Investors reported SpaceX plans to use 4.3GW of Bloom's fuel-cell capacity to power a ~$24B AI data-center complex at its Starbase, Texas site, supporting a planned Starmind AI/orbital data-center network. Still reported-deal news, not a joint press release from either company. Shares have since given back some of the move into early Dec, still well above the pre-news level.",
+      "what": "Shares surged 17-18% intraday on 1 Dec after Bloomberg (citing a Texas air-quality permit filing dated 13 Nov) and Proactive Investors reported SpaceX plans to use 4.3GW of Bloom's fuel-cell capacity to power a ~$24B AI data-center complex at its Starbase, Texas site, supporting a planned Starmind AI/orbital data-center network. Still reported-deal news, not a joint press release from either company. Shares have pulled back further since, now trading below the pre-news level implied by the original surge.",
       "sources": [
-        {"t": "Financial Modeling Prep (citing Bloomberg + Proactive Investors)", "verified": false},
-        {"t": "The Motley Fool", "verified": false}
+        {
+          "t": "Financial Modeling Prep (citing Bloomberg + Proactive Investors)"
+        },
+        {
+          "t": "The Motley Fool"
+        }
       ],
-      "cap": "$67.2B",
-      "px": 227.18,
-      "pct": 0.61562,
-      "topSector": true,
-      "flags": []
+      "cap": "$63.7B",
+      "px": 215.51,
+      "pct": -5.1369,
+      "topSector": true
     },
     {
       "tk": "PSX",
@@ -121,17 +156,19 @@
       "ctype": "Analyst upgrade",
       "cdate": "2 Dec",
       "cdateISO": "2026-12-02",
-      "what": "Goldman Sachs (analyst Neil Mehta) upgraded Phillips 66 to Buy from Neutral and raised its price target to $305 from $297, citing improving Mid-Continent refining operations, faster deleveraging and undervalued midstream assets plus a ~50% shareholder-return payout ratio on adjusted CFO. The new target implies roughly 20-24% upside from the pre-upgrade close; shares rose about 1.3% on the day. Goldman simultaneously downgraded peer Marathon Petroleum to Neutral.",
+      "what": "Goldman Sachs (analyst Neil Mehta) upgraded Phillips 66 to Buy from Neutral and raised its price target to $305 from $297, citing improving Mid-Continent refining operations, faster deleveraging and undervalued midstream assets plus a ~50% shareholder-return payout ratio on adjusted CFO. The new target implies roughly 21% upside from today's price; shares rose about 1.3% on the day. Goldman simultaneously downgraded peer Marathon Petroleum to Neutral.",
       "sources": [
-        {"t": "MarketBeat", "verified": false},
-        {"t": "StreetInsider", "verified": false}
+        {
+          "t": "MarketBeat"
+        },
+        {
+          "t": "StreetInsider"
+        }
       ],
-      "cap": "$98.0B",
-      "px": 251.23,
-      "pct": -0.61711,
-      "analystTarget": 305,
-      "topSector": false,
-      "flags": []
+      "cap": "$98.2B",
+      "px": 251.83,
+      "pct": 0.23882,
+      "topSector": false
     },
     {
       "tk": "SN",
@@ -143,73 +180,182 @@
       "cdateISO": "2026-12-02",
       "what": "SharkNinja joined the S&P 500 before the 2 Dec open, replacing AES (which is being acquired by a Global Infrastructure Partners/EQT Infrastructure consortium). S&P Dow Jones Indices announced the change on 23 Nov; index-fund buying ahead of and on the effective date pushed shares up as much as ~6.5% intraday.",
       "sources": [
-        {"t": "The Boston Globe", "verified": false},
-        {"t": "S&P Dow Jones Indices (press release)", "verified": false}
+        {
+          "t": "The Boston Globe"
+        },
+        {
+          "t": "S&P Dow Jones Indices (press release)"
+        }
       ],
-      "cap": "$36.4B",
-      "px": 257.99,
-      "pct": 0.75766,
-      "topSector": false,
-      "flags": []
+      "cap": "$37.0B",
+      "px": 262.71,
+      "pct": 1.82953,
+      "topSector": false
+    },
+    {
+      "tk": "FTNT",
+      "name": "Fortinet",
+      "industry": "Software - Infrastructure",
+      "sector": "Technology",
+      "ctype": "Analyst upgrade",
+      "cdate": "4 Dec",
+      "cdateISO": "2026-12-04",
+      "what": "Scotiabank analyst Patrick Colville upgraded Fortinet to Sector Outperform from Sector Perform and raised the price target to $240 from $140, citing a multi-year enterprise-security upgrade cycle rather than a short-term spending spike. The new target implies roughly 35% upside from today's price. Shares jumped 8.3% on 4 Dec on heavy volume (9.8M shares vs a ~5.0M average), near the session high. Note: this is a single broker's target, not a multi-analyst consensus, so it is not written as analystTarget.",
+      "sources": [
+        {
+          "t": "Unusual Whales"
+        },
+        {
+          "t": "Investing.com"
+        },
+        {
+          "t": "Goldesel.de"
+        }
+      ],
+      "cap": "$131.0B",
+      "px": 178.25,
+      "pct": 8.30599,
+      "topSector": true
     }
   ],
   "bg": {
     "BE": {
-      "cap": "$67.2B",
+      "cap": "$63.7B",
       "what": "Bloom Energy designs, manufactures and installs solid-oxide fuel cell systems for on-site electricity generation, increasingly sold into AI data-center and other critical-infrastructure power deals."
     },
     "PSX": {
-      "cap": "$98.0B",
+      "cap": "$98.2B",
       "what": "Phillips 66 is a diversified energy company operating Midstream, Chemicals, Refining and Marketing & Specialties segments, including 12 refineries in the US and Europe."
     },
     "SN": {
-      "cap": "$36.4B",
+      "cap": "$37.0B",
       "what": "SharkNinja designs and sells small-appliance and cleaning products — vacuums, air fryers, blenders, beauty and home-environment devices — under the Shark and Ninja brands."
+    },
+    "FTNT": {
+      "cap": "$131.0B",
+      "what": "Fortinet designs and sells network-security hardware and software — led by its FortiGate firewall platform — to enterprise, government, telecom and other customers worldwide."
     }
   },
   "notices": [
-    "VIX's quote (20.05, read 4 Dec ~11:46 UTC / 19:46 HKT) is a live/pre-open print, not the 3 Dec close — the regime score uses the previous close (18.46) instead; the tile shows both.",
-    "QQQ (NDX proxy) tile omitted this run: two WebSearch attempts returned only stale (Aug/Nov) or undated QQQ quotes and could not confirm a reliable current close from two agreeing sources — the last good QQQ tile is carried forward by the builder, labelled stale.",
-    "3 catalyst alerts this run, all re-priced carryovers still inside their 5-session window: Bloom Energy (BE, 1 Dec SpaceX fuel-cell deal report), Phillips 66 (PSX, 2 Dec Goldman upgrade to Buy, target $305), and SharkNinja (SN, 2 Dec S&P 500 index add). Three fresh leads from today's FMP news sweep (Micron Goldman-Sachs upgrade, Snowflake beat-and-raise, UnitedHealth Raymond James upgrade) were investigated and dropped — see \"considered and rejected\" below.",
-    "No FOMC meeting fell in the last 7 trading sessions (next meeting confirmed 8-9 Dec on the Fed's own calendar) — macro.fed is carried forward unchanged except for the yield path, which was refreshed through 3 Dec."
+    "VIX's FMP quote (21.56, read 7 Dec ~11:46 UTC / 19:46 HKT) is a live/pre-open print, not the 4 Dec close — the regime score uses the previous close (21.67) instead; the tile shows both.",
+    "QQQ (NDX proxy) tile omitted this run: two WebSearch attempts found only a Dec4 %-move headline (-2.6%, no dollar price) and stale, inconsistently-timed Dec1-3 dollar quotes — no reliable current close from two agreeing sources, so nothing was written; the last good QQQ tile is carried forward by the builder, labelled stale.",
+    "4 catalyst alerts this run: Bloom Energy (BE), Phillips 66 (PSX) and SharkNinja (SN) are re-priced carryovers still inside their 5-session window; Fortinet (FTNT, 4 Dec Scotiabank upgrade to Outperform, target $240 from $140, +8.3% on the day) is new. Four other leads from today's sweep (Meta's Scotiabank upgrade, Salesforce's and Five Below's beat-and-raise reports, Texas Instruments' rating change) were investigated and dropped — see \"considered and rejected\" below.",
+    "No FOMC meeting fell in the last 7 trading sessions (next meeting confirmed 8-9 Dec on the Fed's own calendar) — macro.fed is carried forward unchanged except for the yield path, which was refreshed through 4 Dec (10Y eased to 5.01% from 5.08%)."
   ],
   "rejected": [
-    "<b>Micron (MU)</b> · FMP market-news reported a Goldman Sachs upgrade to Buy (3 Dec), but WebSearch could not locate an independent second source confirming this specific 2026 action or its price target — dropped, unverified.",
-    "<b>Snowflake (SNOW)</b> · beat revenue estimates and raised its forecast on AI-collaboration news (3 Dec), but shares were down ~5% on the day — a sell-the-news reaction, the same pattern as MongoDB's rejection yesterday — dropped.",
-    "<b>UnitedHealth (UNH)</b> · FMP market-news reported a Raymond James upgrade to Strong Buy (3 Dec), but WebSearch could not confirm this specific 2026 upgrade or a price target from an independent outlet, and the live reaction was only modest (+1%) — dropped, unverified."
+    "<b>Meta (META)</b> · Scotiabank (Nat Schindler) upgraded to Sector Outperform, target $750 from $650 (~20% implied upside) on 1 Dec — duplicates a pinned technical pick, dropped.",
+    "<b>Salesforce (CRM)</b> · a secondary roundup described a beat-and-raise report (~2 Dec, revenue $11.6B +13% y/y, FY27 guidance midpoint raised $75M), but WebSearch could not independently confirm the report date or the stock's same-day reaction from a second outlet — dropped, unverified.",
+    "<b>Five Below (FIVE)</b> · the same roundup reported Q3 sales +25.4% to $1.30B with a raised Q4/FY outlook (~2 Dec), but likewise no independently confirmed reaction — dropped, unverified.",
+    "<b>Texas Instruments (TXN)</b> · Goldman Sachs moved it to a hold-equivalent/Neutral rating with a $325 target on 3 Dec — not an upgrade, so it doesn't meet the catalyst criteria — dropped."
   ],
   "sections": {
-    "indices": {"asOf": "2026-12-03", "source": "FMP indexes/index-quote (VIX read as a live print; previous close used for regime)"},
-    "macro": {"asOf": "2026-12-03", "source": "FMP economics/treasury-rates (latest row 3 Dec)"},
-    "catalysts": {"asOf": "2026-12-03", "source": "FMP company/profile-symbol + FMP market-news (fmp-articles), cross-checked against named outlets (MarketBeat, StreetInsider, The Boston Globe, S&P Dow Jones Indices, The Motley Fool)"}
+    "indices": {
+      "asOf": "2026-12-04",
+      "source": "FMP indexes/index-quote (VIX read as a live print; previous close used for regime)"
+    },
+    "macro": {
+      "asOf": "2026-12-04",
+      "source": "FMP economics/treasury-rates (latest row 4 Dec)"
+    },
+    "catalysts": {
+      "asOf": "2026-12-04",
+      "source": "FMP company/profile-symbol + WebSearch, cross-checked against named outlets (Unusual Whales, Investing.com, Goldesel.de for Fortinet; MarketBeat, StreetInsider, The Boston Globe, S&P Dow Jones Indices for the carried alerts)"
+    }
   },
   "fetchlog": [
-    {"id": "fmp.index.SPX", "ok": true, "note": "3 Dec close"},
-    {"id": "fmp.index.DJI", "ok": true, "note": "3 Dec close"},
-    {"id": "fmp.index.RUT", "ok": true, "note": "3 Dec close"},
-    {"id": "fmp.index.VIX", "ok": true, "note": "live print 4 Dec ~11:46 UTC; prev close 18.46 used for regime"},
-    {"id": "fmp.economics.treasury-rates", "ok": true, "note": "latest row 3 Dec; y10hist = 27 Nov-3 Dec"},
-    {"id": "websearch.qqq.quote", "ok": false, "note": "only stale/undated QQQ quotes found; could not confirm current close from two agreeing sources — tile omitted, last good copy carried forward stale"},
-    {"id": "websearch.qqq.quote.1", "ok": false, "note": "retry: still no reliable current close across multiple queries"},
-    {"id": "fmp.news.fmp-articles", "ok": true, "note": "30 recent market-news articles pulled for catalyst screening"},
-    {"id": "fmp.company.profile.MU", "ok": true, "note": "cap $863.8B; candidate analyst-upgrade catalyst — rejected, second source unverified"},
-    {"id": "fmp.company.profile.SNOW", "ok": true, "note": "cap $100.1B but shares -5.1% despite beat+raise; rejected — sell-the-news"},
-    {"id": "fmp.company.profile.MDB", "ok": true, "note": "cap $20.9B, already rejected yesterday (sell-the-news); not reconsidered"},
-    {"id": "fmp.company.profile.UNH", "ok": true, "note": "cap $325.2B; candidate analyst-upgrade catalyst — rejected, second source unverified"},
-    {"id": "fmp.company.profile.PSX", "ok": true, "note": "cap $98.0B; accepted catalyst (carried, re-priced)"},
-    {"id": "fmp.company.profile.BE", "ok": true, "note": "cap $67.2B; accepted catalyst (carried, re-priced)"},
-    {"id": "fmp.company.profile.SN", "ok": true, "note": "cap $36.4B; accepted catalyst (carried, re-priced)"},
-    {"id": "websearch.catalyst.earnings-beat-raise", "ok": true, "note": "no qualifying new beat-and-raise found in window (SNOW/MDB both sell-the-news; AOUT/PHR/CBRL below cap floor from yesterday's sweep)"},
-    {"id": "websearch.catalyst.analyst-upgrade", "ok": true, "note": "no qualifying analyst-upgrade catalyst confirmed with two sources this run (MU, UNH both dropped)"},
-    {"id": "websearch.catalyst.contract", "ok": true, "note": "no qualifying new major-contract catalyst found in window beyond carried BE"},
-    {"id": "websearch.catalyst.fda", "ok": true, "note": "no qualifying FDA approval/launch catalyst found in window"},
-    {"id": "websearch.catalyst.mu.secondsource", "ok": false, "note": "could not find an independent outlet corroborating a Dec 2026 Goldman MU upgrade/target"},
-    {"id": "websearch.catalyst.unh.secondsource", "ok": false, "note": "could not find an independent outlet corroborating a Dec 2026 Raymond James UNH upgrade/target"},
-    {"id": "websearch.fed.fomc-calendar", "ok": true, "note": "no FOMC decision in last 7 sessions; fed block carried forward with yields updated"}
+    {
+      "id": "fmp.index.SPX",
+      "ok": true,
+      "note": "price 7297.07"
+    },
+    {
+      "id": "fmp.index.DJI",
+      "ok": true,
+      "note": "price 50760.79"
+    },
+    {
+      "id": "fmp.index.RUT",
+      "ok": true,
+      "note": "price 2772.9048"
+    },
+    {
+      "id": "fmp.index.VIX",
+      "ok": true,
+      "note": "live print 21.56, prev close 21.67 — excluded from regime"
+    },
+    {
+      "id": "fmp.economics.treasury-rates",
+      "ok": true,
+      "note": "last 8 sessions pulled, last 5 distinct days kept for y10hist"
+    },
+    {
+      "id": "websearch.qqq.price.attempt1",
+      "ok": false,
+      "note": "undated/conflicting QQQ quotes"
+    },
+    {
+      "id": "websearch.qqq.price.attempt2",
+      "ok": false,
+      "note": "Dec4 %-move headline only, no dollar price; omitted per fallback"
+    },
+    {
+      "id": "websearch.fomc.calendar",
+      "ok": true,
+      "note": "next meeting confirmed 8-9 Dec, none in last 7 sessions"
+    },
+    {
+      "id": "websearch.catalyst.analyst-upgrades",
+      "ok": true,
+      "note": "found Meta, Fortinet, TI, GE Vernova, BAC rating changes dated this week"
+    },
+    {
+      "id": "websearch.catalyst.fortinet.verify",
+      "ok": true,
+      "note": "3 sources agree on $240 target / Sector Outperform"
+    },
+    {
+      "id": "fmp.profile.FTNT",
+      "ok": true,
+      "note": "price 178.25, cap $131.0B"
+    },
+    {
+      "id": "fmp.profile.BE",
+      "ok": true,
+      "note": "price 215.51, cap $63.7B"
+    },
+    {
+      "id": "fmp.profile.PSX",
+      "ok": true,
+      "note": "price 251.83, cap $98.2B"
+    },
+    {
+      "id": "fmp.profile.SN",
+      "ok": true,
+      "note": "price 262.71, cap $37.0B"
+    },
+    {
+      "id": "websearch.catalyst.earnings-sweep",
+      "ok": true,
+      "note": "found CRM, FIVE, DCI, M, ZETA Dec2 roundup items"
+    },
+    {
+      "id": "fmp.profile.CRM",
+      "ok": true,
+      "note": "price 180.23 — used for cap check only, rejected for unverified reaction"
+    },
+    {
+      "id": "fmp.profile.FIVE",
+      "ok": true,
+      "note": "price 210.98, cap $11.7B — rejected for unverified reaction"
+    },
+    {
+      "id": "websearch.catalyst.crm-reaction-verify",
+      "ok": false,
+      "note": "could not confirm Dec2026 report date/reaction independently"
+    }
   ],
   "meta": {
-    "targetSession": "2026-12-04",
-    "lastSession": "2026-12-03",
-    "generatedAt": "2026-12-04T20:00:59+08:00"
+    "targetSession": "2026-12-07",
+    "lastSession": "2026-12-04"
   }
 }
