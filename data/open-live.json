@@ -1,70 +1,233 @@
 {
-  "asOf": "Fri 04 Dec 2026 · 09:41 ET · 22:41 HK",
-  "note": "Snapshot taken ~11 minutes after the 09:30 ET open (standard time). Index/VIX quotes and all 25 watchlist quotes are live FMP reads at 14:41 UTC, so these are regular-session prices, not premarket. QQQ and ES/NQ/YM/RTY futures are omitted this run: WebSearch could not return a reliable, dated, two-source QQQ price for today, and by the time of this snapshot the regular session had already opened, making any premarket futures read stale as well as unverifiable. Per the hard rule against inventing numbers, both sections are left out rather than guessed.",
-  "meta": {"schemaVersion": 1},
-  "sections": {
-    "indices": {"asOfUTC": "2026-12-04T14:41:40Z", "source": "FMP index-quote (^GSPC/^DJI/^RUT/^VIX)"},
-    "quotes": {"asOfUTC": "2026-12-04T14:41:40Z", "source": "FMP company/profile-symbol, one call per ticker"},
-    "news": {"asOfUTC": "2026-12-04T14:44:00Z", "source": "WebSearch"}
+ "asOf": "Mon 07 Dec 2026 \u00b7 09:41 ET (pre-open) \u00b7 22:41 HK",
+ "note": "Snapshot taken ~11 minutes before the 09:30 ET open (standard time) - FMP indices/VIX read at 14:41 UTC. All 25 watchlist quotes (technical picks + catalyst-alert tickers + near-misses) are live FMP company/profile-symbol reads at the same time; FMP's free-plan profile endpoint does not expose today's regular-session opening print, so `open` is omitted for every ticker per the hard rule against inventing numbers - the page's 'open print not available yet' state is correct. QQQ and ES/NQ/YM/RTY futures are omitted this run: repeated WebSearch sweeps (premarket QQQ price, premarket futures levels, Wall Street week-ahead previews) returned no quote dated to today (07 Dec 2026) from two agreeing sources - only an undated/stale Dec 4 close for QQQ and no futures levels at all. Overnight/pre-open sector and watchlist news is omitted for the same reason: multiple WebSearch sweeps (sector news, watchlist-name news, FOMC week-ahead preview, Bloom/Phillips 66/SharkNinja follow-ups) returned nothing dated to the last 12 hours with independent two-source corroboration.",
+ "sections": {
+  "indices": {
+   "asOfUTC": "2026-12-07T14:41:32Z",
+   "source": "FMP indexes/index-quote (^GSPC, ^DJI, ^RUT, ^VIX)"
   },
-  "indices": [
-    {"id": "SPX", "name": "S&P 500", "px": 7356.32, "pct": -0.67054, "prev": 7405.98},
-    {"id": "DJI", "name": "Dow Jones", "px": 51304.97, "pct": 0.2895, "prev": 51156.87},
-    {"id": "RUT", "name": "Russell 2000", "px": 2787.58107, "pct": 0.31973, "prev": 2778.69663},
-    {"id": "VIX", "name": "Volatility", "px": 19.71, "pct": 6.7714, "prev": 18.46}
-  ],
-  "futures": {},
   "quotes": {
-    "AVT": {"px": 76.28, "pct": -2.80326, "vol": 41937.19819, "avgVol": 1349423, "change": -2.2},
-    "ZS": {"px": 299.17, "pct": -1.18249, "vol": 319300.62198, "avgVol": 3139191, "change": -3.58},
-    "ETN": {"px": 347.685, "pct": -2.33842, "vol": 188129, "avgVol": 2526087, "change": -8.325},
-    "META": {"px": 643.01, "pct": 2.47008, "vol": 1681567, "avgVol": 19888714, "change": 15.50002},
-    "GDDY": {"px": 102.3779, "pct": 4.30759, "vol": 57073, "avgVol": 1997625, "change": 4.2279},
-    "ITT": {"px": 230.96, "pct": -0.68116, "vol": 13640, "avgVol": 886981, "change": -1.584},
-    "VRSN": {"px": 339.01, "pct": 3.80293, "vol": 46044.6987, "avgVol": 901556, "change": 12.42},
-    "PLTR": {"px": 181.14, "pct": -0.34659, "vol": 1936896, "avgVol": 29775635, "change": -0.63},
-    "GOOGL": {"px": 292.41, "pct": 0.23996, "vol": 3055891, "avgVol": 31136258, "change": 0.7},
-    "SNAP": {"px": 5.565, "pct": -0.80214, "vol": 1413044, "avgVol": 40296934, "change": -0.04499994},
-    "BE": {"px": 215.16, "pct": -5.29096, "vol": 2557453, "avgVol": 16875415, "change": -12.02},
-    "PSX": {"px": 249.73, "pct": -0.59706, "vol": 44454.46167, "avgVol": 3024290, "change": -1.5},
-    "SN": {"px": 259.0, "pct": 0.39149, "vol": 45926, "avgVol": 1873343, "change": 1.01},
-    "NOK": {"px": 7.895, "pct": -4.18689, "vol": 6752427, "avgVol": 75067147, "change": -0.345},
-    "GNRC": {"px": 229.63, "pct": -2.18938, "vol": 45030, "avgVol": 1254363, "change": -5.14},
-    "LTM": {"px": 48.75, "pct": -0.59135, "vol": 15040, "avgVol": 838093, "change": -0.29},
-    "SNX": {"px": 233.28, "pct": -3.84964, "vol": 25523, "avgVol": 778969, "change": -9.34},
-    "NTAP": {"px": 171.76, "pct": -1.95787, "vol": 61546.29362, "avgVol": 2395279, "change": -3.43},
-    "NTNX": {"px": 47.19, "pct": -0.81967, "vol": 42891.22984, "avgVol": 2775389, "change": -0.39},
-    "AAOI": {"px": 39.2, "pct": -10.35902, "vol": 1493547, "avgVol": 11506900, "change": -4.53},
-    "BB": {"px": 10.79, "pct": -0.36934, "vol": 1195073, "avgVol": 13412610, "change": -0.04},
-    "CIEN": {"px": 272.66, "pct": -7.06885, "vol": 234404, "avgVol": 2764662, "change": -20.74},
-    "CSCO": {"px": 108.16, "pct": -0.82523, "vol": 817207.092, "avgVol": 19656504, "change": -0.9},
-    "FFIV": {"px": 385.885, "pct": -1.53483, "vol": 90794.53461, "avgVol": 742698, "change": -6.015},
-    "FTNT": {"px": 172.78, "pct": 4.98238, "vol": 879105.96115, "avgVol": 5025535, "change": 8.2}
+   "asOfUTC": "2026-12-07T14:41:45Z",
+   "source": "FMP company/profile-symbol, one call per ticker"
+  }
+ },
+ "indices": [
+  {
+   "id": "SPX",
+   "name": "S&P 500",
+   "px": 7245.71,
+   "pct": -0.70384,
+   "prev": 7297.07
   },
-  "notes": {
-    "AVT": "Far below its pinned pivot/entry (108.64) and stop (102.62) - the 2 Oct scan's levels are stale for this name; no single new dated catalyst found, treat as a continuing slide rather than today's news.",
-    "ZS": "Still trading on CrowdStrike deal terms (all-stock, ~$43.9B, 1.135 CRWD/ZS, announced 23 Nov) - the pinned technical levels are moot for this name.",
-    "AAOI": "Part of a broad pre-market optical-communications selloff alongside CIEN - see news below.",
-    "CIEN": "Part of the same optical-communications selloff as AAOI - see news below.",
-    "FTNT": "Up sharply while most of the watchlist is red; no second source found tying this to a specific dated event - flagged as unverified cause."
+  {
+   "id": "DJI",
+   "name": "Dow Jones",
+   "px": 50747.9,
+   "pct": -0.02539362,
+   "prev": 50760.79
   },
-  "news": [
-    {
-      "tag": "Technology",
-      "top3": true,
-      "title": "Optical-networking names fall broadly in early trading",
-      "text": "Applied Optoelectronics and Ciena led a broad pre-market decline across optical-communications names; two outlets reported the group move this morning but gave different magnitudes (one had AAOI -6.3% and CIEN -5.2%, the other AAOI -6.2% and CIEN -7.6%, plus Lumentum and Coherent also lower). Live FMP reads at 14:41 UTC show the move deepened into the session: AAOI -10.4%, CIEN -7.1%, NOK -4.2%, SNX -3.8%. No single confirmed cause found - treat as sector-wide risk-off in the AI-optics trade, not a company-specific event.",
-      "names": ["AAOI", "CIEN", "NOK", "SNX"],
-      "sources": [
-        {"t": "iTiger (Tiger Brokers)", "u": "https://www.itiger.com/news/1160156081"},
-        {"t": "Longbridge", "u": "https://longbridge.com/en/news/307463285"}
-      ]
-    }
-  ],
-  "footnotes": [
-    "QQQ (NDX proxy) omitted: WebSearch returned only undated or clearly stale quotes for today; no reliable, two-source current price found.",
-    "Futures (ES/NQ/YM/RTY) omitted: the regular session had already opened by the time of this snapshot, so a premarket futures read would be stale rather than informative, and no two WebSearch sources agreed on a same-time figure.",
-    "A broader WebSearch sweep for dated, two-source news on META, PLTR, GOOGL, SNAP, BE, PSX, SN, GDDY, VRSN, ETN, ITT and the Cisco/Fortinet/F5 group turned up nothing dated to today with independent corroboration - omitted per the hard rule against inventing sourced news rather than padding to a target count.",
-    "`open` (today's regular-session opening print) is not exposed by the FMP profile-symbol endpoint on the free plan and is omitted for every ticker; the page's 'open print not available yet' state is correct, not a bug."
-  ]
+  {
+   "id": "RUT",
+   "name": "Russell 2000",
+   "px": 2756.3436,
+   "pct": -0.59725,
+   "prev": 2772.90476
+  },
+  {
+   "id": "VIX",
+   "name": "Volatility",
+   "px": 23.02,
+   "pct": 6.22981,
+   "prev": 21.67
+  }
+ ],
+ "quotes": {
+  "AVT": {
+   "px": 75,
+   "pct": -2.5721,
+   "vol": 61472,
+   "avgVol": 1352704,
+   "change": -1.98
+  },
+  "ZS": {
+   "px": 290.99,
+   "pct": -2.00377,
+   "vol": 144610.36623,
+   "avgVol": 3146548,
+   "change": -5.95
+  },
+  "ETN": {
+   "px": 329.345,
+   "pct": -3.91942,
+   "vol": 190187,
+   "avgVol": 2490871,
+   "change": -13.435
+  },
+  "META": {
+   "px": 649.16,
+   "pct": 3.7494,
+   "vol": 2353245,
+   "avgVol": 19774969,
+   "change": 23.46
+  },
+  "GDDY": {
+   "px": 100.91,
+   "pct": 0.28822,
+   "vol": 132017,
+   "avgVol": 1987136,
+   "change": 0.29
+  },
+  "ITT": {
+   "px": 227,
+   "pct": -1.77412,
+   "vol": 17426,
+   "avgVol": 885214,
+   "change": -4.1
+  },
+  "VRSN": {
+   "px": 341.9,
+   "pct": 1.32772,
+   "vol": 16089.2019,
+   "avgVol": 906332,
+   "change": 4.48
+  },
+  "PLTR": {
+   "px": 178.75,
+   "pct": 0.4665,
+   "vol": 1413493,
+   "avgVol": 29324973,
+   "change": 0.83
+  },
+  "GOOGL": {
+   "px": 289.74,
+   "pct": 1.60255,
+   "vol": 3963093,
+   "avgVol": 31153136,
+   "change": 4.57
+  },
+  "SNAP": {
+   "px": 5.47,
+   "pct": 1.8622,
+   "vol": 1392266,
+   "avgVol": 40232254,
+   "change": 0.1
+  },
+  "BE": {
+   "px": 196.095,
+   "pct": -9.00886,
+   "vol": 3517823,
+   "avgVol": 16372643,
+   "change": -19.415
+  },
+  "FTNT": {
+   "px": 180.2634,
+   "pct": 1.12954,
+   "vol": 1037493,
+   "avgVol": 4996748,
+   "change": 2.0134
+  },
+  "PSX": {
+   "px": 251.22,
+   "pct": -0.24223,
+   "vol": 68525,
+   "avgVol": 3023201,
+   "change": -0.61
+  },
+  "SN": {
+   "px": 266.38,
+   "pct": 1.39698,
+   "vol": 85075,
+   "avgVol": 1880362,
+   "change": 3.67
+  },
+  "NOK": {
+   "px": 7.77,
+   "pct": -1.89394,
+   "vol": 5125599,
+   "avgVol": 74634262,
+   "change": -0.15
+  },
+  "GNRC": {
+   "px": 216.92,
+   "pct": -4.67569,
+   "vol": 74722,
+   "avgVol": 1234073,
+   "change": -10.64
+  },
+  "LTM": {
+   "px": 48.685,
+   "pct": -0.13333,
+   "vol": 21473,
+   "avgVol": 832867,
+   "change": -0.06499863
+  },
+  "SNX": {
+   "px": 231.01,
+   "pct": 0.04330692,
+   "vol": 18295,
+   "avgVol": 763073,
+   "change": 0.1
+  },
+  "NTAP": {
+   "px": 169.43,
+   "pct": -1.73414,
+   "vol": 70820.94885,
+   "avgVol": 2375815,
+   "change": -2.99
+  },
+  "NTNX": {
+   "px": 47.709,
+   "pct": -0.75099,
+   "vol": 92625.4125,
+   "avgVol": 2782555,
+   "change": -0.361
+  },
+  "AAOI": {
+   "px": 35.97,
+   "pct": -8.35669,
+   "vol": 1353159,
+   "avgVol": 11494856,
+   "change": -3.28
+  },
+  "BB": {
+   "px": 10.6005,
+   "pct": -1.11474,
+   "vol": 946784,
+   "avgVol": 13417651,
+   "change": -0.1195
+  },
+  "CIEN": {
+   "px": 265.98001,
+   "pct": -4.32718,
+   "vol": 162895,
+   "avgVol": 2767643,
+   "change": -12.02999
+  },
+  "CSCO": {
+   "px": 112.75,
+   "pct": 3.00566,
+   "vol": 1881909,
+   "avgVol": 19729868,
+   "change": 3.29
+  },
+  "FFIV": {
+   "px": 412.14,
+   "pct": 4.10205,
+   "vol": 261063,
+   "avgVol": 757508,
+   "change": 16.24
+  }
+ },
+ "notes": {
+  "AVT": "Far below its pinned pivot/entry (108.64) and stop (102.62) - continuing slide from the brief's own note; no new dated catalyst found this run either.",
+  "ZS": "Still trading on CrowdStrike all-stock deal terms (1.135 CRWD/ZS, announced 23 Nov) - the pinned technical levels remain moot for this name.",
+  "BE": "Down ~9% premarket on top of its 1 Dec post-SpaceX-report pullback; no new dated source found for today specifically.",
+  "AAOI": "Down ~8.4%, CIEN down ~4.3% - both still part of the optical-communications-group pressure flagged in the brief's own notices; no fresh dated source confirming a same-day cause found this run."
+ },
+ "footnotes": [
+  "QQQ (NDX proxy) omitted: no WebSearch result returned a premarket/today price with two agreeing sources dated 07 Dec 2026; the only reconcilable find was a stale 04 Dec close (Google Finance + CNBC agree: $654.41, -2.64%), which is not today's price and was not written per the hard rule against inventing/estimating numbers.",
+  "Futures (ES/NQ/YM/RTY) omitted: FMP has no CME index-futures data on this plan (quote and commodity endpoints both deny access), and WebSearch returned no dated, two-source futures levels for today's pre-open session.",
+  "Overnight/pre-open news omitted: WebSearch sweeps for top-3-sector news (Technology, Communication Services, Industrials), watchlist-name news, and a Dec 8-9 FOMC week-ahead preview returned no items dated to the last 12 hours with independent two-source corroboration.",
+  "`open` (today's regular-session opening print) is not exposed by the FMP profile-symbol endpoint on the free plan and is omitted for every ticker; the page's 'open print not available yet' state is correct, not a bug."
+ ]
 }
