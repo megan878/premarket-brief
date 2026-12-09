@@ -4,84 +4,84 @@
       "id": "SPX",
       "name": "S&P 500",
       "q": {
-        "price": 7222.54,
-        "change": -74.53,
-        "pct": -1.02137,
-        "dayLow": 7200.67,
-        "dayHigh": 7265.63,
+        "price": 7257.08,
+        "change": 34.54,
+        "pct": 0.47823,
+        "dayLow": 7204.89,
+        "dayHigh": 7270.1,
         "yearHigh": 7844.52,
         "yearLow": 6316.91,
-        "ma50": 7560.9863,
-        "ma200": 7367.2603
+        "ma50": 7542.0366,
+        "ma200": 7370.9224
       },
-      "ts": 1796679459,
-      "prev": 7297.07
+      "ts": 1796765268,
+      "prev": 7222.54
     },
     {
       "id": "DJI",
       "name": "Dow Jones",
       "q": {
-        "price": 50420.61,
-        "change": -340.18,
-        "pct": -0.67016,
-        "dayLow": 50322.21,
-        "dayHigh": 50905.92,
+        "price": 50738.8,
+        "change": 318.19,
+        "pct": 0.63107,
+        "dayLow": 50262.12,
+        "dayHigh": 50771.34,
         "yearHigh": 54744.33,
         "yearLow": 45057.28,
-        "ma50": 51491.605,
-        "ma200": 50813.414
+        "ma50": 51448.59,
+        "ma200": 50827.062
       },
-      "ts": 1796680103,
-      "prev": 50760.79
+      "ts": 1796765437,
+      "prev": 50420.61
     },
     {
       "id": "RUT",
       "name": "Russell 2000",
       "q": {
-        "price": 2725.2556,
-        "change": -47.64916,
-        "pct": -1.71838,
-        "dayLow": 2720.94165,
-        "dayHigh": 2768.13402,
+        "price": 2716.4946,
+        "change": -8.7654,
+        "pct": -0.32164,
+        "dayLow": 2702.9534,
+        "dayHigh": 2730.8005,
         "yearHigh": 3069.71,
         "yearLow": 2404.99,
-        "ma50": 2776.59,
-        "ma200": 2816.897
+        "ma50": 2772.316,
+        "ma200": 2817.682
       },
-      "ts": 1796679007,
-      "prev": 2772.90476
+      "ts": 1796765407,
+      "prev": 2725.26
     },
     {
       "id": "VIX",
       "name": "Volatility",
       "q": {
-        "price": 22.24,
-        "change": -1.02,
-        "pct": -4.38521,
-        "dayLow": 21.87,
-        "dayHigh": 22.6,
+        "price": 22.74,
+        "change": 0.91,
+        "pct": 4.16858,
+        "dayLow": 22.55,
+        "dayHigh": 23.1,
         "yearHigh": 40.03,
         "yearLow": 13.38,
-        "ma50": 20.07,
-        "ma200": 18.8605
+        "ma50": 20.1858,
+        "ma200": 18.8765
       },
-      "ts": 1796730346,
-      "prev": 23.26
+      "ts": 1796816746,
+      "prev": 21.83
     }
   ],
   "macro": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "y10": 5.01,
     "y10prev": 5.01,
-    "y2": 4.79,
-    "y30": 5.37,
-    "y10path": "5.06% on 1 Dec, 5.07% on 2 Dec, 5.08% on 3 Dec, 5.01% on 4 Dec, 5.01% on 7 Dec",
+    "y2": 4.83,
+    "y30": 5.38,
+    "y10path": "5.07% on 2 Dec, 5.08% on 3 Dec, 5.01% on 4 Dec, 5.01% on 7 Dec, 5.01% on 8 Dec",
     "fed": {
       "range": "3.75-4.00%",
       "move": "hold",
       "date": "28 Oct",
       "vote": "10-2",
-      "note": "FOMC held the target range steady; dissenters Lisa Cook and Beth Hammack both wanted a 25bp hike. Chair Warsh called inflation \"elevated\" and said the Fed will cut the number of rate-setting meetings starting 2027. No new decision since — the next meeting is the Fed's own 8-9 Dec FOMC meeting, under way as this run was built (decision due after the US close on 9 Dec); nothing has been announced yet, so this block is carried forward unchanged except for the yield path. The 10Y held flat at 5.01% on 7 Dec, same as the 4 Dec close.",
+      "note": "FOMC held the target range steady; dissenters Lisa Cook and Beth Hammack both wanted a 25bp hike. Chair Warsh called inflation \"elevated\" and said the Fed will cut the number of rate-setting meetings starting 2027. No new decision since — the Fed's 8-9 Dec FOMC meeting is under way as this run was built; the decision is due later today (second day of the meeting) and has not been announced yet, so this block is carried forward unchanged except for the yield path, which was refreshed through 8 Dec (10Y held flat at 5.01%, same as 4 and 7 Dec).",
       "sources": [
         {
           "t": "InvestingLive",
@@ -99,10 +99,6 @@
     },
     "y10hist": [
       {
-        "date": "2026-12-01",
-        "y10": 5.06
-      },
-      {
         "date": "2026-12-02",
         "y10": 5.07
       },
@@ -117,240 +113,179 @@
       {
         "date": "2026-12-07",
         "y10": 5.01
+      },
+      {
+        "date": "2026-12-08",
+        "y10": 5.01
       }
     ]
   },
   "catalysts": [
     {
-      "tk": "FTNT",
-      "name": "Fortinet",
+      "tk": "S",
+      "name": "SentinelOne",
       "industry": "Software - Infrastructure",
       "sector": "Technology",
-      "ctype": "Analyst upgrade",
+      "ctype": "Earnings beat + raise",
       "cdate": "4 Dec",
       "cdateISO": "2026-12-04",
-      "what": "Scotiabank analyst Patrick Colville upgraded Fortinet to Sector Outperform from Sector Perform and raised the price target to $240 from $140, citing a multi-year enterprise-security upgrade cycle rather than a short-term spending spike. The new target implies roughly 43% upside from today's price. Shares jumped 8.3% on 4 Dec on heavy volume (9.8M shares vs a ~5.0M average), near the session high. Note: this is a single broker's target, not a multi-analyst consensus, so it is not written as analystTarget.",
+      "what": "SentinelOne's fiscal Q3 FY27 report (released after the close on 3 Dec) beat on both lines: revenue $314.7M, +22% y/y, vs ~$310M consensus; adjusted EPS $0.11 vs $0.09 consensus. Adjusted operating margin rose to 14.4% from 6.8% a year earlier and free cash flow rose 75% to $27.9M. The company raised FY27 revenue guidance to ~$1.209B and adjusted EPS guidance to ~$0.34 (from $0.30-0.32), and the board authorized a new $300M buyback. Shares jumped on the news into the 4 Dec session (sources disagree on the exact percentage, 10-20%, so only FMP's live quote is used for px/pct here).",
       "sources": [
         {
-          "t": "Unusual Whales"
+          "t": "The Motley Fool",
+          "u": "https://fool.com/investing/2026/12/04/here-is-why-sentinelone-stock-surged-on-friday"
         },
         {
-          "t": "Investing.com"
-        },
-        {
-          "t": "Goldesel.de"
+          "t": "stockanalysis.com",
+          "u": "https://stockanalysis.com/news/sentinelone-q3-fy2027-earnings-outlook-raised/"
         }
       ],
-      "cap": "$123.7B",
-      "px": 168.39,
-      "pct": -5.53156,
+      "cap": "$11.5B",
+      "px": 33.68,
+      "pct": 4.53135,
       "topSector": true
     },
     {
-      "tk": "PSX",
-      "name": "Phillips 66",
-      "industry": "Oil & Gas Refining & Marketing",
+      "tk": "LNG",
+      "name": "Cheniere Energy",
+      "industry": "Oil & Gas Midstream",
       "sector": "Energy",
-      "ctype": "Analyst upgrade",
-      "cdate": "2 Dec",
-      "cdateISO": "2026-12-02",
-      "what": "Goldman Sachs (analyst Neil Mehta) upgraded Phillips 66 to Buy from Neutral and raised its price target to $305 from $297, citing improving Mid-Continent refining operations, faster deleveraging and undervalued midstream assets plus a ~50% shareholder-return payout ratio on adjusted CFO. The new target implies roughly 22% upside from today's price; shares rose about 1.3% on the day. Goldman simultaneously downgraded peer Marathon Petroleum to Neutral.",
-      "sources": [
-        {
-          "t": "MarketBeat"
-        },
-        {
-          "t": "StreetInsider"
-        }
-      ],
-      "cap": "$97.6B",
-      "px": 250.15,
-      "pct": -0.66712,
-      "topSector": false
-    },
-    {
-      "tk": "SN",
-      "name": "SharkNinja",
-      "industry": "Furnishings, Fixtures & Appliances",
-      "sector": "Consumer Cyclical",
       "ctype": "Index add",
-      "cdate": "2 Dec",
-      "cdateISO": "2026-12-02",
-      "what": "SharkNinja joined the S&P 500 before the 2 Dec open, replacing AES (which is being acquired by a Global Infrastructure Partners/EQT Infrastructure consortium). S&P Dow Jones Indices announced the change on 23 Nov; index-fund buying ahead of and on the effective date pushed shares up as much as ~6.5% intraday.",
+      "cdate": "4 Dec",
+      "cdateISO": "2026-12-04",
+      "what": "S&P Dow Jones Indices announced on 4 Dec that Cheniere Energy will join the S&P 500 (replacing Alexandria Real Estate Equities), effective before the open on 21 Dec, as part of the quarterly rebalance; Roivant Sciences joins the same day, replacing Mosaic. Shares rose about 4.7% after hours on the announcement on index-fund buying expectations (one estimate put passive demand at roughly $11.7B of stock, though Cheniere's projected index weight is only ~0.10%).",
       "sources": [
         {
-          "t": "The Boston Globe"
+          "t": "S&P Dow Jones Indices (press release)",
+          "u": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
         },
         {
-          "t": "S&P Dow Jones Indices (press release)"
+          "t": "JournalArta",
+          "u": "https://journalarta.com/en/2026/12/05/cheniere-shares-jump-4-7-after-sp-500-inclusion-announcement/"
         }
       ],
-      "cap": "$37.2B",
-      "px": 264.23,
-      "pct": 0.57858,
+      "cap": "$66.5B",
+      "px": 325.79,
+      "pct": 1.63152,
       "topSector": false
-    },
-    {
-      "tk": "GTLB",
-      "name": "GitLab",
-      "industry": "Software - Application",
-      "sector": "Technology",
-      "ctype": "Earnings beat + raise",
-      "cdate": "1 Dec",
-      "cdateISO": "2026-12-01",
-      "what": "GitLab's Q3 FY27 report (released after the 1 Dec close) beat on both lines: revenue $293.6M, +20.2% y/y and ~4% ahead of its own guidance (Benzinga's consensus was $282.35M); adjusted EPS $0.24 vs a $0.20 consensus. Full-year FY27 revenue guidance rose to $1.156-1.158B from $1.129-1.133B, and adjusted EPS guidance rose to $0.90-0.91. Shares were up as much as 30% in the Dec1 after-hours/overnight session and closed up roughly 8-23% on 2 Dec depending on the source's intraday-vs-close read (Benzinga's intraday print was +8.24% at $51.49; Motley Fool cites a +22.7% intraday peak) — the exact closing move is not fully reconciled across sources, so only FMP's live quote is used for px/pct here.",
-      "sources": [
-        {
-          "t": "Benzinga"
-        },
-        {
-          "t": "The Motley Fool"
-        }
-      ],
-      "cap": "$8.9B",
-      "px": 53.71,
-      "pct": 0.31752,
-      "topSector": true
     }
   ],
   "bg": {
-    "FTNT": {
-      "cap": "$123.7B",
-      "what": "Fortinet designs and sells network-security hardware and software — led by its FortiGate firewall platform — to enterprise, government, telecom and other customers worldwide."
+    "S": {
+      "cap": "$11.5B",
+      "what": "SentinelOne provides an AI-powered cybersecurity platform (Singularity XDR) that unifies endpoint protection, endpoint detection and response, cloud workload protection and IoT security into one system."
     },
-    "PSX": {
-      "cap": "$97.6B",
-      "what": "Phillips 66 is a diversified energy company operating Midstream, Chemicals, Refining and Marketing & Specialties segments, including 12 refineries in the US and Europe."
-    },
-    "SN": {
-      "cap": "$37.2B",
-      "what": "SharkNinja designs and sells small-appliance and cleaning products — vacuums, air fryers, blenders, beauty and home-environment devices — under the Shark and Ninja brands."
-    },
-    "GTLB": {
-      "cap": "$8.9B",
-      "what": "GitLab provides a unified DevOps platform covering the software development lifecycle — plan, build, secure and release — for enterprise customers worldwide."
+    "LNG": {
+      "cap": "$66.5B",
+      "what": "Cheniere Energy owns and operates two major US LNG export terminals (Sabine Pass, Corpus Christi) and related pipelines, and markets LNG and natural gas globally."
     }
   },
   "notices": [
-    "VIX's FMP quote (22.24, read 8 Dec ~11:46 UTC / 19:46 HKT) is a live/pre-open print, not the 7 Dec close — the regime score uses the previous close (23.26) instead; the tile shows both.",
-    "QQQ (NDX proxy) tile omitted this run: WebSearch found only a stale Dec4-dated dollar quote ($647.61, Benzinga) and an undated, unreliable tokenized/CoinGecko price ($669.18) that disagreed by $20+ — no reliable current close from two agreeing sources, so nothing was written; the last good QQQ tile is carried forward by the builder, labelled stale.",
-    "4 catalyst alerts this run: Fortinet (FTNT), Phillips 66 (PSX) and SharkNinja (SN) are re-priced carryovers still inside their 5-session window; GitLab (GTLB, Q3 FY27 beat + raised full-year guidance, released 1 Dec, shares sharply higher into 2 Dec) is new, replacing Bloom Energy (BE). BE was dropped: its 1 Dec contract-rumor catalyst rolls out of the 5-session window after today, and the stock is now reversing hard (-9.4% today on FMP's live quote) on top of the pullback already flagged in the prior run — the thesis looks faded, not fresh. Other leads from today's sweep (SAIC, Snowflake, Ulta Beauty) were investigated and dropped — see \"considered and rejected\" below.",
-    "No FOMC meeting fell in the last 7 trading sessions. The Fed's own 8-9 Dec FOMC meeting is under way as this run was built; no decision has been announced yet, so macro.fed is carried forward unchanged except for the yield path, which was refreshed through 7 Dec (10Y held flat at 5.01%, same as the 4 Dec close)."
+    "VIX's FMP quote (22.74, read 9 Dec ~19:45 HKT / 11:45 UTC) is a live/pre-open print, not the 8 Dec close — the regime score uses the previous close (21.83) instead; the tile shows both.",
+    "QQQ (NDX proxy) tile omitted this run: WebSearch returned no two agreeing, dated current quotes (one undated Yahoo market article cited $649.73, a Trefis page showed $654.4 dated 7 Dec, and a model-based forecast page cited $596.86) — no reliable current close from two agreeing sources, so nothing was written; the builder carries the last good tile forward.",
+    "2 catalyst alerts this run, both new: SentinelOne (S, Q3 FY27 beat + raised guidance + new buyback, released after the close 3 Dec, reaction 4 Dec) and Cheniere Energy (LNG, S&P 500 index-add announced 4 Dec, effective 21 Dec). The prior run's four alerts (Fortinet, Phillips 66, SharkNinja, GitLab) are not re-surfaced today — no fresh development was found for any of them in today's sweep, so they roll off rather than being repeated; see \"considered and rejected\" below.",
+    "No FOMC meeting decision in the last 7 trading sessions yet: the Fed's own 8-9 Dec FOMC meeting is under way as this run was built (second day), with the decision expected later today and not yet announced. macro.fed is carried forward unchanged except for the yield path, refreshed through 8 Dec (10Y flat at 5.01% for a third straight session)."
   ],
+  "screenNotes": [],
   "rejected": [
-    "<b>SAIC</b> · Q3 FY27 results (released 3 Dec) beat and raised full-year revenue/EPS/EBITDA guidance, confirmed by govconwire, a SEC 8-K and a second earnings recap — but no source gave the stock's same-day price reaction, so the move itself is unverified — dropped per the two-source-on-the-reaction bar.",
-    "<b>Snowflake (SNOW)</b> · a Dec2-dated Motley Fool piece described a beat-and-raise report with 43% revenue growth, but a second independent outlet confirming the date and reaction could not be found — dropped, unverified.",
-    "<b>Ulta Beauty (ULTA)</b> · beat estimates and raised full-year guidance on 4 Dec, but the guidance midpoint ($29.15) still landed below the analyst consensus ($29.38) and shares only edged higher premarket — not a clean beat-and-raise reaction — dropped.",
-    "No qualifying \"major contract\" or \"product launch / regulatory approval\" catalysts turned up a confirmed, dated, two-sourced event inside the last 5 sessions this run."
+    "<b>Fortinet (FTNT)</b> · Scotiabank's 4 Dec upgrade/target raise was already reported in the prior run; no new development today, and FTNT also sits on the current pinned near-miss watchlist.",
+    "<b>Tesla (TSLA)</b> · CLSA upgrade and $520 target — dated 30 Nov, outside the 5-session window.",
+    "<b>Meta Platforms (META)</b> · Scotiabank upgrade and $750 target — dated 1 Dec, outside the 5-session window; also duplicates a pinned technical pick.",
+    "<b>Micron (MU)</b> · Wall Street's bullish target raises on AI-memory demand are real but no December 2026 source could be dated with confidence — multiple conflicting targets ($160–$1,250) attach to different, unclear dates.",
+    "<b>Phillips 66 (PSX), SharkNinja (SN), GitLab (GTLB)</b> · all still technically inside the 5-session window from the prior run's alerts, but no fresh news surfaced today to justify re-listing them; dropped rather than repeated.",
+    "<b>AeroVironment (AVAV)</b> · a fiscal-Q2 beat-and-raise with a reported ~15% after-hours jump was mentioned across search results but no two independently dated sources could be reconciled on the exact date.",
+    "<b>Defense-contract roundups (Lockheed, RTX, HII, L3Harris)</b> · several multi-billion-dollar award stories surfaced but none carried a confirmed date inside the 5-session window across the sources found."
   ],
   "sections": {
     "indices": {
-      "asOf": "2026-12-07",
+      "asOf": "2026-12-08",
       "source": "FMP indexes/index-quote (VIX read as a live print; previous close used for regime)"
     },
     "macro": {
-      "asOf": "2026-12-07",
-      "source": "FMP economics/treasury-rates (latest row 7 Dec)"
+      "asOf": "2026-12-08",
+      "source": "FMP economics/treasury-rates (latest row 8 Dec)"
     },
     "catalysts": {
-      "asOf": "2026-12-07",
-      "source": "FMP company/profile-symbol + WebSearch, cross-checked against named outlets (Unusual Whales, Investing.com, Goldesel.de for Fortinet; MarketBeat, StreetInsider for Phillips 66; The Boston Globe, S&P Dow Jones Indices for SharkNinja; Benzinga, The Motley Fool for GitLab)"
+      "asOf": "2026-12-08",
+      "source": "FMP company/profile-symbol + WebSearch, cross-checked against named outlets (The Motley Fool, stockanalysis.com for SentinelOne; S&P Dow Jones Indices, JournalArta for Cheniere Energy)"
     }
   },
   "fetchlog": [
     {
-      "id": "fmp.index.SPX",
+      "id": "fmp.index.GSPC",
       "ok": true,
-      "note": "price 7222.54"
+      "note": "7257.08, close ts 8 Dec 21:27 UTC"
     },
     {
       "id": "fmp.index.DJI",
       "ok": true,
-      "note": "price 50420.61"
+      "note": "50738.8, close ts 8 Dec 21:30 UTC"
     },
     {
       "id": "fmp.index.RUT",
       "ok": true,
-      "note": "price 2725.2556"
+      "note": "2716.49, close ts 8 Dec 21:30 UTC"
     },
     {
       "id": "fmp.index.VIX",
       "ok": true,
-      "note": "live print 22.24, prev close 23.26 — excluded from regime"
+      "note": "22.74, ts 9 Dec 11:45 UTC — live print, not 8 Dec close; prev 21.83 used"
     },
     {
       "id": "fmp.economics.treasury-rates",
       "ok": true,
-      "note": "last 11 sessions pulled, last 5 distinct days kept for y10hist"
+      "note": "2026-11-20 to 2026-12-08, 12 rows"
     },
     {
-      "id": "websearch.qqq.price",
+      "id": "websearch.qqq",
       "ok": false,
-      "note": "only a stale Dec4 quote and a disagreeing undated/tokenized price; omitted per fallback"
+      "note": "no two agreeing dated quotes; retried once, still no reconciled number — tile omitted"
     },
     {
-      "id": "websearch.fomc.calendar",
+      "id": "websearch.fomc",
       "ok": true,
-      "note": "8-9 Dec meeting under way, no decision announced yet"
+      "note": "confirmed Dec FOMC meeting is 8-9 Dec, decision not yet announced — fed block carried forward"
     },
     {
-      "id": "websearch.catalyst.analyst-upgrades",
+      "id": "websearch.catalysts.earnings",
+      "ok": true,
+      "note": "found SentinelOne Q3 beat+raise+buyback, 4 Dec reaction"
+    },
+    {
+      "id": "websearch.catalysts.upgrades",
+      "ok": true,
+      "note": "found Fortinet/Tesla/Meta upgrades, all rejected (dup or outside window)"
+    },
+    {
+      "id": "websearch.catalysts.contracts",
       "ok": false,
-      "note": "no dated Dec7/8 upgrade found with target >15% above price"
+      "note": "no dated major-contract story inside the 5-session window found"
     },
     {
-      "id": "websearch.catalyst.earnings-sweep",
+      "id": "websearch.catalysts.indexadd",
       "ok": true,
-      "note": "found SAIC, Snowflake, GitLab, Ulta Beauty leads"
+      "note": "found Cheniere Energy S&P 500 add, announced 4 Dec"
     },
     {
-      "id": "websearch.catalyst.contract-sweep",
+      "id": "websearch.catalysts.approvals",
       "ok": false,
-      "note": "no confirmed, dated, two-sourced major-contract catalyst this week"
+      "note": "no dated FDA approval/launch story with a clean stock reaction inside the window"
     },
     {
-      "id": "websearch.catalyst.saic.verify",
+      "id": "fmp.profile.S",
       "ok": true,
-      "note": "govconwire + SEC 8-K + 247wallst confirm 3 Dec beat and raise; no source gave the price reaction"
+      "note": "cap $11.5B, price 33.68"
     },
     {
-      "id": "websearch.catalyst.gitlab.verify",
+      "id": "fmp.profile.LNG",
       "ok": true,
-      "note": "Benzinga + Motley Fool confirm 1 Dec beat and raise, shares sharply higher"
-    },
-    {
-      "id": "fmp.profile.FTNT",
-      "ok": true,
-      "note": "price 168.39, cap $123.7B"
-    },
-    {
-      "id": "fmp.profile.PSX",
-      "ok": true,
-      "note": "price 250.15, cap $97.6B"
-    },
-    {
-      "id": "fmp.profile.SN",
-      "ok": true,
-      "note": "price 264.23, cap $37.2B"
-    },
-    {
-      "id": "fmp.profile.BE",
-      "ok": true,
-      "note": "price 195.27, pct -9.39% — reversing hard, dropped as a catalyst"
-    },
-    {
-      "id": "fmp.profile.GTLB",
-      "ok": true,
-      "note": "price 53.71, cap $8.9B"
-    },
-    {
-      "id": "fmp.profile.SAIC",
-      "ok": true,
-      "note": "price 167.00, cap $7.0B — used for cap check only, rejected for unverified reaction"
+      "note": "cap $66.5B, price 325.79"
     }
   ],
   "meta": {
-    "targetSession": "2026-12-08",
-    "lastSession": "2026-12-07"
+    "schemaVersion": 1,
+    "generatedAt": "2026-12-09T20:05:26+08:00",
+    "targetSession": "2026-12-09",
+    "lastSession": "2026-12-08"
   }
 }
