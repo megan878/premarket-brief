@@ -4,104 +4,96 @@
       "id": "SPX",
       "name": "S&P 500",
       "q": {
-        "price": 7257.08,
-        "change": 34.54,
-        "pct": 0.47823,
-        "dayLow": 7204.89,
-        "dayHigh": 7270.1,
+        "price": 7258.07,
+        "change": 0.99,
+        "pct": 0.01364185,
+        "dayLow": 7157.31,
+        "dayHigh": 7287.51,
         "yearHigh": 7844.52,
         "yearLow": 6316.91,
         "ma50": 7542.0366,
         "ma200": 7370.9224
       },
-      "ts": 1796765268,
-      "prev": 7222.54
+      "ts": 1796853162,
+      "prev": 7257.08
     },
     {
       "id": "DJI",
       "name": "Dow Jones",
       "q": {
-        "price": 50738.8,
-        "change": 318.19,
-        "pct": 0.63107,
-        "dayLow": 50262.12,
-        "dayHigh": 50771.34,
+        "price": 50735.17,
+        "change": -3.63,
+        "pct": -0.00715429,
+        "dayLow": 50151.32,
+        "dayHigh": 50979.72,
         "yearHigh": 54744.33,
         "yearLow": 45057.28,
-        "ma50": 51448.59,
-        "ma200": 50827.062
+        "ma50": 51436.297,
+        "ma200": 50834.863
       },
-      "ts": 1796765437,
-      "prev": 50420.61
+      "ts": 1796853179,
+      "prev": 50738.8
     },
     {
       "id": "RUT",
       "name": "Russell 2000",
       "q": {
-        "price": 2716.4946,
-        "change": -8.7654,
-        "pct": -0.32164,
-        "dayLow": 2702.9534,
-        "dayHigh": 2730.8005,
+        "price": 2734.8547,
+        "change": 18.3601,
+        "pct": 0.67587,
+        "dayLow": 2699.6953,
+        "dayHigh": 2742.052,
         "yearHigh": 3069.71,
         "yearLow": 2404.99,
         "ma50": 2772.316,
         "ma200": 2817.682
       },
-      "ts": 1796765407,
-      "prev": 2725.26
+      "ts": 1796851808,
+      "prev": 2716.4946
     },
     {
       "id": "VIX",
       "name": "Volatility",
       "q": {
-        "price": 22.74,
-        "change": 0.91,
-        "pct": 4.16858,
-        "dayLow": 22.55,
-        "dayHigh": 23.1,
+        "price": 21.37,
+        "change": 0.64,
+        "pct": 3.08731,
+        "dayLow": 20.97,
+        "dayHigh": 22.16,
         "yearHigh": 40.03,
         "yearLow": 13.38,
-        "ma50": 20.1858,
-        "ma200": 18.8765
+        "ma50": 20.2736,
+        "ma200": 18.88085
       },
-      "ts": 1796816746,
-      "prev": 21.83
+      "ts": 1796903146,
+      "prev": 20.73
     }
   ],
   "macro": {
-    "date": "2026-12-08",
-    "y10": 5.01,
+    "date": "2026-12-09",
+    "y10": 4.92,
     "y10prev": 5.01,
-    "y2": 4.83,
-    "y30": 5.38,
-    "y10path": "5.07% on 2 Dec, 5.08% on 3 Dec, 5.01% on 4 Dec, 5.01% on 7 Dec, 5.01% on 8 Dec",
+    "y2": 4.78,
+    "y30": 5.31,
+    "y10path": "5.08% on 3 Dec, 5.01% on 4 Dec, 5.01% on 7 Dec, 5.01% on 8 Dec, 4.92% on 9 Dec",
     "fed": {
-      "range": "3.75-4.00%",
-      "move": "hold",
-      "date": "28 Oct",
-      "vote": "10-2",
-      "note": "FOMC held the target range steady; dissenters Lisa Cook and Beth Hammack both wanted a 25bp hike. Chair Warsh called inflation \"elevated\" and said the Fed will cut the number of rate-setting meetings starting 2027. No new decision since — the Fed's 8-9 Dec FOMC meeting is under way as this run was built; the decision is due later today (second day of the meeting) and has not been announced yet, so this block is carried forward unchanged except for the yield path, which was refreshed through 8 Dec (10Y held flat at 5.01%, same as 4 and 7 Dec).",
+      "range": "4.00-4.25%",
+      "move": "hike",
+      "date": "9 Dec",
+      "vote": "12-0",
+      "note": "FOMC raised the target range by 25bp to 4.00-4.25% at the 8-9 Dec meeting — the first hike since September and a reversal from October's hold (which had drawn two hawkish dissents wanting a hike); this vote was unanimous. Chair Warsh's statement cited inflation still elevated and economic activity expanding at a strong pace. The Summary of Economic Projections shows median PCE inflation at 3.7% this year falling to 2.4% next year, and the median fed funds rate reaching 4.6% by end-2027 (implying roughly two more 25bp hikes in 2027). The Board separately raised the interest rate on reserve balances to 4.15%, effective 10 Dec. Next meeting 27-28 Jan 2027. Other web-search summaries of this decision were badly garbled (one claimed a 10-2 hold at 3.75-4.00%, another a 9-3 hold at 3.50-3.75%) and were discarded in favor of the Fed's own statement.",
       "sources": [
         {
-          "t": "InvestingLive",
-          "u": "https://investinglive.com/central-banks/the-full-statement-from-the-october-2026-fomc-rate-decision/"
+          "t": "Federal Reserve (FOMC statement)",
+          "u": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
         },
         {
-          "t": "Admiral Markets",
-          "u": "https://admiralmarkets.com/analytics/traders-blog/fomc-october-2026-fed-holds-rates"
-        },
-        {
-          "t": "Federal Reserve (meeting calendar)",
-          "u": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+          "t": "stockanalysis.com",
+          "u": "https://stockanalysis.com/news/fed-raises-rates-december-2026/"
         }
       ]
     },
     "y10hist": [
-      {
-        "date": "2026-12-02",
-        "y10": 5.07
-      },
       {
         "date": "2026-12-03",
         "y10": 5.08
@@ -117,124 +109,99 @@
       {
         "date": "2026-12-08",
         "y10": 5.01
+      },
+      {
+        "date": "2026-12-09",
+        "y10": 4.92
       }
     ]
   },
   "catalysts": [
     {
-      "tk": "S",
-      "name": "SentinelOne",
-      "industry": "Software - Infrastructure",
-      "sector": "Technology",
+      "tk": "ULTA",
+      "name": "Ulta Beauty",
+      "industry": "Specialty Retail",
+      "sector": "Consumer Cyclical",
       "ctype": "Earnings beat + raise",
       "cdate": "4 Dec",
       "cdateISO": "2026-12-04",
-      "what": "SentinelOne's fiscal Q3 FY27 report (released after the close on 3 Dec) beat on both lines: revenue $314.7M, +22% y/y, vs ~$310M consensus; adjusted EPS $0.11 vs $0.09 consensus. Adjusted operating margin rose to 14.4% from 6.8% a year earlier and free cash flow rose 75% to $27.9M. The company raised FY27 revenue guidance to ~$1.209B and adjusted EPS guidance to ~$0.34 (from $0.30-0.32), and the board authorized a new $300M buyback. Shares jumped on the news into the 4 Dec session (sources disagree on the exact percentage, 10-20%, so only FMP's live quote is used for px/pct here).",
+      "what": "Ulta Beauty's fiscal Q3 2026 report (released after the close 3 Dec) beat on both lines: revenue $3.08B, +7.8% y/y, vs ~$3.0B consensus; adjusted EPS $5.90 vs ~$5.63-5.69 consensus. Comparable sales rose 5.8%, led by a double-digit gain in fragrance, and the company opened its first international stores (Mexico, via a joint venture). Ulta raised its FY26 net sales growth outlook to 7.9-8.0% (from 6.7-7.2%) and diluted EPS guidance to $29.05-$29.25 — the midpoint still sits slightly below the $29.38 analyst consensus. Shares were up modestly in after-hours trading on the print; FMP's live quote is used for px/pct here, not a verified regular-session reaction.",
       "sources": [
         {
-          "t": "The Motley Fool",
-          "u": "https://fool.com/investing/2026/12/04/here-is-why-sentinelone-stock-surged-on-friday"
+          "t": "Benzinga",
+          "u": "https://www.benzinga.com/node/63856815"
         },
         {
-          "t": "stockanalysis.com",
-          "u": "https://stockanalysis.com/news/sentinelone-q3-fy2027-earnings-outlook-raised/"
+          "t": "Finimize",
+          "u": "https://finimize.com/content/ulta-beauty-raised-its-outlook-by-chasing-value-shoppers"
         }
       ],
-      "cap": "$11.5B",
-      "px": 33.68,
-      "pct": 4.53135,
-      "topSector": true
-    },
-    {
-      "tk": "LNG",
-      "name": "Cheniere Energy",
-      "industry": "Oil & Gas Midstream",
-      "sector": "Energy",
-      "ctype": "Index add",
-      "cdate": "4 Dec",
-      "cdateISO": "2026-12-04",
-      "what": "S&P Dow Jones Indices announced on 4 Dec that Cheniere Energy will join the S&P 500 (replacing Alexandria Real Estate Equities), effective before the open on 21 Dec, as part of the quarterly rebalance; Roivant Sciences joins the same day, replacing Mosaic. Shares rose about 4.7% after hours on the announcement on index-fund buying expectations (one estimate put passive demand at roughly $11.7B of stock, though Cheniere's projected index weight is only ~0.10%).",
-      "sources": [
-        {
-          "t": "S&P Dow Jones Indices (press release)",
-          "u": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
-        },
-        {
-          "t": "JournalArta",
-          "u": "https://journalarta.com/en/2026/12/05/cheniere-shares-jump-4-7-after-sp-500-inclusion-announcement/"
-        }
-      ],
-      "cap": "$66.5B",
-      "px": 325.79,
-      "pct": 1.63152,
+      "cap": "$27.6B",
+      "px": 657.96,
+      "pct": -0.67629,
       "topSector": false
     }
   ],
   "bg": {
-    "S": {
-      "cap": "$11.5B",
-      "what": "SentinelOne provides an AI-powered cybersecurity platform (Singularity XDR) that unifies endpoint protection, endpoint detection and response, cloud workload protection and IoT security into one system."
-    },
-    "LNG": {
-      "cap": "$66.5B",
-      "what": "Cheniere Energy owns and operates two major US LNG export terminals (Sabine Pass, Corpus Christi) and related pipelines, and markets LNG and natural gas globally."
+    "ULTA": {
+      "cap": "$27.6B",
+      "what": "Ulta Beauty is a specialty retailer of cosmetics, fragrance, skincare, haircare and salon services across roughly 1,300+ US stores and online, selling both prestige and mass-market beauty brands plus its own private-label lines."
     }
   },
   "notices": [
-    "VIX's FMP quote (22.74, read 9 Dec ~19:45 HKT / 11:45 UTC) is a live/pre-open print, not the 8 Dec close — the regime score uses the previous close (21.83) instead; the tile shows both.",
-    "QQQ (NDX proxy) tile omitted this run: WebSearch returned no two agreeing, dated current quotes (one undated Yahoo market article cited $649.73, a Trefis page showed $654.4 dated 7 Dec, and a model-based forecast page cited $596.86) — no reliable current close from two agreeing sources, so nothing was written; the builder carries the last good tile forward.",
-    "2 catalyst alerts this run, both new: SentinelOne (S, Q3 FY27 beat + raised guidance + new buyback, released after the close 3 Dec, reaction 4 Dec) and Cheniere Energy (LNG, S&P 500 index-add announced 4 Dec, effective 21 Dec). The prior run's four alerts (Fortinet, Phillips 66, SharkNinja, GitLab) are not re-surfaced today — no fresh development was found for any of them in today's sweep, so they roll off rather than being repeated; see \"considered and rejected\" below.",
-    "No FOMC meeting decision in the last 7 trading sessions yet: the Fed's own 8-9 Dec FOMC meeting is under way as this run was built (second day), with the decision expected later today and not yet announced. macro.fed is carried forward unchanged except for the yield path, refreshed through 8 Dec (10Y flat at 5.01% for a third straight session)."
+    "VIX's FMP quote (21.37, read 10 Dec ~19:45 HKT / 11:45 UTC) is a live/pre-open print, not the 9 Dec close — the regime score uses the previous close (20.73) instead; the tile shows both.",
+    "QQQ (NDX proxy) tile omitted this run: WebSearch returned no two agreeing, dated current quotes (financialcontent.com showed a stale $674.76 dated 10 Nov; investing.com, Kraken and eToro showed conflicting undated figures of $623.52/$714.89/$717.54) — no reliable current close from two agreeing sources, so nothing was written; the builder carries the last good tile forward.",
+    "FOMC raised rates 25bp to 4.00-4.25% on 9 Dec (vote 12-0) — the first hike since September, reversing October's hold. Confirmed directly against the Federal Reserve's own statement and cross-checked against stockanalysis.com; macro.fed updated. Several other web-search summaries of this decision were badly garbled (one claimed a 10-2 hold at 3.75-4.00%, another a 9-3 hold at 3.50-3.75%, a third claimed the meeting hadn't happened yet) and were discarded in favor of the primary source.",
+    "1 catalyst alert this run, new: Ulta Beauty (ULTA, fiscal Q3 beat + raised guidance, released after the close 3 Dec, reaction 4 Dec). The prior run's two alerts (SentinelOne, Cheniere Energy) are not re-surfaced today — no fresh development was found for either in today's sweep, so they roll off rather than being repeated; see \"considered and rejected\" below."
   ],
   "screenNotes": [],
   "rejected": [
-    "<b>Fortinet (FTNT)</b> · Scotiabank's 4 Dec upgrade/target raise was already reported in the prior run; no new development today, and FTNT also sits on the current pinned near-miss watchlist.",
-    "<b>Tesla (TSLA)</b> · CLSA upgrade and $520 target — dated 30 Nov, outside the 5-session window.",
+    "<b>SentinelOne (S), Cheniere Energy (LNG)</b> · both still technically inside the 5-session window from the prior run, but no fresh news surfaced today to justify re-listing them; dropped rather than repeated.",
     "<b>Meta Platforms (META)</b> · Scotiabank upgrade and $750 target — dated 1 Dec, outside the 5-session window; also duplicates a pinned technical pick.",
-    "<b>Micron (MU)</b> · Wall Street's bullish target raises on AI-memory demand are real but no December 2026 source could be dated with confidence — multiple conflicting targets ($160–$1,250) attach to different, unclear dates.",
-    "<b>Phillips 66 (PSX), SharkNinja (SN), GitLab (GTLB)</b> · all still technically inside the 5-session window from the prior run's alerts, but no fresh news surfaced today to justify re-listing them; dropped rather than repeated.",
-    "<b>AeroVironment (AVAV)</b> · a fiscal-Q2 beat-and-raise with a reported ~15% after-hours jump was mentioned across search results but no two independently dated sources could be reconciled on the exact date.",
-    "<b>Defense-contract roundups (Lockheed, RTX, HII, L3Harris)</b> · several multi-billion-dollar award stories surfaced but none carried a confirmed date inside the 5-session window across the sources found."
+    "<b>Fortinet (FTNT)</b> · Scotiabank upgrade already reported previously; no new development today, and FTNT sits on the current pinned near-miss watchlist.",
+    "<b>Tesla (TSLA)</b> · CLSA upgrade and $520 target — dated 30 Nov, outside the 5-session window.",
+    "<b>MongoDB (MDB)</b> · fiscal Q3 beat + raised guidance, but reported/reacted 1 Dec — outside the 5-session window.",
+    "<b>Cerebras Systems</b> · Nvidia computing-alliance news — dated 1 Dec, outside the 5-session window."
   ],
   "sections": {
     "indices": {
-      "asOf": "2026-12-08",
+      "asOf": "2026-12-09",
       "source": "FMP indexes/index-quote (VIX read as a live print; previous close used for regime)"
     },
     "macro": {
-      "asOf": "2026-12-08",
-      "source": "FMP economics/treasury-rates (latest row 8 Dec)"
+      "asOf": "2026-12-09",
+      "source": "FMP economics/treasury-rates (latest row 9 Dec) + WebSearch cross-checked against federalreserve.gov for the 9 Dec FOMC decision"
     },
     "catalysts": {
-      "asOf": "2026-12-08",
-      "source": "FMP company/profile-symbol + WebSearch, cross-checked against named outlets (The Motley Fool, stockanalysis.com for SentinelOne; S&P Dow Jones Indices, JournalArta for Cheniere Energy)"
+      "asOf": "2026-12-09",
+      "source": "FMP company/profile-symbol + WebSearch, cross-checked against named outlets (Benzinga, Finimize for Ulta Beauty)"
     }
   },
   "fetchlog": [
     {
       "id": "fmp.index.GSPC",
       "ok": true,
-      "note": "7257.08, close ts 8 Dec 21:27 UTC"
+      "note": "7258.07, close ts 9 Dec 21:52 UTC"
     },
     {
       "id": "fmp.index.DJI",
       "ok": true,
-      "note": "50738.8, close ts 8 Dec 21:30 UTC"
+      "note": "50735.17, close ts 9 Dec 21:52 UTC"
     },
     {
       "id": "fmp.index.RUT",
       "ok": true,
-      "note": "2716.49, close ts 8 Dec 21:30 UTC"
+      "note": "2734.85, close ts 9 Dec 21:30 UTC"
     },
     {
       "id": "fmp.index.VIX",
       "ok": true,
-      "note": "22.74, ts 9 Dec 11:45 UTC — live print, not 8 Dec close; prev 21.83 used"
+      "note": "21.37, ts 10 Dec 11:45 UTC — live print, not 9 Dec close; prev 20.73 used"
     },
     {
       "id": "fmp.economics.treasury-rates",
       "ok": true,
-      "note": "2026-11-20 to 2026-12-08, 12 rows"
+      "note": "2026-11-20 to 2026-12-09, 13 rows"
     },
     {
       "id": "websearch.qqq",
@@ -244,17 +211,17 @@
     {
       "id": "websearch.fomc",
       "ok": true,
-      "note": "confirmed Dec FOMC meeting is 8-9 Dec, decision not yet announced — fed block carried forward"
+      "note": "confirmed 8-9 Dec FOMC meeting raised rates 25bp to 4.00-4.25%, vote 12-0; cross-checked federalreserve.gov statement vs stockanalysis.com after several garbled/conflicting summaries were discarded"
     },
     {
       "id": "websearch.catalysts.earnings",
       "ok": true,
-      "note": "found SentinelOne Q3 beat+raise+buyback, 4 Dec reaction"
+      "note": "found Ulta Beauty Q3 beat+raise, 4 Dec reaction"
     },
     {
       "id": "websearch.catalysts.upgrades",
       "ok": true,
-      "note": "found Fortinet/Tesla/Meta upgrades, all rejected (dup or outside window)"
+      "note": "found Meta/Fortinet/Tesla upgrades, all rejected (dup or outside window)"
     },
     {
       "id": "websearch.catalysts.contracts",
@@ -263,8 +230,8 @@
     },
     {
       "id": "websearch.catalysts.indexadd",
-      "ok": true,
-      "note": "found Cheniere Energy S&P 500 add, announced 4 Dec"
+      "ok": false,
+      "note": "no new index-add story inside the 5-session window found; checked for SentinelOne/Cheniere follow-up, none found"
     },
     {
       "id": "websearch.catalysts.approvals",
@@ -272,20 +239,15 @@
       "note": "no dated FDA approval/launch story with a clean stock reaction inside the window"
     },
     {
-      "id": "fmp.profile.S",
+      "id": "fmp.profile.ULTA",
       "ok": true,
-      "note": "cap $11.5B, price 33.68"
-    },
-    {
-      "id": "fmp.profile.LNG",
-      "ok": true,
-      "note": "cap $66.5B, price 325.79"
+      "note": "cap $27.6B, price 657.96"
     }
   ],
   "meta": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-09T20:05:26+08:00",
-    "targetSession": "2026-12-09",
-    "lastSession": "2026-12-08"
+    "generatedAt": "2026-12-10T20:06:19+08:00",
+    "targetSession": "2026-12-10",
+    "lastSession": "2026-12-09"
   }
 }
