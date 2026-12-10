@@ -1,52 +1,350 @@
 {
   "asOf": "2026-12-09",
-  "note": "QQQ, ES/NQ/YM/RTY futures and overnight/pre-open news omitted this run: repeated WebSearch sweeps (QQQ live price, ES/NQ/YM/RTY futures levels, top-3-sector news, watchlist-name news, Fed-decision-day context) returned either undated results or dated results with no verifiable absolute price level / no second agreeing source with matching figures, so nothing was written per the hard rule against publishing an unverified number. Indices and all 24 watchlist quotes (10 technical picks + 2 catalyst-alert tickers + 12 near-misses) were read live via FMP around 14:41 UTC, about 11 minutes after the 09:30 ET open.",
-  "meta": {"schemaVersion": 1},
+  "note": "Indices + all 23 watchlist quotes (10 technical picks + 1 catalyst-alert ticker (ULTA) + 12 near-misses) read live via FMP company/profile-symbol around 14:41-14:43 UTC (~9:41-9:43am ET, ~11 min after the 9:30 ET open). QQQ, ES/NQ/YM/RTY futures and overnight/pre-open news all omitted this run: repeated WebSearch sweeps found either undated results, results disagreeing beyond reconciliation, or (futures) percentage moves with no absolute price level and no RTY data at all -- nothing cleared the two-source, dated verification bar, so nothing was written per the hard rule against publishing an unverified number.",
+  "meta": {
+    "schemaVersion": 1
+  },
   "sections": {
-    "indices": {"asOfUTC": "2026-12-09T14:41:11Z", "source": "FMP indexes/index-quote"},
-    "quotes": {"asOfUTC": "2026-12-09T14:42:00Z", "source": "FMP company/profile-symbol, one call per ticker (batch symbols param not supported)"}
+    "indices": {
+      "asOfUTC": "2026-12-10T14:43:00Z",
+      "source": "FMP indexes/index-quote"
+    },
+    "quotes": {
+      "asOfUTC": "2026-12-10T14:43:00Z",
+      "source": "FMP company/profile-symbol"
+    }
   },
   "indices": [
-    {"id": "SPX", "name": "S&P 500", "px": 7262.34, "pct": 0.07248, "prev": 7257.08},
-    {"id": "DJI", "name": "Dow Jones", "px": 50728.72, "pct": -0.01987, "prev": 50738.8},
-    {"id": "RUT", "name": "Russell 2000", "px": 2723.11801, "pct": 0.24383, "prev": 2716.49443},
-    {"id": "VIX", "name": "Volatility", "px": 21.33, "pct": -2.29043, "prev": 21.83}
+    {
+      "id": "SPX",
+      "name": "S&P 500",
+      "px": 7263.34,
+      "pct": 0.07260883,
+      "prev": 7258.07
+    },
+    {
+      "id": "DJI",
+      "name": "Dow Jones",
+      "px": 50464.99,
+      "pct": -0.53253,
+      "prev": 50735.17
+    },
+    {
+      "id": "RUT",
+      "name": "Russell 2000",
+      "px": 2710.23665,
+      "pct": -0.90016,
+      "prev": 2734.85476
+    },
+    {
+      "id": "VIX",
+      "name": "Volatility",
+      "px": 20.35,
+      "pct": -1.83309,
+      "prev": 20.73
+    }
   ],
   "futures": {},
   "quotes": {
-    "AVT": {"px": 76.35, "pct": 0.57963, "vol": 11753.1518, "avgVol": 1358916, "change": 0.44},
-    "ZS": {"px": 278.9505, "pct": -2.92647, "vol": 125901.52923, "avgVol": 3142901, "change": -8.4095},
-    "ETN": {"px": 330.63, "pct": 0.48933, "vol": 224500.59059, "avgVol": 2480366, "change": 1.61},
-    "META": {"px": 657.26, "pct": -0.50861, "vol": 859078, "avgVol": 19480896, "change": -3.36},
-    "GDDY": {"px": 102.46, "pct": 2.05179, "vol": 259642.98992, "avgVol": 1983147, "change": 2.06},
-    "ITT": {"px": 230.71, "pct": 0.75992, "vol": 40585.13899, "avgVol": 879899, "change": 1.74},
-    "VRSN": {"px": 330.0, "pct": -0.35931, "vol": 14453, "avgVol": 908854, "change": -1.19},
-    "PLTR": {"px": 185.78, "pct": 0.73745, "vol": 1359181.61365, "avgVol": 29174476, "change": 1.36},
-    "GOOGL": {"px": 283.75, "pct": -0.28115, "vol": 5248098, "avgVol": 30917696, "change": -0.8},
-    "SNAP": {"px": 5.23, "pct": -1.50659, "vol": 1810140, "avgVol": 40229706, "change": -0.08},
-    "LNG": {"px": 327.93, "pct": 0.65686, "vol": 65796.74237, "avgVol": 2002199, "change": 2.14},
-    "S": {"px": 33.165, "pct": -1.5291, "vol": 830350.10503, "avgVol": 10696430, "change": -0.515},
-    "NOK": {"px": 8.0, "pct": 2.04082, "vol": 6186350, "avgVol": 73620183, "change": 0.16},
-    "GNRC": {"px": 216.39, "pct": 1.7444, "vol": 18127.21263, "avgVol": 1214855, "change": 3.71},
-    "LTM": {"px": 48.75, "pct": 1.62602, "vol": 23022, "avgVol": 832445, "change": 0.78},
-    "SNX": {"px": 230.15, "pct": -0.08682, "vol": 6650.18513, "avgVol": 760823, "change": -0.2},
-    "NTAP": {"px": 178.59, "pct": 1.31616, "vol": 69595, "avgVol": 2375265, "change": 2.32},
-    "NTNX": {"px": 47.43, "pct": -1.06383, "vol": 76094.4741, "avgVol": 2788643, "change": -0.51},
-    "AAOI": {"px": 35.89, "pct": 1.88786, "vol": 771091.05199, "avgVol": 11464179, "change": 0.665},
-    "BB": {"px": 11.12, "pct": 0.0, "vol": 1293334, "avgVol": 13315336, "change": 0.0},
-    "CIEN": {"px": 266.05, "pct": 0.87586, "vol": 107851.07552, "avgVol": 2777334, "change": 2.31},
-    "CSCO": {"px": 117.6099, "pct": 0.51269, "vol": 1283246.7176, "avgVol": 19719728, "change": 0.5999},
-    "FFIV": {"px": 407.92001, "pct": -1.11749, "vol": 66500, "avgVol": 787372, "change": -4.60999},
-    "FTNT": {"px": 179.33, "pct": -2.83113, "vol": 395241.58954, "avgVol": 5012824, "change": -5.225}
+    "AVT": {
+      "px": 76.33,
+      "pct": -0.13084,
+      "vol": 14503.99365,
+      "avgVol": 1358049,
+      "change": -0.1
+    },
+    "ZS": {
+      "px": 275.78,
+      "pct": 0.25812,
+      "vol": 94691.48644,
+      "avgVol": 3133054,
+      "change": 0.71
+    },
+    "ETN": {
+      "px": 334.08,
+      "pct": -0.73687,
+      "vol": 56170.65378,
+      "avgVol": 2462134,
+      "change": -2.48
+    },
+    "META": {
+      "px": 668.2899,
+      "pct": 2.6291,
+      "vol": 1748716.74782,
+      "avgVol": 19398504,
+      "change": 17.1199
+    },
+    "GDDY": {
+      "px": 103.37,
+      "pct": 1.24388,
+      "vol": 41440,
+      "avgVol": 2111420,
+      "change": 1.27
+    },
+    "ITT": {
+      "px": 226.7231,
+      "pct": -1.61296,
+      "vol": 77940.53654,
+      "avgVol": 883387,
+      "change": -3.7169
+    },
+    "VRSN": {
+      "px": 325.61,
+      "pct": -0.50115,
+      "vol": 11537.29042,
+      "avgVol": 908146,
+      "change": -1.64
+    },
+    "PLTR": {
+      "px": 189.99,
+      "pct": 0.8386,
+      "vol": 1588065,
+      "avgVol": 29036891,
+      "change": 1.58
+    },
+    "GOOGL": {
+      "px": 282.125,
+      "pct": -0.14688,
+      "vol": 5557529,
+      "avgVol": 30852818,
+      "change": -0.415
+    },
+    "SNAP": {
+      "px": 5.27,
+      "pct": -1.1257,
+      "vol": 951691,
+      "avgVol": 40212187,
+      "change": -0.06000002
+    },
+    "ULTA": {
+      "px": 643.48,
+      "pct": -2.20074,
+      "vol": 31349.24094,
+      "avgVol": 546426,
+      "change": -14.48
+    },
+    "NOK": {
+      "px": 7.95,
+      "pct": -0.50063,
+      "vol": 4954827,
+      "avgVol": 73472154,
+      "change": -0.04
+    },
+    "GNRC": {
+      "px": 215.145,
+      "pct": -3.00701,
+      "vol": 31681.41912,
+      "avgVol": 1205195,
+      "change": -6.67
+    },
+    "LTM": {
+      "px": 50.1439,
+      "pct": -0.88179,
+      "vol": 35415.54776,
+      "avgVol": 832445,
+      "change": -0.4461
+    },
+    "SNX": {
+      "px": 234.3228,
+      "pct": -0.46606,
+      "vol": 6244.32127,
+      "avgVol": 760887,
+      "change": -1.0972
+    },
+    "NTAP": {
+      "px": 181.04,
+      "pct": 0.12167,
+      "vol": 49475.27038,
+      "avgVol": 2369037,
+      "change": 0.22
+    },
+    "NTNX": {
+      "px": 47.735,
+      "pct": 0.11535,
+      "vol": 27395.66227,
+      "avgVol": 2800717,
+      "change": 0.055
+    },
+    "AAOI": {
+      "px": 37.5,
+      "pct": 1.2966,
+      "vol": 1325460.86993,
+      "avgVol": 11427484,
+      "change": 0.48
+    },
+    "BB": {
+      "px": 10.73,
+      "pct": 0.09328358,
+      "vol": 439526.04987,
+      "avgVol": 13330599,
+      "change": 0.01
+    },
+    "CIEN": {
+      "px": 247.98,
+      "pct": -6.15705,
+      "vol": 967780,
+      "avgVol": 2794919,
+      "change": -16.27
+    },
+    "CSCO": {
+      "px": 120.5,
+      "pct": -0.05805756,
+      "vol": 1225821,
+      "avgVol": 19888797,
+      "change": -0.07
+    },
+    "FFIV": {
+      "px": 402.92,
+      "pct": 0.40119,
+      "vol": 21488.21084,
+      "avgVol": 792438,
+      "change": 1.61
+    },
+    "FTNT": {
+      "px": 177.305,
+      "pct": 0.85035,
+      "vol": 295284,
+      "avgVol": 5013205,
+      "change": 1.495
+    }
   },
   "notes": {},
   "news": [],
   "footnotes": [
-    "QQQ (NDX proxy) omitted: WebSearch returned no premarket/live price for today dated and corroborated by two agreeing sources (results were stale, undated, or disagreed by a wide margin). The last good QQQ tile is carried forward by the builder, labelled stale.",
-    "Futures (ES/NQ/YM/RTY) omitted: FMP has no CME index-futures data on this plan (both quote and commodity endpoints deny access). WebSearch found two broadly agreeing sources for ES/NQ/YM percentage moves this morning (Nasdaq-100 futures roughly -1.0%, S&P 500 futures roughly -0.56%, Dow futures roughly -0.4%, driven by a chip/cybersecurity-led pre-Fed selloff), and only one source for RTY — but no source gave an absolute futures price level (points) for any of the four contracts, only percentages, so nothing verifiable enough to write as `px` was found; the section is omitted rather than estimated.",
-    "Overnight/pre-open news omitted: WebSearch sweeps for top-3-sector news (Technology, Communication Services, Industrials), watchlist-name news (the 10 technical picks, SentinelOne, Cheniere Energy, and the 12 near-miss names), and a Fed-decision-day context check returned no item dated to the last 12 hours with independent two-source corroboration tied to a specific name or sector move — only stale, undated, or single-source results (e.g. Nvidia's delayed 10-Q and internal-control disclosure, and Tesla ending SpaceX merger talks, both dated 7 Dec, outside the window, and neither tied to a watchlist name or today's top-3 sectors).",
-    "The Fed's own 8-9 Dec FOMC meeting concludes today; the rate decision is due at 2pm ET (after this snapshot was taken) and had not been announced as of this read. Market commentary found this morning across sources frames today's pre-open weakness in chip and cybersecurity names as positioning ahead of that decision, but no single dated, two-source item could be reconciled well enough to write as a discrete news card.",
+    "QQQ (NDX proxy) omitted: WebSearch's most recent dated quote was a stale 10 Nov close ($674.76); other results were undated or wildly disagreeing. The last good QQQ tile is carried forward by the builder, labelled stale.",
+    "Futures (ES/NQ/YM/RTY) omitted: FMP has no CME index-futures data on this plan (both quote and commodity endpoints deny access). WebSearch found two dated sources (AOL; TMGM, timestamped 2026-12-10 08:55 ET) broadly agreeing that Dow/S&P/Nasdaq-100 futures were lower ahead of today's CPI report following Wednesday's Fed hike (Dow roughly -0.7 to -0.79%, S&P roughly -0.6 to -0.78%, Nasdaq-100 roughly -0.9 to -1.24%), but neither gave an absolute futures price level (points) for any contract, and no source at all was found for RTY -- so nothing verifiable enough to write as `px` was found; the section is omitted rather than estimated.",
+    "Overnight/pre-open news omitted: WebSearch sweeps for top-3-sector news (Technology, Communication Services, Industrials), watchlist-name news (the 10 technical picks, ULTA, and the 12 near-miss names) and a Fed/CPI macro check returned no item dated to the last 12 hours with independent two-source corroboration tied to a specific name or sector move. The clearest macro thread -- futures lower ahead of today's CPI report after Wednesday's 25bp Fed hike -- has only one clearly-dated source (TMGM); a second candidate (AOL) referenced Jensen Huang's congressional hearing as upcoming, but that hearing actually took place 1-3 Dec, so its dateline could not be trusted as today's and it was dropped rather than used as the second source.",
     "`open` (today's regular-session opening print) is not exposed by the FMP profile-symbol endpoint on the free plan and is omitted for every ticker; the page's 'open print not available yet' state is correct, not a bug.",
-    "FMP's company/profile-symbol endpoint does not support a batched/comma-separated symbol list on this plan (confirmed today) — each of the 24 watchlist tickers plus 4 indices was fetched with its own call."
+    "FMP's company/profile-symbol endpoint does not support a batched/comma-separated symbol list on this plan -- each of the 23 watchlist tickers plus 4 indices was fetched with its own call."
+  ],
+  "fetchlog": [
+    {
+      "id": "fmp.index.GSPC",
+      "ok": true
+    },
+    {
+      "id": "fmp.index.DJI",
+      "ok": true
+    },
+    {
+      "id": "fmp.index.RUT",
+      "ok": true
+    },
+    {
+      "id": "fmp.index.VIX",
+      "ok": true
+    },
+    {
+      "id": "fmp.profile.AVT",
+      "ok": true
+    },
+    {
+      "id": "fmp.profile.ZS",
+      "ok": true
+    },
+    {
+      "id": "fmp.profile.ETN",
+      "ok": true
+    },
+    {
+      "id": "fmp.profile.META",
+      "ok": true
+    },
+    {
+      "id": "fmp.profile.GDDY",
+      "ok": true
+    },
+    {
+      "id": "fmp.profile.ITT",
+      "ok": true
+    },
+    {
+      "id": "fmp.profile.VRSN",
+      "ok": true
+    },
+    {
+      "id": "fmp.profile.PLTR",
+      "ok": true
+    },
+    {
+      "id": "fmp.profile.GOOGL",
+      "ok": true
+    },
+    {
+      "id": "fmp.profile.SNAP",
+      "ok": true
+    },
+    {
+      "id": "fmp.profile.ULTA",
+      "ok": true
+    },
+    {
+      "id": "fmp.profile.NOK",
+      "ok": true
+    },
+    {
+      "id": "fmp.profile.GNRC",
+      "ok": true
+    },
+    {
+      "id": "fmp.profile.LTM",
+      "ok": true
+    },
+    {
+      "id": "fmp.profile.SNX",
+      "ok": true
+    },
+    {
+      "id": "fmp.profile.NTAP",
+      "ok": true
+    },
+    {
+      "id": "fmp.profile.NTNX",
+      "ok": true
+    },
+    {
+      "id": "fmp.profile.AAOI",
+      "ok": true
+    },
+    {
+      "id": "fmp.profile.BB",
+      "ok": true
+    },
+    {
+      "id": "fmp.profile.CIEN",
+      "ok": true
+    },
+    {
+      "id": "fmp.profile.CSCO",
+      "ok": true
+    },
+    {
+      "id": "fmp.profile.FFIV",
+      "ok": true
+    },
+    {
+      "id": "fmp.profile.FTNT",
+      "ok": true
+    },
+    {
+      "id": "websearch.qqq",
+      "ok": false,
+      "note": "no two agreeing dated current-day sources; last confirmed close 01 Dec ($670.01) is stale; omitted, carried forward"
+    },
+    {
+      "id": "websearch.futures.ES_NQ_YM",
+      "ok": false,
+      "note": "two sources gave % moves (Dow ~-0.7/-0.79%, S&P ~-0.6/-0.78%, NQ ~-0.9/-1.24%) but neither gave an absolute futures price level (points); omitted per no-invented-numbers rule"
+    },
+    {
+      "id": "websearch.futures.RTY",
+      "ok": false,
+      "note": "no RTY futures data found for today at all"
+    },
+    {
+      "id": "websearch.news.sweep",
+      "ok": false,
+      "note": "sector/watchlist/macro sweeps found only stale, undated or single-source items (e.g. AOL piece referencing Huang hearing which actually occurred 1-3 Dec, not corroborable as today's); nothing cleared the two-source bar"
+    }
   ]
 }
