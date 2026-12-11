@@ -1,350 +1,70 @@
 {
-  "asOf": "2026-12-09",
-  "note": "Indices + all 23 watchlist quotes (10 technical picks + 1 catalyst-alert ticker (ULTA) + 12 near-misses) read live via FMP company/profile-symbol around 14:41-14:43 UTC (~9:41-9:43am ET, ~11 min after the 9:30 ET open). QQQ, ES/NQ/YM/RTY futures and overnight/pre-open news all omitted this run: repeated WebSearch sweeps found either undated results, results disagreeing beyond reconciliation, or (futures) percentage moves with no absolute price level and no RTY data at all -- nothing cleared the two-source, dated verification bar, so nothing was written per the hard rule against publishing an unverified number.",
-  "meta": {
-    "schemaVersion": 1
-  },
-  "sections": {
-    "indices": {
-      "asOfUTC": "2026-12-10T14:43:00Z",
-      "source": "FMP indexes/index-quote"
-    },
-    "quotes": {
-      "asOfUTC": "2026-12-10T14:43:00Z",
-      "source": "FMP company/profile-symbol"
-    }
-  },
-  "indices": [
-    {
-      "id": "SPX",
-      "name": "S&P 500",
-      "px": 7263.34,
-      "pct": 0.07260883,
-      "prev": 7258.07
-    },
-    {
-      "id": "DJI",
-      "name": "Dow Jones",
-      "px": 50464.99,
-      "pct": -0.53253,
-      "prev": 50735.17
-    },
-    {
-      "id": "RUT",
-      "name": "Russell 2000",
-      "px": 2710.23665,
-      "pct": -0.90016,
-      "prev": 2734.85476
-    },
-    {
-      "id": "VIX",
-      "name": "Volatility",
-      "px": 20.35,
-      "pct": -1.83309,
-      "prev": 20.73
-    }
+ "asOf": "Fri 11 Dec 2026 · 09:40 ET · 22:40 HK",
+ "note": "Snapshot taken ~10 min before the US open. Quotes are FMP's live pre-open profile prints (price/change/volume vs averageVolume); indices are FMP index-quote. Futures are WebSearch, cross-checked two sources; RTY not found with a dated absolute level today, so omitted. QQQ, and overnight/pre-open news, omitted this run - no reliable current/dated two-source result cleared the verification bar (see footnotes).",
+ "indices": [
+  { "id": "SPX", "name": "S&P 500", "px": 7044.29, "pct": -0.03235617, "prev": 7046.57 },
+  { "id": "DJI", "name": "Dow Jones", "px": 49162.57, "pct": 0.02844436, "prev": 49148.59 },
+  { "id": "RUT", "name": "Russell 2000", "px": 2650.66498, "pct": -0.08899464, "prev": 2653.02603 },
+  { "id": "VIX", "name": "Volatility", "px": 25.8, "pct": -1.63934, "prev": 26.23 }
+ ],
+ "futures": {
+  "asOf": "06:22 ET",
+  "contract": "Dec-26",
+  "rows": [
+   { "id": "ES", "name": "S&P 500", "px": 7057, "pct": 0.1, "chk": 0.0 },
+   { "id": "NQ", "name": "Nasdaq-100", "px": 26057, "pct": 0.2, "chk": 0.12 },
+   { "id": "YM", "name": "Dow", "px": 49196, "pct": 0.0, "chk": 0.0 }
   ],
-  "futures": {},
-  "quotes": {
-    "AVT": {
-      "px": 76.33,
-      "pct": -0.13084,
-      "vol": 14503.99365,
-      "avgVol": 1358049,
-      "change": -0.1
-    },
-    "ZS": {
-      "px": 275.78,
-      "pct": 0.25812,
-      "vol": 94691.48644,
-      "avgVol": 3133054,
-      "change": 0.71
-    },
-    "ETN": {
-      "px": 334.08,
-      "pct": -0.73687,
-      "vol": 56170.65378,
-      "avgVol": 2462134,
-      "change": -2.48
-    },
-    "META": {
-      "px": 668.2899,
-      "pct": 2.6291,
-      "vol": 1748716.74782,
-      "avgVol": 19398504,
-      "change": 17.1199
-    },
-    "GDDY": {
-      "px": 103.37,
-      "pct": 1.24388,
-      "vol": 41440,
-      "avgVol": 2111420,
-      "change": 1.27
-    },
-    "ITT": {
-      "px": 226.7231,
-      "pct": -1.61296,
-      "vol": 77940.53654,
-      "avgVol": 883387,
-      "change": -3.7169
-    },
-    "VRSN": {
-      "px": 325.61,
-      "pct": -0.50115,
-      "vol": 11537.29042,
-      "avgVol": 908146,
-      "change": -1.64
-    },
-    "PLTR": {
-      "px": 189.99,
-      "pct": 0.8386,
-      "vol": 1588065,
-      "avgVol": 29036891,
-      "change": 1.58
-    },
-    "GOOGL": {
-      "px": 282.125,
-      "pct": -0.14688,
-      "vol": 5557529,
-      "avgVol": 30852818,
-      "change": -0.415
-    },
-    "SNAP": {
-      "px": 5.27,
-      "pct": -1.1257,
-      "vol": 951691,
-      "avgVol": 40212187,
-      "change": -0.06000002
-    },
-    "ULTA": {
-      "px": 643.48,
-      "pct": -2.20074,
-      "vol": 31349.24094,
-      "avgVol": 546426,
-      "change": -14.48
-    },
-    "NOK": {
-      "px": 7.95,
-      "pct": -0.50063,
-      "vol": 4954827,
-      "avgVol": 73472154,
-      "change": -0.04
-    },
-    "GNRC": {
-      "px": 215.145,
-      "pct": -3.00701,
-      "vol": 31681.41912,
-      "avgVol": 1205195,
-      "change": -6.67
-    },
-    "LTM": {
-      "px": 50.1439,
-      "pct": -0.88179,
-      "vol": 35415.54776,
-      "avgVol": 832445,
-      "change": -0.4461
-    },
-    "SNX": {
-      "px": 234.3228,
-      "pct": -0.46606,
-      "vol": 6244.32127,
-      "avgVol": 760887,
-      "change": -1.0972
-    },
-    "NTAP": {
-      "px": 181.04,
-      "pct": 0.12167,
-      "vol": 49475.27038,
-      "avgVol": 2369037,
-      "change": 0.22
-    },
-    "NTNX": {
-      "px": 47.735,
-      "pct": 0.11535,
-      "vol": 27395.66227,
-      "avgVol": 2800717,
-      "change": 0.055
-    },
-    "AAOI": {
-      "px": 37.5,
-      "pct": 1.2966,
-      "vol": 1325460.86993,
-      "avgVol": 11427484,
-      "change": 0.48
-    },
-    "BB": {
-      "px": 10.73,
-      "pct": 0.09328358,
-      "vol": 439526.04987,
-      "avgVol": 13330599,
-      "change": 0.01
-    },
-    "CIEN": {
-      "px": 247.98,
-      "pct": -6.15705,
-      "vol": 967780,
-      "avgVol": 2794919,
-      "change": -16.27
-    },
-    "CSCO": {
-      "px": 120.5,
-      "pct": -0.05805756,
-      "vol": 1225821,
-      "avgVol": 19888797,
-      "change": -0.07
-    },
-    "FFIV": {
-      "px": 402.92,
-      "pct": 0.40119,
-      "vol": 21488.21084,
-      "avgVol": 792438,
-      "change": 1.61
-    },
-    "FTNT": {
-      "px": 177.305,
-      "pct": 0.85035,
-      "vol": 295284,
-      "avgVol": 5013205,
-      "change": 1.495
-    }
-  },
-  "notes": {},
-  "news": [],
-  "footnotes": [
-    "QQQ (NDX proxy) omitted: WebSearch's most recent dated quote was a stale 10 Nov close ($674.76); other results were undated or wildly disagreeing. The last good QQQ tile is carried forward by the builder, labelled stale.",
-    "Futures (ES/NQ/YM/RTY) omitted: FMP has no CME index-futures data on this plan (both quote and commodity endpoints deny access). WebSearch found two dated sources (AOL; TMGM, timestamped 2026-12-10 08:55 ET) broadly agreeing that Dow/S&P/Nasdaq-100 futures were lower ahead of today's CPI report following Wednesday's Fed hike (Dow roughly -0.7 to -0.79%, S&P roughly -0.6 to -0.78%, Nasdaq-100 roughly -0.9 to -1.24%), but neither gave an absolute futures price level (points) for any contract, and no source at all was found for RTY -- so nothing verifiable enough to write as `px` was found; the section is omitted rather than estimated.",
-    "Overnight/pre-open news omitted: WebSearch sweeps for top-3-sector news (Technology, Communication Services, Industrials), watchlist-name news (the 10 technical picks, ULTA, and the 12 near-miss names) and a Fed/CPI macro check returned no item dated to the last 12 hours with independent two-source corroboration tied to a specific name or sector move. The clearest macro thread -- futures lower ahead of today's CPI report after Wednesday's 25bp Fed hike -- has only one clearly-dated source (TMGM); a second candidate (AOL) referenced Jensen Huang's congressional hearing as upcoming, but that hearing actually took place 1-3 Dec, so its dateline could not be trusted as today's and it was dropped rather than used as the second source.",
-    "`open` (today's regular-session opening print) is not exposed by the FMP profile-symbol endpoint on the free plan and is omitted for every ticker; the page's 'open print not available yet' state is correct, not a bug.",
-    "FMP's company/profile-symbol endpoint does not support a batched/comma-separated symbol list on this plan -- each of the 23 watchlist tickers plus 4 indices was fetched with its own call."
-  ],
-  "fetchlog": [
-    {
-      "id": "fmp.index.GSPC",
-      "ok": true
-    },
-    {
-      "id": "fmp.index.DJI",
-      "ok": true
-    },
-    {
-      "id": "fmp.index.RUT",
-      "ok": true
-    },
-    {
-      "id": "fmp.index.VIX",
-      "ok": true
-    },
-    {
-      "id": "fmp.profile.AVT",
-      "ok": true
-    },
-    {
-      "id": "fmp.profile.ZS",
-      "ok": true
-    },
-    {
-      "id": "fmp.profile.ETN",
-      "ok": true
-    },
-    {
-      "id": "fmp.profile.META",
-      "ok": true
-    },
-    {
-      "id": "fmp.profile.GDDY",
-      "ok": true
-    },
-    {
-      "id": "fmp.profile.ITT",
-      "ok": true
-    },
-    {
-      "id": "fmp.profile.VRSN",
-      "ok": true
-    },
-    {
-      "id": "fmp.profile.PLTR",
-      "ok": true
-    },
-    {
-      "id": "fmp.profile.GOOGL",
-      "ok": true
-    },
-    {
-      "id": "fmp.profile.SNAP",
-      "ok": true
-    },
-    {
-      "id": "fmp.profile.ULTA",
-      "ok": true
-    },
-    {
-      "id": "fmp.profile.NOK",
-      "ok": true
-    },
-    {
-      "id": "fmp.profile.GNRC",
-      "ok": true
-    },
-    {
-      "id": "fmp.profile.LTM",
-      "ok": true
-    },
-    {
-      "id": "fmp.profile.SNX",
-      "ok": true
-    },
-    {
-      "id": "fmp.profile.NTAP",
-      "ok": true
-    },
-    {
-      "id": "fmp.profile.NTNX",
-      "ok": true
-    },
-    {
-      "id": "fmp.profile.AAOI",
-      "ok": true
-    },
-    {
-      "id": "fmp.profile.BB",
-      "ok": true
-    },
-    {
-      "id": "fmp.profile.CIEN",
-      "ok": true
-    },
-    {
-      "id": "fmp.profile.CSCO",
-      "ok": true
-    },
-    {
-      "id": "fmp.profile.FFIV",
-      "ok": true
-    },
-    {
-      "id": "fmp.profile.FTNT",
-      "ok": true
-    },
-    {
-      "id": "websearch.qqq",
-      "ok": false,
-      "note": "no two agreeing dated current-day sources; last confirmed close 01 Dec ($670.01) is stale; omitted, carried forward"
-    },
-    {
-      "id": "websearch.futures.ES_NQ_YM",
-      "ok": false,
-      "note": "two sources gave % moves (Dow ~-0.7/-0.79%, S&P ~-0.6/-0.78%, NQ ~-0.9/-1.24%) but neither gave an absolute futures price level (points); omitted per no-invented-numbers rule"
-    },
-    {
-      "id": "websearch.futures.RTY",
-      "ok": false,
-      "note": "no RTY futures data found for today at all"
-    },
-    {
-      "id": "websearch.news.sweep",
-      "ok": false,
-      "note": "sector/watchlist/macro sweeps found only stale, undated or single-source items (e.g. AOL piece referencing Huang hearing which actually occurred 1-3 Dec, not corroborable as today's); nothing cleared the two-source bar"
-    }
+  "sources": [
+   { "t": "The Company Chronicle (Before the Bell)", "u": "https://thecompanychronicle.com/story/before-the-bell-december-11-2026" },
+   { "t": "Upstox", "u": "https://upstox.com/news/market-news/us-stocks/cautious-sentiment-on-wall-street-dow-s-and-p-500-nasdaq-futures-hint-at-a-flat-opening-on-dec-11-key-things-to-watch/article-204926/" }
   ]
+ },
+ "quotes": {
+  "AVT": { "px": 73.91, "pct": 0.02706726, "vol": 23339.35837, "avgVol": 1361281, "change": 0.02 },
+  "ZS": { "px": 259.47, "pct": -1.09023, "vol": 89511, "avgVol": 3126463, "change": -2.86 },
+  "ETN": { "px": 321.225, "pct": 0.40478, "vol": 71285.02619, "avgVol": 2448635, "change": 1.295 },
+  "META": { "px": 664.25, "pct": 2.29618, "vol": 2820647, "avgVol": 19248731, "change": 14.91 },
+  "GDDY": { "px": 99.985, "pct": 0.48744, "vol": 201531, "avgVol": 2092072, "change": 0.485 },
+  "ITT": { "px": 221.805, "pct": 0.33247, "vol": 21878.59793, "avgVol": 887995, "change": 0.735 },
+  "VRSN": { "px": 321.97, "pct": 0.0, "vol": 8447.93078, "avgVol": 907827, "change": 0.0 },
+  "PLTR": { "px": 175.435, "pct": -3.00492, "vol": 1833645, "avgVol": 28368134, "change": -5.435 },
+  "GOOGL": { "px": 266.82999, "pct": -1.89353, "vol": 6347715, "avgVol": 30856769, "change": -5.15001 },
+  "SNAP": { "px": 5.31, "pct": 1.33588, "vol": 1671904.97472, "avgVol": 39548443, "change": 0.07 },
+  "LNG": { "px": 310.585, "pct": -3.1963, "vol": 168812.66136, "avgVol": 2027638, "change": -10.255 },
+  "ROIV": { "px": 43.7723, "pct": 1.20763, "vol": 281030.43781, "avgVol": 7764222, "change": 0.5223 },
+  "ULTA": { "px": 622.16, "pct": -2.26062, "vol": 33102.87757, "avgVol": 548948, "change": -14.39 },
+  "NOK": { "px": 7.48, "pct": -0.79576, "vol": 4886044, "avgVol": 73170531, "change": -0.06 },
+  "GNRC": { "px": 205.31, "pct": 1.02844, "vol": 25132, "avgVol": 1198077, "change": 2.09 },
+  "LTM": { "px": 51.64, "pct": 5.84136, "vol": 182778, "avgVol": 829688, "change": 2.85 },
+  "SNX": { "px": 223.4253, "pct": -1.24849, "vol": 11939.72284, "avgVol": 759480, "change": -2.8247 },
+  "NTAP": { "px": 168.59, "pct": -2.4081, "vol": 72651.54574, "avgVol": 2348469, "change": -4.16 },
+  "NTNX": { "px": 45.9315, "pct": -0.68865, "vol": 35547.05752, "avgVol": 2791710, "change": -0.3185 },
+  "AAOI": { "px": 33.81, "pct": -1.88624, "vol": 925688.61311, "avgVol": 11378333, "change": -0.65 },
+  "BB": { "px": 10.4583, "pct": -1.24363, "vol": 661854.05253, "avgVol": 13363231, "change": -0.1317 },
+  "CIEN": { "px": 235.435, "pct": 0.79848, "vol": 241952, "avgVol": 2843222, "change": 1.865 },
+  "CSCO": { "px": 115.35, "pct": -0.62888, "vol": 1007908, "avgVol": 20012818, "change": -0.73 },
+  "FFIV": { "px": 391.71, "pct": 1.14649, "vol": 37610.2661, "avgVol": 790864, "change": 4.44 },
+  "FTNT": { "px": 172.42, "pct": 0.60097, "vol": 247161.49874, "avgVol": 5010300, "change": 1.03 }
+ },
+ "notes": {
+  "AVT": "FMP's live price (~$73.91) does not reconcile with the brief's pinned pivot/entry (108.63/108.64) or basis close (106.37) - independent web sources (GuruFocus, Defense World) show AVT trading in the $76-86 range through all of late Nov/early Dec, never near $106-108. The technical pick's OHLC/levels look stale or wrong; flag for the next interactive scan refresh rather than trusted as-is.",
+  "GOOGL": "Also well below its pinned entry zone (364-368); independent sources put GOOGL in the $266-278 range for weeks, consistent with today's FMP quote - this one looks like a genuinely stale pinned pick, not a data error."
+ },
+ "news": [],
+ "sections": {
+  "indices": { "asOfUTC": "2026-12-11T14:40:00Z", "source": "FMP indexes/index-quote" },
+  "futures": { "asOfUTC": "2026-12-11T11:22:00Z", "source": "WebSearch (The Company Chronicle + Upstox)" },
+  "quotes": { "asOfUTC": "2026-12-11T14:41:00Z", "source": "FMP company/profile-symbol" },
+  "news": { "asOfUTC": null, "source": "" }
+ },
+ "footnotes": [
+  "QQQ (NDX proxy) omitted: repeated WebSearch sweeps returned only undated or stale (back to March/October) quotes; no reliable current number from two agreeing dated sources. The last good QQQ tile is carried forward by the builder, labelled stale.",
+  "RTY futures omitted: WebSearch found ES/NQ/YM dated to today (06:22 ET, two sources agreeing within a few points) but no dated absolute level for RTY - CME/TradingView results returned were from other dates (18 Nov, 3 Sep). ES/NQ/YM futures are themselves ~3 hours old versus this snapshot's build time; flagged rather than hidden, since WebSearch found nothing fresher.",
+  "Overnight/pre-open news omitted: WebSearch sweeps for top-3-sector news (Technology, Communication Services, Industrials), watchlist-name news and a Fed/CPI/AI-funding macro check found no item dated to the last 12 hours with independent two-source corroboration tied to a specific name or sector move. The clearest macro thread (a 'global chip rout' and 5% oil drop cited in one Dec-11-dated source, The Company Chronicle) had no second independent source, so it was dropped rather than published as a single-sourced claim.",
+  "AVT (technical pick): live FMP quote (~$73.91) sits roughly 30% below the pinned pick's pivot (108.63) and basis close (106.37); independent sources (GuruFocus, Defense World, finviz) show AVT trading in the $76-86 range through early December, not near $106-108. This pick's technical levels look stale or built from bad OHLC data in the last interactive scan refresh - recommend re-running the technical scan for AVT before trusting its status on the page.",
+  "`open` (today's regular-session opening print) is not exposed by the FMP profile-symbol endpoint on the free plan and is omitted for every ticker; the page's 'open print not available yet' state is correct, not a bug.",
+  "FMP's company/profile-symbol endpoint does not support a batched/comma-separated symbol list on this plan - each of the 25 watchlist tickers plus 4 indices was fetched with its own call."
+ ],
+ "meta": { "schemaVersion": 1 }
 }
