@@ -1,257 +1,277 @@
 {
- "source": "FMP + WebSearch",
- "indices": [
-  {
-   "id": "SPX",
-   "name": "S&P 500",
-   "ts": 1797025192,
-   "prev": 7046.57,
-   "q": {
-    "price": 7066.17,
-    "change": 19.6,
-    "pct": 0.27815,
-    "dayLow": 7066.17,
-    "dayHigh": 7066.17,
-    "yearHigh": 7844.52,
-    "yearLow": 6316.91,
-    "ma50": 7509.6763,
-    "ma200": 7374.051
-   }
-  },
-  {
-   "id": "DJI",
-   "name": "Dow Jones",
-   "ts": 1797025201,
-   "prev": 49148.6,
-   "q": {
-    "price": 48993.88,
-    "change": -154.72,
-    "pct": -0.3148,
-    "dayLow": 48993.88,
-    "dayHigh": 48993.88,
-    "yearHigh": 54744.33,
-    "yearLow": 45057.28,
-    "ma50": 51362.492,
-    "ma200": 50830.668
-   }
-  },
-  {
-   "id": "RUT",
-   "name": "Russell 2000",
-   "ts": 1797024607,
-   "prev": 2653.03,
-   "q": {
-    "price": 2646.1592,
-    "change": -6.8708,
-    "pct": -0.25898,
-    "dayLow": 2646.1592,
-    "dayHigh": 2646.1592,
-    "yearHigh": 3069.71,
-    "yearLow": 2404.99,
-    "ma50": 2764.7686,
-    "ma200": 2817.8875
-   }
-  },
-  {
-   "id": "VIX",
-   "name": "Volatility",
-   "ts": 1797248731,
-   "prev": 23.25,
-   "q": {
-    "price": 23.26,
-    "change": 0.01,
-    "pct": 0.04301075,
-    "dayLow": 22.52,
-    "dayHigh": 24.05,
-    "yearHigh": 40.03,
-    "yearLow": 13.38,
-    "ma50": 20.6292,
-    "ma200": 18.9032
-   }
-  }
- ],
- "macro": {
-  "date": "2026-12-11",
-  "y10": 4.88,
-  "y10prev": 4.93,
-  "y2": 4.74,
-  "y30": 5.26,
-  "y10path": "4.91% on 7 Dec, 5.01% on 8 Dec, 4.92% on 9 Dec, 4.93% on 10 Dec, 4.88% on 11 Dec",
-  "fed": {
-   "range": "4.00–4.25%",
-   "move": "25 bp",
-   "date": "9 Dec",
-   "vote": "12–0",
-   "note": "fourth hike of 2026, effective 10 Dec; Chair Warsh's updated projections show a median of two more hikes in 2027 before cuts",
-   "sources": [
+  "indices": [
     {
-     "t": "Federal Reserve",
-     "u": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+      "id": "SPX",
+      "name": "S&P 500",
+      "ts": 1797285211,
+      "prev": 7066.17,
+      "q": {
+        "price": 6984.58,
+        "change": -81.59,
+        "pct": -1.15466,
+        "dayLow": 6983.69,
+        "dayHigh": 7126.6,
+        "yearHigh": 7844.52,
+        "yearLow": 6316.91,
+        "ma50": 7509.6763,
+        "ma200": 7374.051
+      }
     },
     {
-     "t": "stockanalysis.com",
-     "u": "https://stockanalysis.com/news/fed-raises-rates-december-2026/"
-    }
-   ]
-  },
-  "y10hist": [
-   {
-    "date": "2026-12-07",
-    "y10": 4.91
-   },
-   {
-    "date": "2026-12-08",
-    "y10": 5.01
-   },
-   {
-    "date": "2026-12-09",
-    "y10": 4.92
-   },
-   {
-    "date": "2026-12-10",
-    "y10": 4.93
-   },
-   {
-    "date": "2026-12-11",
-    "y10": 4.88
-   }
-  ]
- },
- "catalysts": [
-  {
-   "tk": "CHWY",
-   "name": "Chewy, Inc.",
-   "industry": "Specialty Retail",
-   "sector": "Consumer Cyclical",
-   "ctype": "Earnings beat + raise",
-   "cdate": "Reported premarket 9 Dec",
-   "cdateISO": "2026-12-09",
-   "what": "Beat Q3 FY2026 estimates — net sales +8.3% YoY to $3.375B vs $3.34B consensus, adjusted EBITDA margin 6.8% (+100bp YoY) — and raised full-year net-sales guidance to $13.56B–$13.59B (from $13.46B–$13.57B) and adjusted EBITDA margin guidance to 6.75%–6.80%; board added $1.25B to the buyback.",
-   "sources": [
-    {
-     "t": "stockanalysis.com",
-     "u": "https://stockanalysis.com/news/chwy-q3-fy2026-earnings-raises-outlook"
+      "id": "DJI",
+      "name": "Dow Jones",
+      "ts": 1797285216,
+      "prev": 48993.88,
+      "q": {
+        "price": 48499.55,
+        "change": -494.33,
+        "pct": -1.00896,
+        "dayLow": 48495.06,
+        "dayHigh": 49144.18,
+        "yearHigh": 54744.33,
+        "yearLow": 45057.28,
+        "ma50": 51308.945,
+        "ma200": 50828.277
+      }
     },
     {
-     "t": "SEC 8-K (Chewy)",
-     "u": "https://www.sec.gov/Archives/edgar/data/0001766502/000162828026078019/chwyq32026exhibit991.htm"
+      "id": "RUT",
+      "name": "Russell 2000",
+      "ts": 1797283922,
+      "prev": 2646.16,
+      "q": {
+        "price": 2620.5781,
+        "change": -25.5819,
+        "pct": -0.96676,
+        "dayLow": 2620.4302,
+        "dayHigh": 2670.1418,
+        "yearHigh": 3069.71,
+        "yearLow": 2404.99,
+        "ma50": 2764.7686,
+        "ma200": 2817.8875
+      }
+    },
+    {
+      "id": "VIX",
+      "name": "Volatility",
+      "ts": 1797335146,
+      "prev": 24.61,
+      "q": {
+        "price": 23.92,
+        "change": -0.69,
+        "pct": -2.80374,
+        "dayLow": 23.56,
+        "dayHigh": 24.19,
+        "yearHigh": 40.03,
+        "yearLow": 13.38,
+        "ma50": 20.811,
+        "ma200": 18.9205
+      }
     }
-   ],
-   "cap": "$10.5B",
-   "px": 26.72,
-   "pct": 3.65,
-   "topSector": false
-  }
- ],
- "bg": {
-  "CHWY": {
-   "cap": "$10.5B",
-   "what": "Online pet retailer selling food, supplies, health products and pharmacy services via chewy.com and its mobile apps."
-  }
- },
- "notices": [
-  "QQQ (NDX proxy) tile omitted this run: two WebSearch attempts returned no reliable, dated current-session quote that two sources agreed on (results were a mix of undated snapshots and conflicting Dec 10/11 closes) — the builder carries the last good tile forward.",
-  "VIX's FMP quote (23.26, read 14 Dec ~11:45 UTC) is a live/pre-open print, not the 11 Dec close (day range 22.52-24.05) — the regime score uses the previous close (23.25) instead; the tile shows both.",
-  "FOMC: no new decision since 9 Dec. Re-confirmed today against federalreserve.gov and stockanalysis.com (25bp hike to 4.00-4.25%, vote 12-0, Chair Warsh) — macro.fed block refreshed with today's sources; only the yield fields otherwise changed.",
-  "1 catalyst alert this run: Chewy (CHWY), beat-and-raise reported 9 Dec, still inside the 5-session window (7-11 Dec). Several other beat/upgrade/index-addition candidates from the past week (Ulta, Rubrik, Meta/Fortinet/Tesla upgrades, Cheniere/Roivant S&P 500 adds) were all dated 1-4 Dec and fell outside the current window; see rejected."
- ],
- "screenNotes": [],
- "rejected": [
-  "<b>Ulta Beauty (ULTA)</b> · beat+raise reported 4 Dec — outside the current 5-session window (7-11 Dec).",
-  "<b>Rubrik (RBRK)</b> · beat+raise reported 4 Dec — outside the window.",
-  "<b>Celestica (CLS)</b> · beat+raise found was its fiscal Q3 report from late Oct; no December 2026 report found.",
-  "<b>Meta (META) / Fortinet (FTNT) / Tesla (TSLA)</b> · Scotiabank/CLSA analyst upgrades dated 4 Dec — outside the window.",
-  "<b>AeroVironment (AVAV)</b> · search results disagreed on whether a December earnings report raised guidance (one source showed only a reaffirmed September outlook) — could not reconcile two sources on a raised figure.",
-  "<b>Synopsys (SNPS)</b> · the raised-guidance coverage found was from the August 2026 fiscal Q3 report, not December — no December event confirmed.",
-  "<b>Cheniere Energy (LNG) / Roivant Sciences (ROIV)</b> · S&P 500 addition announced 4 Dec (effective 21 Dec) — announcement date is now outside the 5-session window.",
-  "<b>Applied Digital (APLD)</b> · no December 2026 CoreWeave deal found; the lease announcements located are dated 2025.",
-  "<b>Vanda Pharmaceuticals (VNDA)</b> · imsidolimab/Quimilza FDA decision dated 12 Dec — outcome not confirmed via two sources, and that date sits outside today's 7-11 Dec window regardless.",
-  "<b>Viasat (VSAT) / Cycurion (CYCU) / Boost Run (BRUN)</b> · contract-win headlines found but no reconciling two-source confirmation of both a cap > $5B and a date inside the window."
- ],
- "sections": {
-  "indices": {
-   "asOf": "2026-12-11",
-   "source": "FMP indexes/index-quote (VIX read as a live print 14 Dec; previous close used for regime)"
-  },
+  ],
   "macro": {
-   "asOf": "2026-12-11",
-   "source": "FMP economics/treasury-rates (latest row 11 Dec); FOMC fed block re-confirmed via federalreserve.gov and stockanalysis.com"
+    "date": "2026-12-14",
+    "y10": 4.86,
+    "y10prev": 4.88,
+    "y2": 4.72,
+    "y30": 5.24,
+    "y10path": "5.01% on 8 Dec, 4.92% on 9 Dec, 4.93% on 10 Dec, 4.88% on 11 Dec, 4.86% on 14 Dec",
+    "fed": {
+      "range": "4.00–4.25%",
+      "move": "25 bp",
+      "date": "9 Dec",
+      "vote": "12–0",
+      "note": "fourth hike of 2026, effective 10 Dec; Chair Warsh's updated projections show a median of two more hikes in 2027 before cuts",
+      "sources": [
+        {
+          "t": "Federal Reserve",
+          "u": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+        },
+        {
+          "t": "Central Banking",
+          "u": "https://www.centralbanking.com/node/7978186"
+        }
+      ]
+    },
+    "y10hist": [
+      {
+        "date": "2026-12-08",
+        "y10": 5.01
+      },
+      {
+        "date": "2026-12-09",
+        "y10": 4.92
+      },
+      {
+        "date": "2026-12-10",
+        "y10": 4.93
+      },
+      {
+        "date": "2026-12-11",
+        "y10": 4.88
+      },
+      {
+        "date": "2026-12-14",
+        "y10": 4.86
+      }
+    ]
   },
-  "catalysts": {
-   "asOf": "2026-12-11",
-   "source": "FMP company/profile-symbol + WebSearch, cross-checked (stockanalysis.com news + Chewy SEC 8-K)"
+  "catalysts": [
+    {
+      "tk": "AVAV",
+      "name": "AeroVironment",
+      "industry": "Aerospace & Defense",
+      "sector": "Industrials",
+      "ctype": "Earnings beat + raise",
+      "cdate": "Reported 9 Dec, shares surged into 10 Dec",
+      "cdateISO": "2026-12-09",
+      "what": "Fiscal Q2 beat with a raised FY2027 outlook and a record ~$2B backlog; shares surged as much as 34% over the two sessions — the stock's biggest gain since its 2007 IPO.",
+      "sources": [
+        {
+          "t": "247wallst.com"
+        },
+        {
+          "t": "Unusual Whales"
+        }
+      ],
+      "cap": "$6.6B",
+      "px": 130.22,
+      "pct": -4.1231,
+      "topSector": true
+    },
+    {
+      "tk": "CHWY",
+      "name": "Chewy, Inc.",
+      "industry": "Specialty Retail",
+      "sector": "Consumer Cyclical",
+      "ctype": "Earnings beat + raise",
+      "cdate": "Reported premarket 9 Dec",
+      "cdateISO": "2026-12-09",
+      "what": "Beat Q3 FY2026 estimates — net sales +8.3% YoY to $3.375B vs $3.34B consensus, adjusted EBITDA margin 6.8% (+100bp YoY) — and raised full-year net-sales guidance to $13.56B–$13.59B (from $13.46B–$13.57B) and adjusted EBITDA margin guidance to 6.75%–6.80%; board added $1.25B to the buyback.",
+      "sources": [
+        {
+          "t": "stockanalysis.com"
+        },
+        {
+          "t": "SEC 8-K (Chewy)"
+        }
+      ],
+      "cap": "$10.8B",
+      "px": 27.56,
+      "pct": 3.14371,
+      "topSector": false
+    }
+  ],
+  "bg": {
+    "AVAV": {
+      "cap": "$6.6B",
+      "what": "Designs and makes small military drones, tactical missile systems and high-altitude pseudo-satellite aircraft, mainly for the U.S. Department of Defense and allied governments."
+    },
+    "CHWY": {
+      "cap": "$10.8B",
+      "what": "Online pet retailer selling food, supplies, health products and pharmacy services via chewy.com and its mobile apps."
+    }
+  },
+  "notices": [
+    "Heavy risk-off session into the 14 Dec close: S&P -1.15%, Dow -1.01%, Russell 2000 -0.97%.",
+    "VIX's quote is a live print (15 Dec 11:45 UTC), not the 14 Dec close — it is kept out of the regime score, which uses its prior close of 24.61 instead.",
+    "QQQ/NDX: no two-source-agreed, dated quote was found this run; the tile stays on its last refreshed value (1 Dec close), carried forward and labelled accordingly.",
+    "Fed hiked 25bp to 4.00–4.25% on 9 Dec (unanimous, 12–0) — unchanged from the last run, re-confirmed via WebSearch. The 10Y yield has still eased over the most recent 5 sessions (5.01% → 4.86%), so the regime score's rates check passes despite the hike.",
+    "Sector ranking, industry drill-down and the technical scan are PINNED to the last interactive refresh; this automated run does not touch them."
+  ],
+  "rejected": [
+    "<b>Oracle (ORCL) / Palantir (PLTR) NATO cloud deal (9 Dec)</b> · PLTR already a pinned technical pick (duplicate); ORCL's reaction wasn't verified on the US tape (no disclosed contract value, only a same-day European-exchange move reported, and two banks cut ORCL's target that same week) — not clean enough to publish.",
+    "<b>Vanda Pharmaceuticals (VNDA)</b> · Bausch Health takeover bid (10 Dec, ~64% premium), but market cap is $0.31B — far under the $5B floor.",
+    "<b>No qualifying analyst-upgrade or approval/launch catalyst</b> surfaced in the 8–14 Dec window with two independent dated sources and a target >15% above price; the week's cleanest dated events were the two earnings beat-and-raises published (AVAV, CHWY)."
+  ],
+  "sections": {
+    "indices": {
+      "asOf": "2026-12-14",
+      "source": "FMP index quotes"
+    },
+    "macro": {
+      "asOf": "2026-12-14",
+      "source": "FMP treasury-rates + Fed decision (re-confirmed via WebSearch)"
+    },
+    "catalysts": {
+      "asOf": "2026-12-14",
+      "source": "WebSearch + FMP company/profile-symbol"
+    }
+  },
+  "fetchlog": [
+    {
+      "id": "fmp.index.^GSPC",
+      "ok": true,
+      "note": "6984.58, -1.15%"
+    },
+    {
+      "id": "fmp.index.^DJI",
+      "ok": true,
+      "note": "48499.55, -1.01%"
+    },
+    {
+      "id": "fmp.index.^RUT",
+      "ok": true,
+      "note": "2620.58, -0.97%"
+    },
+    {
+      "id": "fmp.index.^VIX",
+      "ok": true,
+      "note": "23.92 live print 15 Dec 11:45 UTC; prev close 24.61 used for regime"
+    },
+    {
+      "id": "fmp.economics.treasury-rates",
+      "ok": true,
+      "note": "pulled 8 sessions, used last 5 distinct days for y10hist"
+    },
+    {
+      "id": "websearch.qqq.quote",
+      "ok": false,
+      "note": "no two-source-agreed dated quote found for 14/15 Dec; tile omitted, previous (1 Dec) carries forward"
+    },
+    {
+      "id": "websearch.fomc",
+      "ok": true,
+      "note": "confirmed 25bp hike to 4.00-4.25%, 9 Dec, unanimous 12-0, via Federal Reserve + Central Banking + Builder Online"
+    },
+    {
+      "id": "websearch.catalyst.avav",
+      "ok": true,
+      "note": "earnings beat+raise 9 Dec, cross-checked 247wallst.com + Unusual Whales + journalarta"
+    },
+    {
+      "id": "websearch.catalyst.chwy",
+      "ok": true,
+      "note": "earnings beat+raise 9 Dec, cross-checked stockanalysis.com + Finviz/SEC 8-K"
+    },
+    {
+      "id": "fmp.profile.AVAV",
+      "ok": true,
+      "note": "cap $6.6B, px 130.22"
+    },
+    {
+      "id": "fmp.profile.CHWY",
+      "ok": true,
+      "note": "cap $10.8B, px 27.56"
+    },
+    {
+      "id": "websearch.catalyst.oracle-palantir",
+      "ok": true,
+      "note": "rejected: PLTR duplicates pinned pick; ORCL reaction unverified on US tape"
+    },
+    {
+      "id": "websearch.catalyst.vnda",
+      "ok": true,
+      "note": "rejected: cap $0.31B < $5B floor"
+    },
+    {
+      "id": "fmp.profile.VNDA",
+      "ok": true,
+      "note": "confirmed cap $0.31B for rejection"
+    }
+  ],
+  "meta": {
+    "targetSession": "2026-12-15",
+    "lastSession": "2026-12-14"
   }
- },
- "fetchlog": [
-  {
-   "id": "fmp.index.GSPC",
-   "ok": true,
-   "note": "7066.17, close ts 11 Dec 21:39 UTC"
-  },
-  {
-   "id": "fmp.index.DJI",
-   "ok": true,
-   "note": "48993.88, close ts 11 Dec 21:40 UTC"
-  },
-  {
-   "id": "fmp.index.RUT",
-   "ok": true,
-   "note": "2646.1592, close ts 11 Dec 21:30 UTC"
-  },
-  {
-   "id": "fmp.index.VIX",
-   "ok": true,
-   "note": "23.26, ts 14 Dec 11:45 UTC — live print, not 11 Dec close; prev 23.25 used"
-  },
-  {
-   "id": "fmp.economics.treasury-rates",
-   "ok": true,
-   "note": "2026-09-15 to 2026-12-11, kept last 5 distinct rows for y10hist"
-  },
-  {
-   "id": "websearch.qqq",
-   "ok": false,
-   "note": "two attempts, no two agreeing dated current-session quotes found — tile omitted"
-  },
-  {
-   "id": "websearch.fomc",
-   "ok": true,
-   "note": "no new FOMC action since 9 Dec; re-confirmed 25bp hike to 4.00-4.25%, vote 12-0 against federalreserve.gov and stockanalysis.com"
-  },
-  {
-   "id": "websearch.catalysts.earnings_sweep",
-   "ok": true,
-   "note": "found CHWY (9 Dec, in window); ULTA/RBRK/CLS all outside the 7-11 Dec window"
-  },
-  {
-   "id": "websearch.catalysts.contracts_sweep",
-   "ok": true,
-   "note": "no major-contract catalyst found inside the window with both a verified date and cap > $5B"
-  },
-  {
-   "id": "websearch.catalysts.upgrades_sweep",
-   "ok": true,
-   "note": "Meta/Fortinet/Tesla upgrades found but dated 4 Dec, outside the window; no newer upgrade with target >15% above price found"
-  },
-  {
-   "id": "websearch.catalysts.fda_sweep",
-   "ok": true,
-   "note": "Vanda (imsidolimab/Quimilza) PDUFA date 12 Dec; outcome unconfirmed, also outside the 7-11 Dec window"
-  },
-  {
-   "id": "websearch.catalysts.indexadd_sweep",
-   "ok": true,
-   "note": "Cheniere Energy (LNG) / Roivant Sciences (ROIV) S&P 500 addition confirmed (press.spglobal.com) but dated 4 Dec, now outside the window"
-  },
-  {
-   "id": "fmp.profile.CHWY",
-   "ok": true,
-   "note": "price 26.72, pct 3.65, cap $10.5B"
-  }
- ],
- "meta": {
-  "targetSession": "2026-12-14",
-  "lastSession": "2026-12-11",
-  "generatedAt": "2026-12-14T20:35:00+08:00"
- }
 }
