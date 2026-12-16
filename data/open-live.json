@@ -1,67 +1,71 @@
 {
-  "asOf": "2026-12-15T14:43:00Z",
-  "note": "Snapshot taken ~13 min after the US open (09:43 ET). FMP quotes are live prints (price/change/volume vs averageVolume); indices are FMP index-quote. QQQ and all four index futures (ES/NQ/YM/RTY) are omitted this run — WebSearch could not produce a confidently dated, two-source-reconciled figure for any of them (see footnotes). `open` (today's regular-session opening print) is not exposed by FMP's profile-symbol endpoint on the free plan and is omitted for every ticker.",
-  "meta": {"schemaVersion": 1},
-  "sections": {
-    "indices": {"asOfUTC": "2026-12-15T14:41:10Z", "source": "FMP indexes/index-quote (^GSPC, ^DJI, ^RUT, ^VIX)"},
-    "quotes": {"asOfUTC": "2026-12-15T14:42:00Z", "source": "FMP company/profile-symbol, one call per ticker in the brief's watch block"},
-    "news": {"asOfUTC": "2026-12-15T14:44:00Z", "source": "WebSearch"}
-  },
-  "indices": [
-    {"id": "SPX", "name": "S&P 500", "px": 7009.8, "pct": 0.36108, "prev": 6984.58},
-    {"id": "DJI", "name": "Dow Jones", "px": 48513.22, "pct": 0.02819, "prev": 48499.55},
-    {"id": "RUT", "name": "Russell 2000", "px": 2630.13143, "pct": 0.36455, "prev": 2620.57814},
-    {"id": "VIX", "name": "Volatility", "px": 23.72, "pct": -3.61642, "prev": 24.61}
-  ],
-  "quotes": {
-    "AVT": {"px": 73.01, "pct": 0.70345, "vol": 14133.85375, "avgVol": 1335706, "change": 0.51},
-    "ZS": {"px": 252.95, "pct": -0.29955, "vol": 107214.18608, "avgVol": 3129006, "change": -0.76},
-    "ETN": {"px": 316.61499, "pct": -0.26304, "vol": 141275, "avgVol": 2448768, "change": -0.83501},
-    "META": {"px": 670.99, "pct": 1.7978, "vol": 1993649, "avgVol": 19296935, "change": 11.85},
-    "GDDY": {"px": 102.415, "pct": 0.24961, "vol": 80658, "avgVol": 2120654, "change": 0.255},
-    "ITT": {"px": 219.6761, "pct": 0.48308, "vol": 19508.47011, "avgVol": 889393, "change": 1.0561},
-    "VRSN": {"px": 327.0305, "pct": -0.3533, "vol": 21719.78125, "avgVol": 901642, "change": -1.1595},
-    "PLTR": {"px": 178.15, "pct": 1.28489, "vol": 1016495, "avgVol": 26123597, "change": 2.26},
-    "GOOGL": {"px": 268.29, "pct": 0.63768, "vol": 1811180, "avgVol": 30838852, "change": 1.7},
-    "SNAP": {"px": 5.2799, "pct": -1.67784, "vol": 1648732, "avgVol": 38300349, "change": -0.09009993},
-    "AVAV": {"px": 131.5883, "pct": 1.05076, "vol": 51635.17449, "avgVol": 1664737, "change": 1.3683},
-    "CHWY": {"px": 27.69, "pct": 0.4717, "vol": 437488.43472, "avgVol": 8832877, "change": 0.13},
-    "NOK": {"px": 7.55, "pct": 0.80107, "vol": 4376576, "avgVol": 73033600, "change": 0.06000019},
-    "GNRC": {"px": 208.96, "pct": 2.3511, "vol": 16064.01776, "avgVol": 1182593, "change": 4.8},
-    "LTM": {"px": 53.1248, "pct": 2.77578, "vol": 100301.1064, "avgVol": 833444, "change": 1.4348},
-    "SNX": {"px": 219.9626, "pct": 0.92203, "vol": 3947.68553, "avgVol": 754491, "change": 2.0096},
-    "NTAP": {"px": 167.2, "pct": 1.38864, "vol": 68694, "avgVol": 2312875, "change": 2.29},
-    "NTNX": {"px": 45.13, "pct": 1.37017, "vol": 60932, "avgVol": 2805511, "change": 0.61},
-    "AAOI": {"px": 32.435, "pct": -1.62269, "vol": 1323834, "avgVol": 11164527, "change": -0.535},
-    "BB": {"px": 10.91, "pct": 2.34522, "vol": 1670593.42109, "avgVol": 13330564, "change": 0.25},
-    "CIEN": {"px": 249.98, "pct": 0.00800128, "vol": 114785.39346, "avgVol": 2969583, "change": 0.02},
-    "CSCO": {"px": 117.9645, "pct": -0.8785, "vol": 1269025, "avgVol": 20119070, "change": -1.0455},
-    "FFIV": {"px": 388.9687, "pct": -1.33207, "vol": 29578.96347, "avgVol": 807085, "change": -5.2513},
-    "FTNT": {"px": 169.41, "pct": 0.61769, "vol": 242687.83485, "avgVol": 5037069, "change": 1.04}
-  },
-  "notes": {
-    "AVT": "FMP's live price ($73.01) remains roughly 33% below the pinned pick's pivot (108.63) and basis close (106.37) — unchanged from the prior run's stale-pick flag; recommend re-running the technical scan for AVT before trusting its status on the page.",
-    "GOOGL": "FMP's live price ($268.29) sits well below the pinned entry zone (364.18–367.82), consistent with the prior run's finding that this pinned pick's levels are stale, not a data error.",
-    "GNRC": "Up 2.35% at the open (near-miss, not a published pick) — Specialty Industrial Machinery, inside today's #3 sector (Industrials)."
-  },
-  "news": [
-    {
-      "tag": "Technology",
-      "top3": true,
-      "title": "Oracle's earnings beat eases AI-capex worries, lifts futures into the open",
-      "text": "Oracle topped fiscal Q2 estimates after Monday's close, and coverage frames the beat as a relief rally rather than a renewed re-rating, after the S&P 500 and Dow each logged a second straight losing week on AI-spending and Fed-tightening worries. Index futures were broadly higher pre-open on the news.",
-      "names": [],
-      "sources": [
-        {"t": "Bloomberg", "u": "https://www.bloomberg.com/news/articles/2026-12-15/us-stock-futures-rise-as-oracle-boosts-ai-trade-optimism"},
-        {"t": "CNBC", "u": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"}
-      ]
-    }
-  ],
-  "footnotes": [
-    "QQQ (NDX proxy) omitted: repeated WebSearch sweeps (initial + one retry) returned only undated or clearly stale premarket snapshots (prices ranging $608–$707 with no consistent date), none reconciling to a confirmed same-session quote — dropped per the no-invent rule. The last good QQQ tile (1 Dec close, carried in the brief) stays carried forward.",
-    "Futures (ES/NQ/YM/RTY) omitted: WebSearch (initial + one retry) found only a single Dow figure corroborated across sources (CNBC: +58pts/+0.1%) against two other sources disagreeing by 3-6x (+0.3%, +0.6%) for the same move — did not reconcile within the normal cross-check bar. RTY/Russell futures: no dated figure for today's session was found at all across four separate search attempts. Dropped the whole section rather than publish a partially-verified or unverified set.",
-    "Overnight/pre-open news: WebSearch sweeps across Technology, Communication Services and Industrials (today's top-3 sectors) plus individual watchlist names (META, GOOGL, PLTR, CIEN, AAOI, NOK, CSCO, FTNT) returned mostly undated, cached, or multi-year-old results — a known issue with this tool for same-day queries. Only the Oracle-earnings item cleared the two-source, dated bar; a Ciena Dec 10 earnings/buyback item and a mid-November Nvidia China-chip item were found but are both outside the last-12-hour window and were dropped.",
-    "AVT and GOOGL (technical picks): both remain well below their pinned pivot/entry levels at today's live FMP price, consistent with the stale-pick flag raised in the prior run's footnotes — unchanged; recommend an interactive technical-scan refresh before trusting their status on the page.",
-    "`open` (today's regular-session opening print) is not exposed by the FMP company/profile-symbol endpoint on the free plan and is omitted for every ticker; the page's 'open print not available yet' state is correct, not a bug."
-  ]
+ "note": "Snapshot taken ~16 min after the US open (09:46 ET). Indices/stock quotes are FMP live prints (profile-symbol gives price/changePercentage/change/volume/averageVolume). `open` (today's regular-session opening print) is not exposed by that endpoint on the free plan and is omitted for every ticker. QQQ (NDX proxy) and all four index futures (ES/NQ/YM/RTY) are omitted this run — see footnotes.",
+ "indices": [
+  {"id": "SPX", "name": "S&P 500", "px": 6926.3, "pct": 0.47639, "prev": 6893.46},
+  {"id": "QQQ", "name": "Nasdaq-100 ETF", "px": 634.5, "pct": 1.27, "prev": 626.53, "proxy": true},
+  {"id": "DJI", "name": "Dow Jones", "px": 47688.37, "pct": -0.05269, "prev": 47713.51},
+  {"id": "RUT", "name": "Russell 2000", "px": 2591.91053, "pct": 0.24594, "prev": 2585.55158},
+  {"id": "VIX", "name": "Volatility", "px": 24.31, "pct": -4.29134, "prev": 25.4}
+ ],
+ "quotes": {
+  "AVT": {"px": 73.7, "pct": 2.51774, "vol": 28373.59172, "avgVol": 1325505, "change": 1.81},
+  "ZS": {"px": 262.1551, "pct": 1.42181, "vol": 212844.58543, "avgVol": 3121892, "change": 3.6751},
+  "ETN": {"px": 311.84, "pct": 1.79539, "vol": 179379, "avgVol": 2464308, "change": 5.5},
+  "META": {"px": 673.99, "pct": 2.4737, "vol": 1368954, "avgVol": 19347814, "change": 16.27},
+  "GDDY": {"px": 99.67, "pct": -0.68752, "vol": 171357, "avgVol": 2133029, "change": -0.69},
+  "ITT": {"px": 219.8642, "pct": 0.85514, "vol": 24576.34275, "avgVol": 871378, "change": 1.8642},
+  "VRSN": {"px": 323.9104, "pct": -0.11706, "vol": 15174.06003, "avgVol": 902760, "change": -0.3796},
+  "PLTR": {"px": 180.28, "pct": 1.30366, "vol": 1362139, "avgVol": 25847850, "change": 2.32},
+  "GOOGL": {"px": 261.52, "pct": -0.39989, "vol": 3697517, "avgVol": 30931049, "change": -1.05},
+  "SNAP": {"px": 5.345, "pct": 1.42315, "vol": 1719420, "avgVol": 38258041, "change": 0.07499979},
+  "AVAV": {"px": 126.6, "pct": -0.72924, "vol": 80512, "avgVol": 1658299, "change": -0.93},
+  "CHWY": {"px": 26.32, "pct": 0.84291, "vol": 336387.93901, "avgVol": 8888093, "change": 0.22},
+  "CRWD": {"px": 235.57, "pct": 1.64833, "vol": 722315.17405, "avgVol": 10652857, "change": 3.82},
+  "NOK": {"px": 7.5901, "pct": 1.88053, "vol": 3760812, "avgVol": 73006256, "change": 0.1401},
+  "GNRC": {"px": 211.1675, "pct": 2.97337, "vol": 44652.13806, "avgVol": 1182274, "change": 6.0975},
+  "LTM": {"px": 52.25, "pct": -0.68428, "vol": 58908, "avgVol": 830059, "change": -0.36},
+  "SNX": {"px": 226.4072, "pct": 4.19107, "vol": 19820.58419, "avgVol": 758136, "change": 9.1072},
+  "NTAP": {"px": 176.84, "pct": 4.21357, "vol": 91165, "avgVol": 2310406, "change": 7.15},
+  "NTNX": {"px": 46.5174, "pct": 1.08083, "vol": 140273.80135, "avgVol": 2810398, "change": 0.4974},
+  "AAOI": {"px": 32.69, "pct": 3.05801, "vol": 1495506.46301, "avgVol": 11086807, "change": 0.97},
+  "BB": {"px": 11.3982, "pct": 2.13441, "vol": 1599553.08458, "avgVol": 13469491, "change": 0.2382},
+  "CIEN": {"px": 261.86, "pct": 6.5381, "vol": 235989, "avgVol": 2979016, "change": 16.07},
+  "CSCO": {"px": 120.97, "pct": 2.1361, "vol": 2292471.25455, "avgVol": 20309122, "change": 2.53},
+  "FFIV": {"px": 427.55, "pct": 4.10782, "vol": 52721, "avgVol": 814960, "change": 16.87},
+  "FTNT": {"px": 174.77, "pct": 1.84732, "vol": 293807.34065, "avgVol": 5033467, "change": 3.17}
+ },
+ "notes": {
+  "AVT": "Live FMP price is ~31% below the basis close this pinned pick was scored from (and well under its stop) — the technical scan's pinned data looks dated by weeks, not a today-only move; see footnotes.",
+  "ETN": "Live price ~30% below the pinned pick's basis close and under its stop — same pinned-data staleness as AVT.",
+  "GOOGL": "Live price ~25% below the pinned pick's basis close and under its stop — same pinned-data staleness; this was already flagged in the prior run.",
+  "META": "Live price below both the entry zone and the stop; consistent with the broad pinned-scan staleness noted this run.",
+  "ZS": "Already well through its entry zone and pivot at the live price — the opposite staleness direction (the pinned pivot is far behind the real tape).",
+  "CIEN": "Reported fiscal Q4 2026 results Dec 10 (revenue beat, EPS miss on an inventory charge, FY2027 guide raised, new $5B buyback) — outside this run's 12-hour news window; today's +6.5% move has no same-day sourced catalyst found."
+ },
+ "news": [
+  {
+   "tag": "Technology",
+   "top3": true,
+   "title": "Chip-led premarket rally ahead of November retail sales",
+   "text": "US futures extended Tuesday's partial recovery into Wednesday's open, led by semiconductor names, with Nasdaq-100 contracts up roughly 1.1-1.5% pre-bell; Nvidia firmed after President Trump made supportive remarks about CEO Jensen Huang amid the ongoing export-control scrutiny. November retail sales data was due at 8:30 ET ahead of the 9:30 ET open.",
+   "names": [],
+   "sources": [
+    {"t": "TipRanks", "u": "https://www.tipranks.com/news/stock-market-today-dec-16-futures-rise-as-chip-stocks-rally-ahead-of-retail-sales"},
+    {"t": "24/7 Wall St.", "u": "https://247wallst.com/investing/2026/12/16/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-9/"}
+   ]
+  }
+ ],
+ "footnotes": [
+  "QQQ (NDX proxy) is a premarket figure, not a confirmed post-open print: two WebSearch sources (24/7 Wall St. ~$635/+1.4%, Benzinga $634.07/+1.20%) agreed closely pre-bell, but repeated searches for a post-open or official closing figure for today's session returned only stale or undated quotes, so the premarket read is used and labelled approximate. Previous close $626.53 (15 Dec, from the brief).",
+  "Futures (ES/NQ/YM/RTY) omitted: WebSearch (initial + one retry, several query variants) returned only a scattered set of premarket timestamps (4:21am-7:52am ET) with materially different percentages for the same contract and no two sources agreeing at the same point in time — did not clear the cross-check bar. Dropped the whole section per the no-invent rule rather than publish an unreconciled figure.",
+  "Overnight/pre-open news: WebSearch sweeps across Technology, Communication Services and Industrials (today's top-3 sectors) plus individual watchlist names (CIEN, GDDY, VRSN, PLTR, GOOGL, META, NOK) mostly returned undated, cached, or multi-day-old results — a known limitation of this tool for same-day queries. Only the chip-rally/retail-sales item cleared the two-source, dated bar within roughly a 12-hour window; a Ciena earnings item was found but is from Dec 10, outside that window.",
+  "Several pinned technical picks (AVT, ETN, GOOGL, META, PLTR, SNAP) show live prices far from their entry/stop/target levels in the same direction (well below), consistent with the technical scan's pinned data being stale by weeks (the brief's own sectorSource cites an interactive refresh dated 7 Oct) rather than a same-day move. This routine has no WebFetch and cannot refresh the scan; flagging per CLAUDE.md's hybrid design — an interactive refresh is recommended.",
+  "`open` (today's regular-session opening print) is not exposed by the FMP company/profile-symbol endpoint on the free plan and is omitted for every ticker; the page's 'open print not available yet' state is correct, not a bug."
+ ],
+ "sections": {
+  "indices": {"asOfUTC": "2026-12-16T14:44:00Z", "source": "FMP indexes/index-quote (^GSPC ^DJI ^RUT ^VIX); QQQ WebSearch (24/7 Wall St. + Benzinga, premarket, approximate)"},
+  "quotes": {"asOfUTC": "2026-12-16T14:44:00Z", "source": "FMP company/profile-symbol, per ticker"},
+  "news": {"asOfUTC": "2026-12-16T14:46:00Z", "source": "WebSearch (TipRanks, 24/7 Wall St.)"}
+ },
+ "meta": {"schemaVersion": 1}
 }
