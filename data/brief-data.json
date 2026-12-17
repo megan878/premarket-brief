@@ -4,89 +4,89 @@
       "id": "SPX",
       "name": "S&P 500",
       "q": {
-        "price": 6893.46,
-        "change": -91.12,
-        "pct": -1.30459,
-        "dayLow": 6893.32,
-        "dayHigh": 7025.14,
+        "price": 6974.08,
+        "change": 80.62,
+        "pct": 1.16951,
+        "dayLow": 6885.91,
+        "dayHigh": 6993.77,
         "yearHigh": 7844.52,
         "yearLow": 6316.91,
-        "ma50": 7494.9136,
-        "ma200": 7374.5796
+        "ma50": 7477.3037,
+        "ma200": 7374.6387
       },
-      "ts": 1797370499,
-      "prev": 6984.58
+      "ts": 1797454800,
+      "prev": 6893.46
     },
     {
       "id": "QQQ",
       "name": "Nasdaq-100 ETF",
       "proxyFor": "NDX",
       "q": {
-        "price": 626.53,
-        "change": -5.27,
-        "pct": -0.83
+        "price": 638.94,
+        "change": 12.41,
+        "pct": 1.98
       },
-      "src": "WebSearch (stockanalysis.com + Yahoo Finance AU + heygotrade agree): 15 Dec close"
+      "src": "WebSearch (SEC pricing supplement/Citigroup + Yahoo Finance + Bloomberg agree): 16 Dec close"
     },
     {
       "id": "DJI",
       "name": "Dow Jones",
       "q": {
-        "price": 47713.51,
-        "change": -786.04,
-        "pct": -1.62072,
-        "dayLow": 47706.92,
-        "dayHigh": 48714.05,
+        "price": 47916.42,
+        "change": 202.91,
+        "pct": 0.42527,
+        "dayLow": 47513.97,
+        "dayHigh": 48094.78,
         "yearHigh": 54744.33,
         "yearLow": 45057.28,
-        "ma50": 51308.945,
-        "ma200": 50828.277
+        "ma50": 51237.855,
+        "ma200": 50822.32
       },
-      "ts": 1797370506,
-      "prev": 48499.55
+      "ts": 1797457006,
+      "prev": 47713.51
     },
     {
       "id": "RUT",
       "name": "Russell 2000",
       "q": {
-        "price": 2585.5518,
-        "change": -35.0263,
-        "pct": -1.33659,
-        "dayLow": 2584.31778,
-        "dayHigh": 2632.689,
+        "price": 2606.771,
+        "change": 21.21942,
+        "pct": 0.82069,
+        "dayLow": 2576.3022,
+        "dayHigh": 2614.05089,
         "yearHigh": 3069.71,
         "yearLow": 2404.99,
-        "ma50": 2760.5222,
-        "ma200": 2817.8286
+        "ma50": 2755.2903,
+        "ma200": 2817.4766
       },
-      "ts": 1797370208,
-      "prev": 2620.5781
+      "ts": 1797456722,
+      "prev": 2585.55158
     },
     {
       "id": "VIX",
       "name": "Volatility",
       "q": {
-        "price": 24.5,
-        "change": -0.9,
-        "pct": -3.54331,
-        "dayLow": 24.12,
-        "dayHigh": 24.7,
+        "price": 22.17,
+        "change": -1.6,
+        "pct": -6.73117,
+        "dayLow": 21.84,
+        "dayHigh": 22.76,
         "yearHigh": 40.03,
         "yearLow": 13.38,
-        "ma50": 20.811,
-        "ma200": 18.9205
+        "ma50": 21.1926,
+        "ma200": 18.90015
       },
-      "ts": 1797421546,
-      "prev": 25.4
+      "ts": 1797507946,
+      "prev": 23.77
     }
   ],
   "macro": {
-    "date": "2026-12-15",
-    "y10": 4.84,
-    "y10prev": 4.86,
-    "y2": 4.67,
-    "y30": 5.24,
-    "y10path": "4.92% on 9 Dec, 4.93% on 10 Dec, 4.88% on 11 Dec, 4.86% on 14 Dec, 4.84% on 15 Dec",
+    "date": "2026-12-16",
+    "y10": 4.9,
+    "y10prev": 4.84,
+    "y2": 4.71,
+    "y30": 5.3,
+    "y10path": "4.93% on 10 Dec, 4.88% on 11 Dec, 4.86% on 14 Dec, 4.84% on 15 Dec, 4.9% on 16 Dec",
     "fed": {
       "range": "4.00–4.25%",
       "move": "25 bp",
@@ -105,11 +105,26 @@
       ]
     },
     "y10hist": [
-      {"date": "2026-12-09", "y10": 4.92},
-      {"date": "2026-12-10", "y10": 4.93},
-      {"date": "2026-12-11", "y10": 4.88},
-      {"date": "2026-12-14", "y10": 4.86},
-      {"date": "2026-12-15", "y10": 4.84}
+      {
+        "date": "2026-12-10",
+        "y10": 4.93
+      },
+      {
+        "date": "2026-12-11",
+        "y10": 4.88
+      },
+      {
+        "date": "2026-12-14",
+        "y10": 4.86
+      },
+      {
+        "date": "2026-12-15",
+        "y10": 4.84
+      },
+      {
+        "date": "2026-12-16",
+        "y10": 4.9
+      }
     ]
   },
   "catalysts": [
@@ -121,107 +136,181 @@
       "ctype": "Analyst upgrade",
       "cdate": "Jefferies raised PT 11 Dec, kept Buy",
       "cdateISO": "2026-12-11",
-      "what": "Jefferies raised its price target to $300 from $240 (Buy maintained), joining Mizuho, Wedbush, Piper Sandler and Scotiabank at or near $300 this month on post-quantum-encryption migration and Falcon/Zscaler integration momentum — implies about 30% upside from the current price, not a single-source outlier.",
+      "what": "Jefferies raised its price target to $300 from $240 (Buy maintained), joining Mizuho, Wedbush, Piper Sandler and Scotiabank at or near $300 this month on post-quantum-encryption migration and Falcon/Zscaler integration momentum — implies roughly 28% upside from the current price, not a single-source outlier.",
       "sources": [
-        {"t": "Goldesel.de"},
-        {"t": "Quiver Quantitative"},
-        {"t": "Timothy Sykes News"}
+        {
+          "t": "Goldesel.de",
+          "u": "https://goldesel.de/aktien/news/crowdstrike-holdings-a-aktie-jefferies-hebt-kursziel-auf-300-dollar"
+        },
+        {
+          "t": "Quiver Quantitative",
+          "u": "https://www.quiverquant.com/news/New+Analyst+Forecast%3A+%24CRWD+Given+%24300+Price+Target"
+        }
       ],
-      "cap": "$238.8B",
-      "px": 231.75,
-      "pct": 1.93983,
+      "cap": "$242.3B",
+      "px": 235.13,
+      "pct": 1.45847,
       "topSector": true
     },
     {
-      "tk": "AVAV",
-      "name": "AeroVironment",
-      "industry": "Aerospace & Defense",
-      "sector": "Industrials",
+      "tk": "ORCL",
+      "name": "Oracle Corporation",
+      "industry": "Software - Infrastructure",
+      "sector": "Technology",
       "ctype": "Earnings beat + raise",
-      "cdate": "Reported 9 Dec, shares surged into 10 Dec",
-      "cdateISO": "2026-12-09",
-      "what": "Fiscal Q2 beat (adj. EPS $0.89 vs ~$0.42 est.; revenue $549.5M, +16% y/y) with FY2027 guidance raised across revenue/EBITDA/EPS on a record $2.0B backlog (+80% y/y) and a 2.2 book-to-bill; shares have since given back most of the post-print pop as the broader tape sold off.",
+      "cdate": "Reported 14 Dec after close, shares surged 15 Dec",
+      "cdateISO": "2026-12-14",
+      "what": "Fiscal Q2 FY2027 revenue of $22.1B (+38% y/y) beat the ~$21.3B Street estimate; cloud infrastructure growth and bullish guidance eased AI-capex fears that had cut the stock roughly in half this year, plus disclosed new large cloud contracts (incl. Google, Meta). Shares jumped ~9-11% on 15 Dec.",
       "sources": [
-        {"t": "GovConWire"},
-        {"t": "Panabee"}
+        {
+          "t": "Yahoo Finance",
+          "u": "https://finance.yahoo.com/markets/stocks/articles/oracle-rockets-11-higher-ai-171504191.html"
+        },
+        {
+          "t": "Stocktwits",
+          "u": "https://stocktwits.com/news-articles/markets/equity/orcl-stock-rises-overnight-oracle-reassures-on-open-ai-exposure-analysts-cheer-ai-cloud-growth/cN5UVwiRaGE"
+        }
       ],
-      "cap": "$6.5B",
-      "px": 127.53,
-      "pct": -2.06573,
+      "cap": "$350.5B",
+      "px": 112.42,
+      "pct": 3.78508,
       "topSector": true
-    },
-    {
-      "tk": "CHWY",
-      "name": "Chewy, Inc.",
-      "industry": "Specialty Retail",
-      "sector": "Consumer Cyclical",
-      "ctype": "Earnings beat + raise",
-      "cdate": "Reported premarket 9 Dec",
-      "cdateISO": "2026-12-09",
-      "what": "Beat Q3 FY2026 estimates — net sales +8.3% y/y to $3.375B vs $3.34B consensus — and raised full-year net-sales guidance to $13.56B–$13.59B (from $13.46B–$13.57B) and adjusted EBITDA margin guidance to 6.75%–6.80%; board added $1.25B to the buyback. Revised outlook still sits below the $13.773B Street consensus.",
-      "sources": [
-        {"t": "stockanalysis.com"},
-        {"t": "RetailDive"}
-      ],
-      "cap": "$10.3B",
-      "px": 26.1,
-      "pct": -5.29753,
-      "topSector": false
     }
   ],
   "bg": {
     "CRWD": {
-      "cap": "$238.8B",
+      "cap": "$242.3B",
       "what": "Cloud-native cybersecurity platform (endpoint, cloud workload, identity and data protection) sold by subscription, built around the Falcon platform."
     },
-    "AVAV": {
-      "cap": "$6.5B",
-      "what": "Designs and makes small military drones, tactical missile systems and high-altitude pseudo-satellite aircraft, mainly for the U.S. Department of Defense and allied governments."
-    },
-    "CHWY": {
-      "cap": "$10.3B",
-      "what": "Online pet retailer selling food, supplies, health products and pharmacy services via chewy.com and its mobile apps."
+    "ORCL": {
+      "cap": "$350.5B",
+      "what": "Enterprise software and cloud infrastructure provider — Fusion Cloud applications (ERP/EPM/SCM/HCM), the Oracle Database, Java, and OCI compute/storage/networking sold to businesses, governments and institutions worldwide."
     }
   },
   "notices": [
-    "Broad risk-off session Mon 15 Dec: S&P 500 -1.30%, Dow -1.62%, Russell 2000 -1.34%, Nasdaq-100 proxy QQQ -0.83% (WebSearch-sourced, cross-checked). All three equity indices sit below both their 50- and 200-day averages.",
-    "VIX eased from an earlier high to 24.5 (-3.5% on the FMP print) but remains above 20 and above its own 50-day average of ~20.8 — both VIX regime checks fail. The FMP VIX quote carries an intraday timestamp rather than a settled close; its previous close (25.4) is used for the regime score per the live-print rule.",
-    "10Y Treasury yield eased to 4.84% on 15 Dec, down from 4.92% on 9 Dec — the 5-session rates check (regime score item 9) reads supportive (down/flat, no sustained rise).",
+    "Broad risk-on bounce Wed 16 Dec: S&P 500 +1.17%, Dow +0.43%, Russell 2000 +0.82%, Nasdaq-100 proxy QQQ +1.98% (WebSearch-sourced, cross-checked) — but all three equity indices remain well below both their 50- and 200-day averages (S&P ~6.7% below its 50-day) after the recent AI-capex/tech selloff.",
+    "VIX's FMP print (22.17) carries a 17 Dec pre-market timestamp, not a settled 16 Dec close; its previous close (23.77) is used for the regime score per the live-print rule. On that basis VIX remains above 20 and above its own 50-day average (~21.2) — both VIX regime checks fail.",
+    "10Y Treasury yield ticked up to 4.90% on 16 Dec from 4.84% on 15 Dec, but is still below the 5-session-ago print (4.93% on 10 Dec) — the rates check (regime score item 9) reads supportive (down/flat over the window, no sustained rise) since the latest print did not exceed the 5-day-ago level.",
     "No new FOMC decision in the last 7 days (last move was the 25bp hike on 9 Dec); the Fed block is carried forward unchanged, yields refreshed.",
+    "Catalyst alerts AVAV and CHWY (9 Dec events) have aged out of the rolling 5-session window and are dropped this run — not reused.",
     "Technical picks, industry drill-down, sector ranking and near-misses are PINNED (last interactive refresh); this routine has no WebFetch and does not touch them.",
     "Catalyst alerts carry FMP's live price/cap only, not a computed entry/stop/target — reading the daily tape needs WebFetch, which this automated routine does not have."
   ],
+  "screenNotes": null,
   "rejected": [
-    "<b>Affirm (AFRM)</b> · RBC reported raising its target to $96 from $83 (Outperform), but no primary or clearly-dated source placed the note inside the last 5 trading sessions — event date unverified, rejected.",
-    "<b>Vanda Pharmaceuticals (VNDA)</b> · its 12 Dec PDUFA date for imsidolimab (Quimilza) produced a Complete Response Letter, not an approval — a rejection, not a catalyst.",
-    "<b>Cheniere Energy (LNG) / Roivant Sciences (ROIV)</b> · S&P 500 index adds announced 4 Dec, effective 21 Dec — both the announcement and the effective date fall outside the last-5-session window.",
-    "<b>Outside the 5-day window:</b> Meta's Scotiabank upgrade (1 Dec), Texas Instruments/Micron analyst actions (3 Dec), Ulta Beauty's beat-and-raise (~4 Dec), CrowdStrike's Mizuho/Wedbush/Piper Sandler $300 targets (7–8 Dec — superseded within-window by the 11 Dec Jefferies move used instead).",
-    "<b>Not verifiable / not clean:</b> no qualifying contract, M&A, approval or index-add catalyst with two independent dated sources surfaced this run outside the three published above."
+    "<b>AeroVironment (AVAV) / Chewy (CHWY)</b> · both catalyst events dated 9 Dec have aged out of the rolling 5-trading-session window (now 10–16 Dec) — dropped, not reused.",
+    "<b>AstraZeneca / Rhythm Pharmaceuticals (RYTM)</b> · $10.1B cash buyout announced 15 Dec at $128/share — RYTM already trades at the deal price ($128.01), so there is no room left (merger arb, not a swing setup), and a buyout isn't one of the defined catalyst types (earnings/contract/upgrade/approval/index-add). Rejected.",
+    "<b>General Motors (GM)</b> · a reported HSBC upgrade to Buy with a $105 target (16 Dec) could not be confirmed by any second source — likely a garbled search result (HSBC's last confirmed GM call was a 2024 downgrade). Rejected, unverifiable.",
+    "<b>Semtech (SMTC)</b> · Q3 results circulating this run gave conflicting EPS ($1.17 vs $0.48), revenue ($423M vs $267M) and price-reaction figures across sources that did not reconcile. Rejected per the cross-check rule.",
+    "<b>Micron (MU)</b> · 15 Dec coverage was pre-earnings positioning (\"ahead of the memory maker's earnings report later this week\") — no reported beat/raise inside the window yet. Rejected, no event.",
+    "<b>Cheniere Energy (LNG) / Roivant Sciences (ROIV) / SharkNinja (SN)</b> · S&P 500 index-add announcements (4 Dec / 23 Nov) fall outside the 5-session window. Rejected.",
+    "<b>Datadog (DDOG) / Okta (OKTA)</b> · no dated 10–16 Dec news surfaced; most recent sell-side action found (Bernstein) was mid-October. Rejected, stale."
   ],
   "sections": {
-    "indices": {"asOf": "2026-12-15", "source": "FMP index quotes; QQQ via WebSearch"},
-    "macro": {"asOf": "2026-12-15", "source": "FMP treasury-rates; Fed decision carried forward (no new FOMC in last 7 days)"},
-    "catalysts": {"asOf": "2026-12-15", "source": "WebSearch + FMP company/profile-symbol"}
+    "indices": {
+      "asOf": "2026-12-16",
+      "source": "FMP index quotes; QQQ via WebSearch"
+    },
+    "macro": {
+      "asOf": "2026-12-16",
+      "source": "FMP treasury-rates; Fed decision carried forward (no new FOMC in last 7 days)"
+    },
+    "catalysts": {
+      "asOf": "2026-12-16",
+      "source": "WebSearch + FMP company/profile-symbol"
+    }
   },
   "fetchlog": [
-    {"id": "fmp.indexes.index-quote.^GSPC", "ok": true},
-    {"id": "fmp.indexes.index-quote.^DJI", "ok": true},
-    {"id": "fmp.indexes.index-quote.^RUT", "ok": true},
-    {"id": "fmp.indexes.index-quote.^VIX", "ok": true, "note": "ts is an intraday print, not the last close; prev (25.4) included for regime fallback"},
-    {"id": "fmp.economics.treasury-rates", "ok": true},
-    {"id": "websearch.qqq.quote", "ok": true, "note": "stockanalysis.com + Yahoo Finance AU + heygotrade agree: $626.53, -0.83%, 15 Dec close"},
-    {"id": "websearch.catalyst.CRWD", "ok": true, "note": "Jefferies PT $300 from $240, 11 Dec; confirmed by 3 independent outlets"},
-    {"id": "fmp.company.profile-symbol.CRWD", "ok": true},
-    {"id": "websearch.catalyst.AVAV", "ok": true, "note": "re-priced; event (9 Dec) still inside the 5-session window"},
-    {"id": "fmp.company.profile-symbol.AVAV", "ok": true},
-    {"id": "websearch.catalyst.CHWY", "ok": true, "note": "re-priced; event (9 Dec) still inside the 5-session window"},
-    {"id": "fmp.company.profile-symbol.CHWY", "ok": true},
-    {"id": "websearch.catalyst.AFRM", "ok": false, "note": "RBC $96 target found but no confirmable dated source within window; rejected"},
-    {"id": "websearch.catalyst.VNDA", "ok": false, "note": "FDA issued a CRL (rejection), not an approval; rejected"},
-    {"id": "websearch.catalyst.spx-additions", "ok": false, "note": "Cheniere/Roivant S&P 500 adds announced 4 Dec, outside the 5-session window; rejected"}
+    {
+      "id": "fmp.indexes.index-quote.^GSPC",
+      "ok": true
+    },
+    {
+      "id": "fmp.indexes.index-quote.^DJI",
+      "ok": true
+    },
+    {
+      "id": "fmp.indexes.index-quote.^RUT",
+      "ok": true
+    },
+    {
+      "id": "fmp.indexes.index-quote.^VIX",
+      "ok": true,
+      "note": "ts is a 17 Dec pre-market print, not the 16 Dec close; prev (23.77) used for regime fallback"
+    },
+    {
+      "id": "fmp.economics.treasury-rates",
+      "ok": true
+    },
+    {
+      "id": "websearch.qqq.quote",
+      "ok": true,
+      "note": "SEC pricing supplement (Citigroup) + Yahoo Finance + Bloomberg agree: $638.94, +1.98%, 16 Dec close"
+    },
+    {
+      "id": "websearch.fed-check",
+      "ok": true,
+      "note": "no FOMC meeting since 9 Dec; fed block carried forward, yields refreshed"
+    },
+    {
+      "id": "fmp.company.profile-symbol.CRWD",
+      "ok": true
+    },
+    {
+      "id": "websearch.catalyst.CRWD",
+      "ok": true,
+      "note": "re-priced; 11 Dec Jefferies PT raise still inside 5-session window"
+    },
+    {
+      "id": "fmp.company.profile-symbol.ORCL",
+      "ok": true
+    },
+    {
+      "id": "websearch.catalyst.ORCL",
+      "ok": true,
+      "note": "FQ2 beat + raised guidance, reported 14 Dec after close, confirmed by Yahoo Finance + Stocktwits"
+    },
+    {
+      "id": "fmp.company.profile-symbol.RYTM",
+      "ok": true
+    },
+    {
+      "id": "websearch.catalyst.RYTM",
+      "ok": false,
+      "note": "AstraZeneca $10.1B buyout 15 Dec; rejected — trades at deal price, not a defined catalyst type"
+    },
+    {
+      "id": "fmp.company.profile-symbol.GM",
+      "ok": true
+    },
+    {
+      "id": "websearch.catalyst.GM",
+      "ok": false,
+      "note": "reported HSBC upgrade/$105 target unconfirmed by any second source; rejected"
+    },
+    {
+      "id": "websearch.catalyst.SMTC",
+      "ok": false,
+      "note": "Q3 EPS/revenue/price-move figures conflicted across sources; rejected (no reconciliation)"
+    },
+    {
+      "id": "websearch.catalyst.MU",
+      "ok": false,
+      "note": "15 Dec coverage was pre-earnings positioning; no reported beat inside window; rejected"
+    },
+    {
+      "id": "websearch.catalyst.spx-additions",
+      "ok": false,
+      "note": "Cheniere/Roivant (4 Dec) and SharkNinja (23 Nov) announcement dates outside 5-session window; rejected"
+    },
+    {
+      "id": "websearch.catalyst.DDOG-OKTA",
+      "ok": false,
+      "note": "no 10-16 Dec dated news found; most recent (Bernstein) from mid-Oct; rejected"
+    }
   ],
   "meta": {
-    "targetSession": "2026-12-16",
-    "lastSession": "2026-12-15"
+    "targetSession": "2026-12-17",
+    "lastSession": "2026-12-16"
   }
 }
