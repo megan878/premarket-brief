@@ -1,89 +1,304 @@
 {
-  "note": "Snapshot taken within minutes of the US cash open (09:30 ET). Indices/stock quotes are FMP live prints (profile-symbol gives price/changePercentage/change/volume/averageVolume). `open` (today's regular-session opening print) is not exposed by that endpoint on the free plan and is omitted for every ticker. QQQ (NDX proxy) and all four index futures (ES/NQ/YM/RTY) are omitted this run \u2014 see footnotes.",
-  "meta": {"schemaVersion": 1},
+  "note": "Snapshot taken ~14 min after the US cash open (09:30 ET / 14:30 UTC in EST). Indices/stock quotes are FMP live prints (profile-symbol gives price/changePercentage/change/volume/averageVolume). `open` is not exposed by that endpoint on the free plan and is omitted for every ticker. Futures (ES/NQ/YM/RTY) are omitted this run \u2014 no corroborated point-level price for any contract and no RTY figure found at all; see footnotes.",
   "sections": {
-    "indices": {"asOfUTC": "2026-12-17T14:42:00Z", "source": "FMP indexes/index-quote"},
-    "quotes": {"asOfUTC": "2026-12-17T14:43:00Z", "source": "FMP company/profile-symbol"},
-    "news": {"asOfUTC": "2026-12-17T14:45:00Z", "source": "WebSearch"}
+    "indices": {
+      "asOfUTC": "2026-12-18T14:45:33.639202Z",
+      "source": "FMP indexes/index-quote (^GSPC ^DJI ^RUT ^VIX) + WebSearch (QQQ)"
+    },
+    "quotes": {
+      "asOfUTC": "2026-12-18T14:45:33.639202Z",
+      "source": "FMP company/profile-symbol, per ticker"
+    },
+    "news": {
+      "asOfUTC": "2026-12-18T14:45:33.639202Z",
+      "source": "WebSearch"
+    }
   },
   "indices": [
-    {"id": "SPX", "name": "S&P 500", "px": 7086.38, "pct": 1.61025, "prev": 6974.08},
-    {"id": "DJI", "name": "Dow Jones", "px": 48326.54, "pct": 0.85591, "prev": 47916.42},
-    {"id": "RUT", "name": "Russell 2000", "px": 2634.49777, "pct": 1.06365, "prev": 2606.77096},
-    {"id": "VIX", "name": "Volatility", "px": 21.66, "pct": -8.87674, "prev": 23.77}
+    {
+      "id": "SPX",
+      "name": "S&P 500",
+      "px": 7200.36,
+      "pct": 0.05224689,
+      "prev": 7196.6
+    },
+    {
+      "id": "QQQ",
+      "name": "Nasdaq-100 ETF",
+      "proxyFor": "NDX",
+      "px": 662.64,
+      "pct": -0.71,
+      "prev": 667.39,
+      "src": "WebSearch (Marketchameleon 8:42am ET + Benzinga premarket, $662.64 / $664.01, agree within 0.2%): approximate, premarket"
+    },
+    {
+      "id": "DJI",
+      "name": "Dow Jones",
+      "px": 49078.25,
+      "pct": 0.2133,
+      "prev": 48973.79
+    },
+    {
+      "id": "RUT",
+      "name": "Russell 2000",
+      "px": 2672.02059,
+      "pct": 0.15585,
+      "prev": 2667.86267
+    },
+    {
+      "id": "VIX",
+      "name": "Volatility",
+      "px": 20.03,
+      "pct": -1.71737,
+      "prev": 20.38
+    }
   ],
   "quotes": {
-    "AVT": {"px": 76.97, "pct": 1.97403, "vol": 31345.05919, "avgVol": 1316495, "change": 1.49},
-    "ZS": {"px": 264.95, "pct": 1.06809, "vol": 223095, "avgVol": 3106740, "change": 2.8},
-    "ETN": {"px": 327.87961, "pct": 4.00952, "vol": 200098, "avgVol": 2486230, "change": 12.63961},
-    "META": {"px": 702.07, "pct": 3.56389, "vol": 1653174, "avgVol": 19355402, "change": 24.16},
-    "GDDY": {"px": 100.75, "pct": -0.84637, "vol": 45362.11641, "avgVol": 2145261, "change": -0.86},
-    "ITT": {"px": 220.14, "pct": 0.07273388, "vol": 9303.01825, "avgVol": 871887, "change": 0.16},
-    "VRSN": {"px": 323.18, "pct": -1.38834, "vol": 9271.39167, "avgVol": 904114, "change": -4.55},
-    "PLTR": {"px": 188.86, "pct": 3.22475, "vol": 1560805, "avgVol": 25128034, "change": 5.9},
-    "GOOGL": {"px": 273.10501, "pct": 2.67106, "vol": 3095453, "avgVol": 31043256, "change": 7.10501},
-    "SNAP": {"px": 5.465, "pct": 2.91902, "vol": 1824035, "avgVol": 38128551, "change": 0.155},
-    "CRWD": {"px": 237.54, "pct": 1.02496, "vol": 1580653.11142, "avgVol": 10660273, "change": 2.41},
-    "ORCL": {"px": 117.985, "pct": 4.95019, "vol": 4940244.4409, "avgVol": 34117529, "change": 5.565},
-    "NOK": {"px": 7.93, "pct": 3.12094, "vol": 5169608, "avgVol": 72958518, "change": 0.24},
-    "GNRC": {"px": 224.57, "pct": 2.80156, "vol": 48156.59628, "avgVol": 1185996, "change": 6.12},
-    "LTM": {"px": 50.5865, "pct": -1.71653, "vol": 16401.8082, "avgVol": 836413, "change": -0.8835},
-    "SNX": {"px": 236.99, "pct": 1.84795, "vol": 9765.31691, "avgVol": 758626, "change": 4.3},
-    "NTAP": {"px": 188.12, "pct": 5.9115, "vol": 104476, "avgVol": 2283432, "change": 10.5},
-    "NTNX": {"px": 48.86, "pct": 2.34604, "vol": 86852, "avgVol": 2828851, "change": 1.12},
-    "AAOI": {"px": 35.805, "pct": 7.68421, "vol": 3114486.72112, "avgVol": 10961994, "change": 2.555},
-    "BB": {"px": 11.43, "pct": -0.08741259, "vol": 1199178, "avgVol": 13505089, "change": -0.01},
-    "CIEN": {"px": 292.9709, "pct": 4.84965, "vol": 208146.0451, "avgVol": 2995811, "change": 13.5509},
-    "CSCO": {"px": 122.2, "pct": 1.7062, "vol": 1460635, "avgVol": 20467524, "change": 2.05},
-    "FFIV": {"px": 439.75, "pct": 0.64081, "vol": 31865, "avgVol": 832389, "change": 2.8},
-    "FTNT": {"px": 175.45, "pct": 0.75805, "vol": 361162.17076, "avgVol": 5040271, "change": 1.32}
+    "AVT": {
+      "px": 78.4816,
+      "pct": -0.0616325,
+      "vol": 99373.12712,
+      "avgVol": 1312959,
+      "change": -0.0484
+    },
+    "ZS": {
+      "px": 285.135,
+      "pct": 6.03362,
+      "vol": 294959.53699,
+      "avgVol": 3098227,
+      "change": 16.225
+    },
+    "ETN": {
+      "px": 333.7,
+      "pct": 0.60902,
+      "vol": 397012,
+      "avgVol": 2510798,
+      "change": 2.02
+    },
+    "META": {
+      "px": 711.02,
+      "pct": 1.02586,
+      "vol": 2633799,
+      "avgVol": 19336691,
+      "change": 7.22
+    },
+    "GDDY": {
+      "px": 100.4848,
+      "pct": 1.67439,
+      "vol": 278863.41668,
+      "avgVol": 2147540,
+      "change": 1.6548
+    },
+    "ITT": {
+      "px": 226.28,
+      "pct": 0.78838,
+      "vol": 97506.82279,
+      "avgVol": 876352,
+      "change": 1.77
+    },
+    "VRSN": {
+      "px": 328.04,
+      "pct": 1.26879,
+      "vol": 52214.22127,
+      "avgVol": 897271,
+      "change": 4.11
+    },
+    "PLTR": {
+      "px": 199.76,
+      "pct": 2.5462,
+      "vol": 3279410.84902,
+      "avgVol": 24686462,
+      "change": 4.96
+    },
+    "GOOGL": {
+      "px": 277.02,
+      "pct": -1.03601,
+      "vol": 5470049,
+      "avgVol": 31214917,
+      "change": -2.9
+    },
+    "SNAP": {
+      "px": 5.575,
+      "pct": -0.08960915,
+      "vol": 910527,
+      "avgVol": 38107906,
+      "change": -0.00500019
+    },
+    "CRWD": {
+      "px": 255.4,
+      "pct": 5.93115,
+      "vol": 2053403,
+      "avgVol": 10696446,
+      "change": 14.3
+    },
+    "JBL": {
+      "px": 313.21,
+      "pct": 1.69156,
+      "vol": 127360.85756,
+      "avgVol": 1286771,
+      "change": 5.21
+    },
+    "ORCL": {
+      "px": 120.98,
+      "pct": 0.80827,
+      "vol": 3937930,
+      "avgVol": 34274852,
+      "change": 0.97
+    },
+    "UTHR": {
+      "px": 557.405,
+      "pct": -0.11379,
+      "vol": 43997.99291,
+      "avgVol": 622129,
+      "change": -0.635
+    },
+    "NOK": {
+      "px": 8.18,
+      "pct": 0.3681,
+      "vol": 4956017,
+      "avgVol": 73176312,
+      "change": 0.03000031
+    },
+    "GNRC": {
+      "px": 229.515,
+      "pct": 0.85468,
+      "vol": 78135.05545,
+      "avgVol": 1186393,
+      "change": 1.945
+    },
+    "LTM": {
+      "px": 50.48,
+      "pct": -0.31596,
+      "vol": 8071.29006,
+      "avgVol": 837880,
+      "change": -0.16
+    },
+    "SNX": {
+      "px": 244.605,
+      "pct": 1.61391,
+      "vol": 80066.87985,
+      "avgVol": 761836,
+      "change": 3.885
+    },
+    "NTAP": {
+      "px": 195.1196,
+      "pct": 2.29611,
+      "vol": 140025.35214,
+      "avgVol": 2290919,
+      "change": 4.3796
+    },
+    "NTNX": {
+      "px": 50.11,
+      "pct": 2.62134,
+      "vol": 356365,
+      "avgVol": 2841710,
+      "change": 1.28
+    },
+    "AAOI": {
+      "px": 36.62,
+      "pct": -1.66488,
+      "vol": 1035382,
+      "avgVol": 10867587,
+      "change": -0.62
+    },
+    "BB": {
+      "px": 12.95,
+      "pct": 10.58924,
+      "vol": 7227026,
+      "avgVol": 13578518,
+      "change": 1.24
+    },
+    "CIEN": {
+      "px": 297.37,
+      "pct": -0.18796,
+      "vol": 174926.6101,
+      "avgVol": 3024900,
+      "change": -0.56
+    },
+    "CSCO": {
+      "px": 129.37,
+      "pct": 3.31417,
+      "vol": 4164279,
+      "avgVol": 20560482,
+      "change": 4.15
+    },
+    "FFIV": {
+      "px": 464.49,
+      "pct": 5.12391,
+      "vol": 90322.00603,
+      "avgVol": 843499,
+      "change": 22.64
+    },
+    "FTNT": {
+      "px": 189.97,
+      "pct": 5.84466,
+      "vol": 1407924.58943,
+      "avgVol": 5044189,
+      "change": 10.49
+    }
   },
   "notes": {
-    "AVT": "Live price is far below the pinned technical pick's entry/stop/target (entry ~108.64, stop ~102.62) \u2014 the pinned scan's reference price looks dated by weeks, not a today-only move; see footnotes.",
-    "ETN": "Live price is far below the pinned pick's entry/stop/target (entry ~452.01, stop ~429.40) \u2014 same pinned-data staleness as AVT.",
-    "GOOGL": "Live price is far below the pinned pick's entry/stop/target (entry ~364.18, stop ~338.81) \u2014 same pinned-data staleness.",
-    "META": "Live price is below both the pinned entry zone and the pinned stop \u2014 consistent with the broad pinned-scan staleness noted this run.",
-    "VRSN": "Live price is above the pinned entry zone and pivot (entry ~310.01) \u2014 the opposite staleness direction from AVT/ETN/GOOGL/META: the pinned pivot looks behind the real tape here.",
-    "PLTR": "Live price is below the pinned entry zone (entry ~194.79) but above the pinned stop (~185.05) \u2014 same pinned-scan staleness noted this run.",
-    "ORCL": "Catalyst alert (earnings beat + raise, reported 14 Dec). Live FMP price/%% \u2014 not a computed trade level; see the brief's catalyst card."
+    "ORCL": "Catalyst alert (earnings beat + raise, reported 14 Dec). Live FMP price/% \u2014 not a computed trade level; see the brief's catalyst card.",
+    "CRWD": "Catalyst alert (Jefferies PT raise, 11 Dec, last day inside the 5-session window). Live FMP price/% only.",
+    "JBL": "Catalyst alert (fiscal Q1 FY2027 beat + raised outlook, reported 16 Dec; shares +1.7% premarket, extending Wednesday's surge). Live FMP price/% only.",
+    "UTHR": "Catalyst alert (BofA upgrade, 14 Dec). Live FMP price/% only."
   },
   "news": [
     {
       "tag": "Technology",
       "top3": true,
-      "title": "Chip stocks lead futures higher into the open ahead of Micron earnings and a Senate hearing on Nvidia exports",
-      "text": "Nasdaq-100 futures ran up roughly 1.7\u20131.9% pre-bell, led by semiconductors, as traders positioned for Micron's fiscal Q1 report after today's close and Commerce Secretary Lutnick's Senate testimony on Nvidia chip-export oversight. Nvidia itself was reported up ~5% premarket on the testimony.",
-      "names": [],
+      "title": "Micron beats on revenue but shares slide premarket as guidance underwhelms, dragging chip stocks",
+      "text": "Micron's fiscal Q1 FY2027 revenue hit a record $63.6B (DRAM +330% y/y), topping Street estimates, but shares fell roughly 5-7% premarket on concerns about startup costs and the pace of HBM margin expansion even as Q2 guidance called for another record quarter ($68B \u00b1 $1.5B). AMD, Intel and Broadcom also slipped premarket, pausing Thursday's AI-led rally.",
+      "names": [
+        "NTAP",
+        "NTNX"
+      ],
       "sources": [
-        {"t": "Eurasia Business News", "u": "https://eurasiabusinessnews.com/2026/12/17/stock-market-futures-today-december-17-nasdaq-100-jumps-nearly-2-ahead-of-micron-earnings-and-ecb-decision/"},
-        {"t": "TipRanks", "u": "https://www.tipranks.com/news/stock-market-today-dec-17-tech-stocks-lead-rebound-as-investors-await-micron-earnings"}
-      ]
-    },
-    {
-      "tag": "Macro",
-      "top3": false,
-      "title": "ECB and Bank of England rate decisions due today",
-      "text": "Both the European Central Bank and the Bank of England are expected to deliver quarter-point hikes today, adding to the day's catalysts alongside Micron earnings \u2014 a factor in this morning's broad risk-on futures tone.",
-      "names": [],
-      "sources": [
-        {"t": "Forex.com", "u": "https://www.forex.com/ie/news-and-analysis/stock-market-today-17-december-2026-chips-rebound-rate-day/"}
+        {
+          "t": "Yahoo Finance",
+          "u": "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html"
+        },
+        {
+          "t": "MarketScreener",
+          "u": "https://www.marketscreener.com/news/us-stock-futures-dip-as-chip-rally-pauses-micron-nike-slide-after-results-ce7850ddd08ef62d"
+        }
       ]
     },
     {
       "tag": "Technology",
       "top3": true,
-      "title": "Oracle extends post-earnings gains in premarket trading",
-      "text": "ORCL was among this morning's premarket gainers, continuing the move from its 15 Dec earnings-beat/cloud-growth pop (already tracked as a catalyst alert on the brief).",
-      "names": ["ORCL"],
+      "title": "Index futures mixed to lower this morning as Micron's reaction offsets Thursday's AI-led surge",
+      "text": "Nasdaq-100 futures were down roughly 0.5% and S&P 500 futures down roughly 0.2-0.3% pre-bell, with Dow futures close to flat, as Micron's cautious guidance took some air out of Thursday's rally (S&P +3.2%, Nasdaq-100 proxy QQQ +4.45%). Russell 2000 futures had no reliable same-day quote and are omitted this run.",
+      "names": [],
       "sources": [
-        {"t": "Investing.com", "u": "https://www.investing.com/news/stock-market-news/premarket-movers-oracle-rises-kodak-cloudflare-and-dave--busters-jump-5087126"}
+        {
+          "t": "Seeking Alpha",
+          "u": "https://seekingalpha.com/news/4684253-sp500-nasdaq-dow-jones-outlook-stock-market"
+        },
+        {
+          "t": "TipRanks",
+          "u": "https://www.tipranks.com/news/stock-market-today-dec-18-micron-mu-slides-despite-q1-earnings-beat-weighing-on-futures-after-tech-rally"
+        }
+      ]
+    },
+    {
+      "tag": "Technology",
+      "top3": true,
+      "title": "Lutnick faces continued Senate scrutiny over Nvidia chip-export oversight",
+      "text": "Commerce Secretary Howard Lutnick's Senate Banking Committee testimony on Nvidia chip-export policy to China, which began Thursday, is still drawing scrutiny into Friday's session per Benzinga's premarket wrap, feeding into today's choppier tone in semis after Thursday's double-digit Nvidia/AMD rally.",
+      "names": [],
+      "sources": [
+        {
+          "t": "Benzinga",
+          "u": "https://benzinga.com/markets/equities/26/12/64283064/stock-market-today-dow-sp-500-futures-mixed-after-howard-lutnick-faces-scrutiny-at-nvidia-hearing-mu-ske-nvo-in-focus"
+        }
       ]
     }
   ],
   "footnotes": [
-    "QQQ (NDX proxy) omitted: repeated WebSearch queries returned conflicting, mostly undated or clearly stale prices (figures ranging from ~$608 to ~$720 with no two sources agreeing on the same timestamped figure) \u2014 did not clear the cross-check bar, dropped per the no-invent rule rather than publish an unreconciled number.",
-    "Futures (ES/NQ/YM/RTY) omitted: WebSearch (initial + retries, several query variants) found only an aggregated range for NQ/ES/YM (roughly NQ +1.4\u20131.9%, ES +0.9\u20131.2%, Dow +0.4\u20130.6%) with no two sources agreeing on the same point-in-time figure, and found no Russell 2000 (RTY) futures figure for today at all. Dropped the whole section per the no-invent rule rather than publish an unreconciled or missing figure.",
-    "Several pinned technical picks (AVT, ETN, GOOGL, META, PLTR) show live prices far from their entry/stop/target levels, consistent with the technical scan's pinned data being stale (the brief's own sectorSource cites an interactive refresh dated 7 Oct) rather than a same-day move. This routine has no WebFetch and cannot refresh the scan; flagging per CLAUDE.md's hybrid design \u2014 an interactive refresh is recommended.",
-    "`open` (today's regular-session opening print) is not exposed by the FMP company/profile-symbol endpoint on the free plan and is omitted for every ticker; the page's 'open print not available yet' state is correct, not a bug."
+    "Futures (ES/NQ/YM/RTY) omitted: WebSearch found Nasdaq-100/S&P/Dow futures percentage moves from two agreeing sources (NQ ~-0.5%, ES ~-0.2to-0.3%, YM ~flat), but no corroborated point-level price for any contract and no Russell 2000 (RTY) futures figure at all for today \u2014 dropped the section per the no-invent rule rather than publish a derived or missing price.",
+    "QQQ (NDX proxy) included this run: two sources (Marketchameleon 8:42am ET, Benzinga) agree within 0.2% on a premarket price near $662.64-664.01, down ~0.5-0.7% from Thursday's $667.39 close. Labelled approximate, premarket.",
+    "`open` (today's regular-session opening print) is not exposed by the FMP company/profile-symbol endpoint on the free plan and is omitted for every ticker; the page's 'open print not available yet' state is correct, not a bug.",
+    "Several pinned technical picks (AVT, ETN, GOOGL, META, PLTR, GDDY) show live prices well below their entry/stop/target levels published in the brief; the brief's own notices flag this run's picks as a fresh scan (7 Dec... note: see brief for its own staleness framing) rather than a same-day move \u2014 no WebFetch here to refresh the scan."
   ]
 }
