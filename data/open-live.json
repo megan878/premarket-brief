@@ -1,111 +1,236 @@
 {
-  "asOf": "Mon 21 Dec 2026 \u00b7 09:44 ET \u00b7 22:44 HK",
-  "note": "Snapshot taken ~14 min after the US cash open (09:30 ET / 14:30 UTC in EST). Indices/stock quotes are FMP live prints (profile-symbol / index-quote). `open` is not exposed by the profile endpoint on the free plan and is omitted for every ticker. Futures (ES/NQ/YM/RTY) are omitted this run \u2014 WebSearch found two-source-agreeing percentage moves but no corroborated point-level price for any contract; see footnotes.",
-  "meta": {"schemaVersion": 1},
-  "sections": {
-    "indices": {"asOfUTC": "2026-12-21T14:44:00Z", "source": "FMP indexes/index-quote"},
-    "quotes": {"asOfUTC": "2026-12-21T14:44:00Z", "source": "FMP company/profile-symbol"},
-    "news": {"asOfUTC": "2026-12-21T14:44:00Z", "source": "WebSearch"}
+ "asOf": "Tue 22 Dec 2026 · snapshot ~14:44 UTC (09:44 ET, pre-open)",
+ "note": "Pre-open snapshot (~14 min before the 14:30 UTC / 09:30 ET cash open). Indices/quotes are FMP live prints. `open` is not exposed by the profile endpoint on the free plan and is omitted for every ticker. Futures (ES/NQ/YM/RTY) and a refreshed QQQ print are omitted this run: WebSearch could not produce a point-level futures price with two sources that reconciled, and QQQ's current price was not confirmed by two agreeing dated sources either - both are left out per the no-invent rule rather than publishing an unreconciled or stale-mislabeled figure. Overnight news is also omitted: WebSearch surfaced a qualitative theme (semiconductor-sector weakness tied to pending NDAA chip-export provisions) but no item could be confirmed to the last 12 hours with two independent, dated, reconciling sources.",
+ "meta": {
+  "schemaVersion": 1
+ },
+ "sections": {
+  "indices": {
+   "asOfUTC": "2026-12-22T14:44:00Z",
+   "source": "FMP indexes/index-quote (^GSPC ^DJI ^RUT ^VIX)"
   },
-  "indices": [
-    {"id": "SPX", "name": "S&P 500", "px": 7340.47, "pct": 0.53607, "prev": 7301.33},
-    {"id": "DJI", "name": "Dow Jones", "px": 49796.92, "pct": 0.44839, "prev": 49574.63},
-    {"id": "RUT", "name": "Russell 2000", "px": 2699.14427, "pct": 0.44569, "prev": 2687.16772},
-    {"id": "VIX", "name": "Volatility", "px": 17.5, "pct": 0.63255, "prev": 17.39}
-  ],
   "quotes": {
-    "AVT": {"px": 78.89, "pct": 0.06341958, "vol": 16628.59846, "avgVol": 1316831, "change": 0.05},
-    "ZS": {"px": 287.51, "pct": 1.07576, "vol": 163030, "avgVol": 3119614, "change": 3.06},
-    "ETN": {"px": 338.0, "pct": 0.79322, "vol": 83728.69799, "avgVol": 2565082, "change": 2.66},
-    "META": {"px": 726.265, "pct": 1.93765, "vol": 2063908.85485, "avgVol": 19418644, "change": 13.805},
-    "GDDY": {"px": 104.214, "pct": 2.16057, "vol": 20864.0776, "avgVol": 2201258, "change": 2.204},
-    "ITT": {"px": 230.01, "pct": 0.66964, "vol": 7003.16052, "avgVol": 888981, "change": 1.53},
-    "VRSN": {"px": 334.97, "pct": 1.30039, "vol": 14825.8198, "avgVol": 913558, "change": 4.3},
-    "PLTR": {"px": 210.22, "pct": 2.91785, "vol": 3251448, "avgVol": 24510676, "change": 5.96},
-    "GOOGL": {"px": 293.88, "pct": 4.032, "vol": 6746285.90923, "avgVol": 31682186, "change": 11.39},
-    "SNAP": {"px": 5.76, "pct": 3.78378, "vol": 1382493, "avgVol": 37928147, "change": 0.21},
-    "JBL": {"px": 314.895, "pct": 0.61829, "vol": 64017.78393, "avgVol": 1305922, "change": 1.935},
-    "NET": {"px": 385.71, "pct": 2.90265, "vol": 392591.16074, "avgVol": 4071721, "change": 10.88},
-    "ORCL": {"px": 121.21, "pct": 0.62261, "vol": 5899958, "avgVol": 34346519, "change": 0.75},
-    "UTHR": {"px": 564.7, "pct": 0.61828, "vol": 8679.96666, "avgVol": 632481, "change": 3.47},
-    "NOK": {"px": 8.335, "pct": -0.17964, "vol": 10846523, "avgVol": 72387019, "change": -0.015},
-    "GNRC": {"px": 232.61, "pct": -0.01719321, "vol": 17582.60795, "avgVol": 1189891, "change": -0.04},
-    "LTM": {"px": 50.6833, "pct": 0.60202, "vol": 4555.2367, "avgVol": 834582, "change": 0.3033},
-    "SNX": {"px": 246.36, "pct": 0.07393025, "vol": 20663, "avgVol": 769747, "change": 0.182},
-    "NTAP": {"px": 199.1, "pct": 0.52002, "vol": 61266.97731, "avgVol": 2311452, "change": 1.03},
-    "NTNX": {"px": 49.76, "pct": -0.12044, "vol": 136687, "avgVol": 2951585, "change": -0.06000168},
-    "AAOI": {"px": 34.72, "pct": -1.9209, "vol": 1187571.81338, "avgVol": 10898440, "change": -0.68},
-    "BB": {"px": 13.19, "pct": 3.69497, "vol": 2524318, "avgVol": 14202005, "change": 0.47},
-    "CIEN": {"px": 298.3, "pct": 1.70127, "vol": 176054.92124, "avgVol": 3017039, "change": 4.99},
-    "CSCO": {"px": 131.59, "pct": 0.47339, "vol": 1752742, "avgVol": 21411759, "change": 0.62},
-    "FFIV": {"px": 458.305, "pct": 0.97048, "vol": 47279.17088, "avgVol": 872117, "change": 4.405},
-    "FTNT": {"px": 192.869, "pct": 1.60626, "vol": 432765.52796, "avgVol": 5213449, "change": 3.049}
+   "asOfUTC": "2026-12-22T14:44:00Z",
+   "source": "FMP company/profile-symbol, one call per ticker in the brief's watch block"
+  }
+ },
+ "indices": [
+  {
+   "id": "SPX",
+   "name": "S&P 500",
+   "px": 7305.52,
+   "pct": -0.59381,
+   "prev": 7349.16
   },
-  "notes": {
-    "JBL": "Catalyst alert (fiscal Q1 FY2027 beat + raised outlook, reported 16 Dec). Live FMP price/% only, not a computed trade level.",
-    "NET": "Catalyst alert ($8.6B, 7-year AI-compute contract, disclosed 14 Dec). Live FMP price/% only \u2014 see overnight news for the CFO's follow-through comments.",
-    "ORCL": "Catalyst alert (fiscal Q2 FY2027 earnings beat + raise, reported 14 Dec). Live FMP price/% only.",
-    "UTHR": "Catalyst alert (BofA upgrade to Buy, 14 Dec). Live FMP price/% only."
+  {
+   "id": "DJI",
+   "name": "Dow Jones",
+   "px": 49796.21,
+   "pct": -0.0072691,
+   "prev": 49799.83
   },
-  "news": [
-    {
-      "tag": "Technology",
-      "top3": true,
-      "title": "Wall Street extends rally into Monday's open",
-      "text": "Major indices closed a third straight winning session Friday as AI/tech-selloff fears eased \u2014 the Dow and S&P posted their first weekly gain of December and the VIX closed at its lowest since 29 Oct. Futures extended the move higher pre-open Monday (Dow ~+0.35\u20130.37%, S&P ~+0.57%, Nasdaq ~+0.64\u20130.70%, two sources agree).",
-      "names": [],
-      "sources": [
-        {"t": "Finviz", "u": "https://finviz.com/news/435352/dow-adds-600-points-as-stocks-secure-weekly-wins"},
-        {"t": "Yoopya (WSJ live tracker)", "u": "https://www.yoopya.com/business/markets/stock-market-today-december-21-2026"}
-      ]
-    },
-    {
-      "tag": "Technology",
-      "top3": true,
-      "title": "Chip stocks extend AI-trade rebound",
-      "text": "Nvidia and chipmakers extended last week's rebound into Monday's premarket (Nvidia roughly +2.6\u20133.1%, two sources), as easing worries over US semiconductor-export curbs to China lifted the sector.",
-      "names": [],
-      "sources": [
-        {"t": "Shattered.io", "u": "https://shattered.io/wall-st-futures-nasdaq-100-up-0-65-nvidia-3-1-percent-chip-rally-dec-21"},
-        {"t": "Kotak Neo", "u": "https://www.kotakneo.com/news/global-markets/us-chip-stocks-rally-as-nvidia-amd-and-intel-jump-on-china-sales-hopes-and-semiconductor-index-gains/"}
-      ]
-    },
-    {
-      "tag": "Technology",
-      "top3": true,
-      "title": "Cloudflare CFO: AI deal \u201csignificantly accretive\u201d",
-      "text": "Cloudflare's CFO called the $8.6B, 7-year AI-compute agreement disclosed 14 Dec \u201csignificantly accretive\u201d; the company raised FY2026 guidance to $2.993\u2013$2.994B revenue and $1.41 adjusted EPS on the back of it.",
-      "names": ["NET"],
-      "sources": [
-        {"t": "TIKR", "u": "https://www.tikr.com/blog/cloudflare-soars-6-on-8-6-billion-ai-compute-deal-that-cfo-calls-significantly-accretive"}
-      ]
-    },
-    {
-      "tag": "Technology",
-      "top3": true,
-      "title": "Anthropic joins the Nasdaq-100 at today's open",
-      "text": "Anthropic (ANT) entered the Nasdaq-100 under the index's fast-entry rules about a month after its IPO; JPMorgan estimated $12B+ of resulting passive-fund demand, though shares were volatile in the premarket.",
-      "names": [],
-      "sources": [
-        {"t": "Business Today Malaysia", "u": "https://www.businesstoday.com.my/2026/12/04/anthropic-to-join-nasdaq-100-on-dec-21-after-volatile-ipo-debut/"},
-        {"t": "NewsBytes", "u": "https://www.newsbytesapp.com/news/business/anthropic-joins-nasdaq-100-coreweave-exits/story"}
-      ]
-    },
-    {
-      "tag": "Macro",
-      "top3": false,
-      "title": "PCE inflation, Q3 GDP are this week's key data",
-      "text": "This week's main catalyst is Wednesday's PCE inflation print plus Q3 GDP data, which will shape the Fed's rate path after this month's 25bp hike; Oxford Economics' 16 Dec nowcast flagged still-elevated underlying inflation pressure.",
-      "names": [],
-      "sources": [
-        {"t": "Oxford Economics", "u": "https://www.oxfordeconomics.com/resource/us-pce-nowcast-broad-inflation-pressures-strengthen-case-for-january-rate-hike/"}
-      ]
-    }
-  ],
-  "footnotes": [
-    "Futures (ES/NQ/YM/RTY) omitted: WebSearch found two sources broadly agreeing on Monday's premarket percentage moves (Dow ~+0.35\u20130.37%, S&P ~+0.57%, Nasdaq ~+0.64\u20130.70%, folded into the first news item), but no corroborated point-level price for any contract and no Russell 2000 (RTY) futures figure at all today \u2014 dropped the section per the no-invent rule rather than publish a derived or missing price.",
-    "QQQ (NDX proxy) omitted this run: WebSearch results for QQQ's current price were contradictory and mostly undated/stale (figures ranging from $569 to $679 with no two sources agreeing on today's level) \u2014 no confident number found, so the tile is left to carry forward from the brief rather than publish an unreconciled figure.",
-    "`open` (today's regular-session opening print) is not exposed by the FMP company/profile-symbol endpoint on the free plan and is omitted for every ticker; the page's 'open print not available yet' state is correct, not a bug.",
-    "No ticker in the brief's watch list (technical picks, catalyst alerts, near-misses) was found reporting earnings within the next 3 trading sessions in this run's WebSearch checks."
-  ]
+  {
+   "id": "RUT",
+   "name": "Russell 2000",
+   "px": 2683.78344,
+   "pct": -0.44054,
+   "prev": 2695.65881
+  },
+  {
+   "id": "VIX",
+   "name": "Volatility",
+   "px": 17.64,
+   "pct": 3.76471,
+   "prev": 17.0
+  }
+ ],
+ "quotes": {
+  "AVT": {
+   "px": 75.6357,
+   "pct": -2.74437,
+   "vol": 27603.80873,
+   "avgVol": 1316831,
+   "change": -2.1343
+  },
+  "ZS": {
+   "px": 280.0412,
+   "pct": -2.1485,
+   "vol": 86510.02979,
+   "avgVol": 3109885,
+   "change": -6.1488
+  },
+  "ETN": {
+   "px": 331.28,
+   "pct": -1.71774,
+   "vol": 113780.70057,
+   "avgVol": 2565082,
+   "change": -5.79
+  },
+  "META": {
+   "px": 725.845,
+   "pct": 0.46437,
+   "vol": 1154325,
+   "avgVol": 19418644,
+   "change": 3.355
+  },
+  "GDDY": {
+   "px": 103.195,
+   "pct": 1.90086,
+   "vol": 211107,
+   "avgVol": 2201258,
+   "change": 1.925
+  },
+  "ITT": {
+   "px": 227.73,
+   "pct": -0.84469,
+   "vol": 10277.97951,
+   "avgVol": 888981,
+   "change": -1.94
+  },
+  "VRSN": {
+   "px": 336.56,
+   "pct": 1.16325,
+   "vol": 14401.10073,
+   "avgVol": 913558,
+   "change": 3.87
+  },
+  "PLTR": {
+   "px": 204.575,
+   "pct": -1.19059,
+   "vol": 2445814,
+   "avgVol": 24510676,
+   "change": -2.465
+  },
+  "GOOGL": {
+   "px": 287.43,
+   "pct": -0.94086,
+   "vol": 2953089,
+   "avgVol": 31682186,
+   "change": -2.73
+  },
+  "SNAP": {
+   "px": 5.77,
+   "pct": -0.77386,
+   "vol": 605202.46734,
+   "avgVol": 37928147,
+   "change": -0.04499982
+  },
+  "JBL": {
+   "px": 303.91,
+   "pct": -2.42407,
+   "vol": 66971.45419,
+   "avgVol": 1311180,
+   "change": -7.55
+  },
+  "NET": {
+   "px": 389.0,
+   "pct": -2.26131,
+   "vol": 324690,
+   "avgVol": 4062900,
+   "change": -9.0
+  },
+  "ORCL": {
+   "px": 117.03,
+   "pct": -3.265,
+   "vol": 2890229,
+   "avgVol": 34362595,
+   "change": -3.95
+  },
+  "NOK": {
+   "px": 8.1301,
+   "pct": -2.86619,
+   "vol": 4600761.81456,
+   "avgVol": 72387019,
+   "change": -0.2399
+  },
+  "GNRC": {
+   "px": 224.245,
+   "pct": -1.83207,
+   "vol": 14994.12721,
+   "avgVol": 1186988,
+   "change": -4.185
+  },
+  "LTM": {
+   "px": 50.08,
+   "pct": -1.9769,
+   "vol": 26610,
+   "avgVol": 834582,
+   "change": -1.01
+  },
+  "SNX": {
+   "px": 237.96,
+   "pct": -2.01762,
+   "vol": 12124.50719,
+   "avgVol": 769747,
+   "change": -4.9
+  },
+  "NTAP": {
+   "px": 198.01,
+   "pct": -0.19657,
+   "vol": 40144,
+   "avgVol": 2293892,
+   "change": -0.39
+  },
+  "NTNX": {
+   "px": 50.1734,
+   "pct": -0.86268,
+   "vol": 67708.59062,
+   "avgVol": 2951585,
+   "change": -0.4366
+  },
+  "AAOI": {
+   "px": 31.6,
+   "pct": -8.13953,
+   "vol": 1428228.5858,
+   "avgVol": 10898440,
+   "change": -2.8
+  },
+  "BB": {
+   "px": 12.99,
+   "pct": -2.9873,
+   "vol": 1487322,
+   "avgVol": 14300716,
+   "change": -0.4
+  },
+  "CIEN": {
+   "px": 280.12,
+   "pct": -4.57828,
+   "vol": 237542.99237,
+   "avgVol": 3005282,
+   "change": -13.44
+  },
+  "CSCO": {
+   "px": 131.14,
+   "pct": -0.27376,
+   "vol": 1633513,
+   "avgVol": 21411759,
+   "change": -0.36
+  },
+  "FFIV": {
+   "px": 449.665,
+   "pct": -0.85439,
+   "vol": 25790,
+   "avgVol": 877019,
+   "change": -3.875
+  },
+  "FTNT": {
+   "px": 194.03,
+   "pct": -0.56373,
+   "vol": 254847,
+   "avgVol": 5226518,
+   "change": -1.1
+  }
+ },
+ "notes": {
+  "JBL": "Catalyst alert (fiscal Q1 FY2027 beat + raised outlook, reported 16 Dec). Live FMP price/% only, not a computed trade level.",
+  "NET": "Catalyst alert ($8.6B, 7-year AI-compute contract, disclosed 14 Dec). Live FMP price/% only.",
+  "ORCL": "Catalyst alert (fiscal Q2 FY2027 earnings beat + raise, reported 14/15 Dec). Live FMP price/% only."
+ },
+ "footnotes": [
+  "Futures (ES/NQ/YM/RTY) omitted: WebSearch surfaced conflicting premarket percentage moves across sources (S&P 500 futures reported anywhere from -0.6% to +0.6%, Dow futures both up ~0.2% and down ~0.1% depending on the source and timestamp) and no corroborated point-level price for any contract - dropped per the no-invent / reconciliation rule rather than publish an unreconciled figure.",
+  "QQQ (NDX proxy) omitted this run: no dated, two-source-agreeing current price found via WebSearch - the tile carries forward from the brief (17 Dec close) rather than publish an unreconciled figure.",
+  "Overnight news omitted this run: WebSearch repeatedly surfaced a semiconductor-weakness theme (Nvidia reported lower in premarket trading amid renewed scrutiny of pending NDAA chip-export provisions) but could not confirm any single item to the last 12 hours with two independent, dated sources that reconciled - one source's claim that Congress had 'approved' new chip-export legislation conflicts with more detailed reporting that the NDAA's chip provisions were still stalled in the House Rules Committee as of 10-11 Dec. Dropped rather than publish an unverified claim.",
+  "`open` (today's regular-session opening print) is not exposed by the FMP company/profile-symbol endpoint on the free plan and is omitted for every ticker; the page's 'open print not available yet' state is correct, not a bug.",
+  "No ticker in the brief's watch list (technical picks, catalyst alerts, near-misses) was found reporting earnings within the next 3 trading sessions in this run's WebSearch checks."
+ ]
 }
