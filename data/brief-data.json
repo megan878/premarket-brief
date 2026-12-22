@@ -1,88 +1,99 @@
 {
-  "source": "FMP + WebSearch",
   "indices": [
     {
       "id": "SPX",
       "name": "S&P 500",
       "q": {
-        "price": 7301.33,
-        "change": 104.73,
-        "pct": 1.45527,
-        "dayLow": 7181.06,
-        "dayHigh": 7317.13,
+        "price": 7349.16,
+        "change": 47.83,
+        "pct": 0.65509,
+        "dayLow": 7316.62,
+        "dayHigh": 7366.67,
         "yearHigh": 7844.52,
         "yearLow": 6316.91,
         "ma50": 7439.0225,
         "ma200": 7379.4146
       },
-      "ts": 1797630032,
-      "prev": 7196.6
+      "ts": 1797889434,
+      "prev": 7301.33
     },
     {
       "id": "DJI",
       "name": "Dow Jones",
       "q": {
-        "price": 49574.63,
-        "change": 600.84,
-        "pct": 1.22686,
-        "dayLow": 49019.63,
-        "dayHigh": 49850.11,
+        "price": 49799.83,
+        "change": 225.2,
+        "pct": 0.45426,
+        "dayLow": 49654.39,
+        "dayHigh": 49931.82,
         "yearHigh": 54744.33,
         "yearLow": 45057.28,
         "ma50": 51088.496,
         "ma200": 50828.668
       },
-      "ts": 1797630041,
-      "prev": 48973.79
+      "ts": 1797889439,
+      "prev": 49574.63
     },
     {
       "id": "RUT",
       "name": "Russell 2000",
       "q": {
-        "price": 2687.1677,
-        "change": 19.30503,
-        "pct": 0.72361,
-        "dayLow": 2654.6687,
-        "dayHigh": 2702.0737,
+        "price": 2695.6587,
+        "change": 8.49098,
+        "pct": 0.31598,
+        "dayLow": 2683.381,
+        "dayHigh": 2701.1182,
         "yearHigh": 3069.71,
         "yearLow": 2404.99,
         "ma50": 2746.1738,
         "ma200": 2818.1357
       },
-      "ts": 1797629521,
-      "prev": 2667.86267
+      "ts": 1797888720,
+      "prev": 2687.16772
     },
     {
       "id": "VIX",
       "name": "Volatility",
       "q": {
-        "price": 17.6,
-        "change": 0.21,
-        "pct": 1.20759,
-        "dayLow": 17.6,
-        "dayHigh": 17.85,
+        "price": 17.73,
+        "change": 0.73,
+        "pct": 4.29412,
+        "dayLow": 17.46,
+        "dayHigh": 17.81,
         "yearHigh": 40.03,
         "yearLow": 13.38,
-        "ma50": 21.343,
-        "ma200": 18.83685
+        "ma50": 21.3788,
+        "ma200": 18.8007
       },
-      "ts": 1797853546,
-      "prev": 17.39
+      "ts": 1797939946,
+      "prev": 17.0,
+      "asOfKind": "live",
+      "asOfNote": "live print 22 Dec 11:45 UTC, not the 21 Dec close",
+      "regimeQ": {
+        "price": 17.0,
+        "dayLow": 17.46,
+        "dayHigh": 17.81,
+        "yearHigh": 40.03,
+        "yearLow": 13.38,
+        "ma50": 21.3788,
+        "ma200": 18.8007
+      },
+      "inRegime": "previous close"
     }
   ],
   "macro": {
-    "date": "2026-12-18",
-    "y10": 4.98,
-    "y10prev": 4.99,
-    "y2": 4.81,
-    "y30": 5.37,
-    "y10path": "4.86% on 14 Dec, 4.84% on 15 Dec, 4.90% on 16 Dec, 4.99% on 17 Dec, 4.98% on 18 Dec",
+    "date": "2026-12-21",
+    "y10": 5.02,
+    "y10prev": 4.98,
+    "y2": 4.86,
+    "y30": 5.41,
+    "y10path": "4.84% on 15 Dec, 4.90% on 16 Dec, 4.99% on 17 Dec, 4.98% on 18 Dec, 5.02% on 21 Dec",
     "fed": {
-      "range": "4.00–4.25%",
+      "range": "4.00\u20134.25%",
       "move": "25 bp",
       "date": "9 Dec",
-      "vote": "12–0",
-      "note": "fourth hike of 2026, effective 10 Dec; Chair Warsh's updated projections show a median of two more hikes in 2027 before cuts — no new FOMC decision since, carried forward unchanged",
+      "vote": "12\u20130",
+      "note": "fourth hike of 2026, effective 10 Dec; Chair Warsh's updated projections show a median of two more hikes in 2027 before cuts \u2014 no new FOMC decision since, carried forward unchanged",
       "sources": [
         {
           "t": "Federal Reserve",
@@ -95,26 +106,11 @@
       ]
     },
     "y10hist": [
-      {
-        "date": "2026-12-14",
-        "y10": 4.86
-      },
-      {
-        "date": "2026-12-15",
-        "y10": 4.84
-      },
-      {
-        "date": "2026-12-16",
-        "y10": 4.9
-      },
-      {
-        "date": "2026-12-17",
-        "y10": 4.99
-      },
-      {
-        "date": "2026-12-18",
-        "y10": 4.98
-      }
+      {"date": "2026-12-15", "y10": 4.84},
+      {"date": "2026-12-16", "y10": 4.90},
+      {"date": "2026-12-17", "y10": 4.99},
+      {"date": "2026-12-18", "y10": 4.98},
+      {"date": "2026-12-21", "y10": 5.02}
     ]
   },
   "catalysts": [
@@ -126,18 +122,14 @@
       "ctype": "Earnings beat + raise",
       "cdate": "Reported 16 Dec, shares surged intraday",
       "cdateISO": "2026-12-16",
-      "what": "Fiscal Q1 FY2027 results (reported 16 Dec): core EPS of $4.96 beat the ~$4.00 consensus on $12.5B revenue; FY2027 guidance raised sharply on AI-datacenter demand — revenue to $50.4B (from ~$44.4B), core EPS to $22.25 (from $17.55), core operating margin to 6.5% (from 6.1%). Shares jumped as much as ~20%+ intraday on 16 Dec and have extended the move since.",
+      "what": "Fiscal Q1 FY2027 results (reported 16 Dec): core EPS of $4.96 beat the ~$4.05 consensus on $12.5B revenue; raised FY2027 guidance \u2014 revenue to $50.4B (from $44.5B), core EPS to $22.25 (from $17.55), core operating margin to 6.5%. Shares jumped as much as ~18-20% intraday on 16 Dec and were up 35.4% for the week through 18 Dec.",
       "sources": [
-        {
-          "t": "Motley Fool"
-        },
-        {
-          "t": "Financial Content (BusinessWire)"
-        }
+        {"t": "SEC EDGAR (Jabil 8-K Ex. 99.1)", "u": "https://www.sec.gov/Archives/edgar/data/0000898293/000162828026079456/jbl-20261216ex991.htm"},
+        {"t": "Benzinga", "u": "https://www.benzinga.com/node/64225618"}
       ],
-      "cap": "$32.1B",
-      "px": 312.96,
-      "pct": 1.61039,
+      "cap": "$32.0B",
+      "px": 311.46,
+      "pct": -0.48,
       "topSector": true
     },
     {
@@ -146,43 +138,17 @@
       "industry": "Software - Infrastructure",
       "sector": "Technology",
       "ctype": "Earnings beat + raise",
-      "cdate": "Reported 14 Dec after close, shares surged 15 Dec",
-      "cdateISO": "2026-12-14",
-      "what": "Fiscal Q2 FY2027 revenue of $22.1B (+38% y/y) beat the ~$21.3B Street estimate; cloud infrastructure growth and bullish guidance eased AI-capex fears that had cut the stock roughly in half this year, plus disclosed new large cloud contracts (incl. Google, Meta). Shares jumped ~9-11% on 15 Dec and have continued higher since.",
+      "cdate": "Reported 14 Dec after close, shares surged from 15 Dec",
+      "cdateISO": "2026-12-15",
+      "what": "Fiscal Q2 FY2027 revenue of $22.1B (+38% y/y) beat the ~$21.3B Street estimate; adjusted EPS $2.04 vs ~$1.89 est. Cloud infrastructure revenue +146% y/y eased AI-capex worries. Shares rose ~9-11% on 15 Dec and extended gains through the week (+6.8% on 17 Dec amid a broad tech rally).",
       "sources": [
-        {
-          "t": "Yahoo Finance"
-        },
-        {
-          "t": "Stocktwits"
-        }
+        {"t": "Oracle Investor Relations", "u": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion"},
+        {"t": "stockanalysis.com", "u": "https://stockanalysis.com/news/orcl-q2-fy2027-earnings-beat/"}
       ],
-      "cap": "$375.8B",
-      "px": 120.55,
-      "pct": 0.44996,
+      "cap": "$379.9B",
+      "px": 121.01,
+      "pct": 0.46,
       "topSector": true
-    },
-    {
-      "tk": "UTHR",
-      "name": "United Therapeutics Corporation",
-      "industry": "Biotechnology",
-      "sector": "Healthcare",
-      "ctype": "Analyst upgrade",
-      "cdate": "BofA upgrade to Buy, $676 target, 14 Dec",
-      "cdateISO": "2026-12-14",
-      "what": "Bank of America upgraded to Buy from Neutral on 14 Dec, raising its price target to $676 from $650 (~21% above the current price) on an improved 2027 setup tied to a prospective Tyvaso launch in idiopathic pulmonary fibrosis. Shares rose ~5.6% that session, closing at $569.93.",
-      "sources": [
-        {
-          "t": "Trefis"
-        },
-        {
-          "t": "Defense World"
-        }
-      ],
-      "cap": "$23.9B",
-      "px": 561.23,
-      "pct": 0.57164,
-      "topSector": false
     },
     {
       "tk": "NET",
@@ -190,155 +156,87 @@
       "industry": "Software - Infrastructure",
       "sector": "Technology",
       "ctype": "Major contract",
-      "cdate": "Disclosed 15 Dec",
+      "cdate": "Disclosed 14 Dec after close, shares surged from 15 Dec",
       "cdateISO": "2026-12-15",
-      "what": "Disclosed a seven-year, >$8.6B deal with an unnamed AI company (a $7.9B CPU-compute contract plus a >$750M cloud-services pool-of-funds) — the largest in company history, representing >$1.2B in average annual contract value. Raised Q4 revenue guidance to $875-876M (from $845-846M) and FY2026 revenue guidance to $2.993-2.994B.",
+      "what": "Disclosed a seven-year, >$8.6B AI-compute deal with an unnamed major AI company ($7.9B CPU-compute contract plus >$750M cloud-services) \u2014 the largest in company history. Also raised Q4 revenue guidance to $875-876M (from $845-846M) and FY2026 revenue guidance to $2.993-2.994B. Shares rose 6-10% on 15 Dec depending on the source.",
       "sources": [
-        {
-          "t": "247wallst.com"
-        },
-        {
-          "t": "Data Center Dynamics"
-        }
+        {"t": "Benzinga", "u": "https://www.benzinga.com/node/64146254"},
+        {"t": "Stocktwits", "u": "https://stocktwits.com/news-articles/markets/equity/net-stock-soars-after-hours-cloudflare-strikes-8-6-b-ai-infrastructure-deal-with-unnamed-firm/cN5wJFER96z"}
       ],
-      "cap": "$121.8B",
-      "px": 374.75,
-      "pct": 2.37672,
+      "cap": "$129.3B",
+      "px": 397.68,
+      "pct": 6.10,
       "topSector": true
     }
   ],
   "bg": {
     "JBL": {
-      "cap": "$32.1B",
+      "cap": "$32.0B",
       "what": "Global electronics manufacturing services (EMS) and diversified manufacturing provider, serving cloud/AI-datacenter, networking and industrial customers."
     },
     "ORCL": {
-      "cap": "$375.8B",
-      "what": "Enterprise software and cloud-infrastructure provider — SaaS applications, Oracle Cloud Infrastructure, and the Oracle Database."
-    },
-    "UTHR": {
-      "cap": "$23.9B",
-      "what": "Biotechnology company commercializing pulmonary arterial hypertension therapies (Tyvaso, Remodulin, Orenitram) with a pipeline including a lung gene therapy."
+      "cap": "$379.9B",
+      "what": "Enterprise software and cloud-infrastructure provider \u2014 SaaS applications, Oracle Cloud Infrastructure, and the Oracle Database."
     },
     "NET": {
-      "cap": "$121.8B",
+      "cap": "$129.3B",
       "what": "Cloud security and network-performance platform (CDN, DDoS protection, zero trust, Workers compute) with a growing enterprise/AI customer base."
     }
   },
   "notices": [
-    "Broad risk-on follow-through Fri 18 Dec: S&P 500 +1.46% to 7301.33, Dow +1.23% to 49574.63, Russell 2000 +0.72% to 2687.17 — but all three equity indices remain below both their 50- and 200-day averages (S&P ~1.9%/1.1% below; Dow ~3.0%/2.5% below; Russell ~2.1%/4.6% below) after the recent AI-capex/tech selloff.",
-    "VIX's FMP print (17.60) carries a 21 Dec pre-market timestamp (11:45 UTC), not a settled 18 Dec close; its previous close (17.39) is used for the regime score per the live-print rule. On that basis VIX remains below 20 (passes) and below its own 50-day average of ~21.3 (passes).",
-    "10Y Treasury yield eased to 4.98% on 18 Dec from 4.99% on 17 Dec (though still up from 4.86% five sessions ago on 14 Dec) — the rates check (regime score item 9) needs a sustained rise on both legs to fail, so this day-over-day dip is enough to pass it (supportive), reversing yesterday's headwind reading.",
-    "No new FOMC decision in the last 7 days (last move remains the 25bp hike on 9 Dec, now 12 days old); the Fed block is carried forward unchanged, yields refreshed.",
-    "Catalyst alert CRWD (Jefferies PT raise, 11 Dec) has rolled off the rolling 5-session window and been dropped. JBL (16 Dec earnings beat+raise), ORCL (14 Dec earnings beat+raise) and UTHR (14 Dec analyst upgrade) remain inside the window. One new alert added: NET/Cloudflare (15 Dec — a record $8.6B, 7-year AI-compute contract plus raised Q4/FY2026 revenue guidance).",
-    "Micron's confirmed fiscal Q1 FY2027 beat (reported 17 Dec: adj. EPS $39.93 vs ~$38.44 est., revenue $63.61B vs ~$62.2B est., guidance raised) was rejected as sell-the-news — shares fell ~6% on margin/growth-deceleration concerns. Ondas' $500M Army counter-drone contract (18 Dec, shares +9-11%) was rejected — market cap ~$2.8B, below the $5B cap floor.",
-    "QQQ/NDX proxy: no reliable close found via WebSearch this run (only a stale, unconfirmed intraday snapshot from 18 Dec surfaced, with no corroborating second source) — the tile is omitted and carries the last good value forward, labelled not refreshed.",
-    "Technical picks, industry drill-down, sector ranking and near-misses are PINNED (last interactive refresh); this routine has no WebFetch and does not touch them.",
-    "Catalyst alerts carry FMP's live price/cap only, not a computed entry/stop/target — reading the daily tape needs WebFetch, which this automated routine does not have."
+    "S&P 500 +0.66% to 7349.16, Dow +0.45% to 49799.83, Russell 2000 +0.32% to 2695.66 on 21 Dec \u2014 a second day of gains, but all three remain below both their 50- and 200-day averages (S&P ~1.2%/0.4% below; Dow ~2.5%/2.0% below; Russell ~1.8%/4.3% below) after the recent AI-capex/tech selloff.",
+    "VIX's FMP print (17.73) carries a 22 Dec pre-market timestamp (11:45 UTC), not a settled 21 Dec close; its previous close (17.00) is used for the regime score per the live-print rule. On that basis VIX remains below 20 (passes) and below its own 50-day average of ~21.38 (passes).",
+    "10Y Treasury yield rose to 5.02% on 21 Dec from 4.98% on 18 Dec and 4.84% five sessions ago (15 Dec) \u2014 both legs of the rates check now point up, so the regime score's 9th check (rates) fails this run (headwind), reversing the prior pass.",
+    "No new FOMC decision in the last 7 days (last move remains the 25bp hike on 9 Dec); the Fed block is carried forward unchanged, yields refreshed.",
+    "Catalyst window rolled forward: United Therapeutics (BofA upgrade, 14 Dec) ages past the 5-session cutoff with no newer catalyst to replace it \u2014 dropped. Jabil (16 Dec earnings beat+raise) and Oracle/Cloudflare (both first-priced 15 Dec, after 14 Dec after-close releases) remain inside the window.",
+    "QQQ/NDX proxy: no reliable, dated close found via WebSearch this run (only a stale, unconfirmed intraday snapshot surfaced, no corroborating second source) \u2014 the tile is omitted and carries the last good value forward.",
+    "Technical picks, industry drill-down, sector ranking and near-misses remain PINNED (last interactive refresh 6\u20137 Oct); this automated routine has no WebFetch and does not touch them.",
+    "Catalyst alerts carry FMP's live price/cap only, not a computed entry/stop/target \u2014 reading the daily tape needs WebFetch, which this automated routine does not have."
   ],
   "rejected": [
-    "<b>Micron (MU)</b> · fiscal Q1 FY2027 results reported after the close on 17 Dec: confirmed beat (adj. EPS $39.93 vs ~$38.44 est.; revenue $63.61B vs ~$62.2B est.) and raised Q2 guidance, but shares fell ~6% in reaction. Rejected — sell-the-news.",
-    "<b>Ondas Holdings (ONDS)</b> · DZYNE unit awarded up to $500M Army counter-drone contract, 18 Dec, shares +9-11%. Rejected — market cap ~$2.8B, below the $5B cap floor."
+    "<b>United Therapeutics (UTHR)</b> \u00b7 BofA upgrade (14 Dec, target $676) has rolled off the 5-session window \u2014 dropped, no newer catalyst found.",
+    "<b>AMD</b> \u00b7 +11.6% on 17 Dec, but the move was macro-driven (China chip-export-easing headlines), not a company-specific catalyst \u2014 doesn't fit any playbook ctype.",
+    "<b>Palantir (PLTR)</b>, <b>Alphabet (GOOGL)</b> \u00b7 both rallied 17 Dec on raised guidance / a broad tech rally, but both are already pinned technical picks \u2014 rejected as duplicates.",
+    "<b>Rocket Lab (RKLB)</b> \u00b7 recent Space Force launch-contract coverage, but couldn't confirm a single exact event date inside the 5-session window with two independent sources \u2014 rejected, not verifiable.",
+    "<b>AeroVironment, Flex, L3Harris, Tenable</b> \u00b7 headlines surfaced but none had a confirmed price reaction dated inside the 5-session window with two sources \u2014 rejected, not verifiable."
   ],
   "sections": {
     "indices": {
-      "asOf": "2026-12-18",
-      "source": "FMP index quotes (QQQ omitted — no reliable close found via WebSearch this run)"
+      "asOf": "2026-12-21",
+      "source": "FMP index quotes (QQQ omitted \u2014 no reliable close found via WebSearch this run)"
     },
     "macro": {
-      "asOf": "2026-12-18",
+      "asOf": "2026-12-21",
       "source": "FMP treasury-rates; Fed decision carried forward (no new FOMC in last 7 days)"
     },
     "catalysts": {
-      "asOf": "2026-12-18",
+      "asOf": "2026-12-21",
       "source": "WebSearch + FMP company/profile-symbol"
     }
   },
   "fetchlog": [
-    {
-      "id": "fmp.indexes.index-quote.^GSPC",
-      "ok": true
-    },
-    {
-      "id": "fmp.indexes.index-quote.^DJI",
-      "ok": true
-    },
-    {
-      "id": "fmp.indexes.index-quote.^RUT",
-      "ok": true
-    },
-    {
-      "id": "fmp.indexes.index-quote.^VIX",
-      "ok": true
-    },
-    {
-      "id": "fmp.economics.treasury-rates",
-      "ok": true
-    },
-    {
-      "id": "websearch.qqq.quote",
-      "ok": false,
-      "note": "no reliable close found; only a stale unconfirmed intraday snapshot (18 Dec, no 2nd source) — tile omitted, carried forward"
-    },
-    {
-      "id": "websearch.fomc.december-check",
-      "ok": true,
-      "note": "confirms last decision was 9 Dec, outside the 7-day window — fed block carried forward"
-    },
-    {
-      "id": "websearch.catalysts.earnings-sweep",
-      "ok": true
-    },
-    {
-      "id": "websearch.catalysts.upgrade-sweep",
-      "ok": true
-    },
-    {
-      "id": "websearch.catalysts.contract-deal-sweep",
-      "ok": true,
-      "note": "found NET/Cloudflare and ONDS"
-    },
-    {
-      "id": "websearch.catalysts.fda-sweep",
-      "ok": true,
-      "note": "no qualifying approval inside the 5-session window"
-    },
-    {
-      "id": "websearch.catalysts.micron-confirm",
-      "ok": true
-    },
-    {
-      "id": "websearch.catalysts.cloudflare-confirm",
-      "ok": true
-    },
-    {
-      "id": "fmp.company.profile-symbol.JBL",
-      "ok": true
-    },
-    {
-      "id": "fmp.company.profile-symbol.ORCL",
-      "ok": true
-    },
-    {
-      "id": "fmp.company.profile-symbol.UTHR",
-      "ok": true
-    },
-    {
-      "id": "fmp.company.profile-symbol.NET",
-      "ok": true
-    },
-    {
-      "id": "fmp.company.profile-symbol.ONDS",
-      "ok": true
-    },
-    {
-      "id": "fmp.company.profile-symbol.MU",
-      "ok": true
-    }
+    {"id": "fmp.indexes.index-quote.^GSPC", "ok": true},
+    {"id": "fmp.indexes.index-quote.^DJI", "ok": true},
+    {"id": "fmp.indexes.index-quote.^RUT", "ok": true},
+    {"id": "fmp.indexes.index-quote.^VIX", "ok": true},
+    {"id": "fmp.economics.treasury-rates", "ok": true},
+    {"id": "websearch.qqq.quote", "ok": false, "note": "no reliable dated close found (stale Dec18 snapshot only, no 2nd source) \u2014 tile omitted"},
+    {"id": "websearch.fomc.check", "ok": true, "note": "confirms no new FOMC decision in last 7 days (last 9 Dec) \u2014 fed block carried forward, yields refreshed"},
+    {"id": "websearch.catalysts.earnings-sweep", "ok": true},
+    {"id": "websearch.catalysts.upgrade-sweep", "ok": true},
+    {"id": "websearch.catalysts.contract-sweep", "ok": true},
+    {"id": "websearch.catalysts.approval-sweep", "ok": true, "note": "no qualifying approval inside the 5-session window"},
+    {"id": "websearch.catalysts.jbl-confirm", "ok": true},
+    {"id": "websearch.catalysts.orcl-confirm", "ok": true},
+    {"id": "websearch.catalysts.net-confirm", "ok": true},
+    {"id": "websearch.catalysts.uthr-check", "ok": true, "note": "14 Dec event now outside the 5-session window \u2014 dropped"},
+    {"id": "websearch.catalysts.rklb-check", "ok": false, "note": "no single confirmed date with 2 sources \u2014 rejected"},
+    {"id": "fmp.company.profile-symbol.JBL", "ok": true},
+    {"id": "fmp.company.profile-symbol.ORCL", "ok": true},
+    {"id": "fmp.company.profile-symbol.NET", "ok": true}
   ],
   "meta": {
-    "targetSession": "2026-12-21",
-    "lastSession": "2026-12-18",
-    "generatedAt": "2026-12-21T20:05:59.757732+08:00"
+    "targetSession": "2026-12-22",
+    "lastSession": "2026-12-21"
   }
 }
