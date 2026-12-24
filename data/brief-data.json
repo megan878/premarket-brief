@@ -1,245 +1,108 @@
 {
+  "source": "FMP + WebSearch",
+  "notices": [
+    "S&P 500 +0.82% to 7378.44, Dow +0.65% to 50106.46, Russell 2000 +0.45% to 2688.78 on 23 Dec — a fifth straight day of gains. S&P sits ~0.6% below its 50-day average and essentially at its 200-day; Dow is ~1.8%/1.5% below; Russell 2000 is ~1.9%/4.6% below.",
+    "VIX's FMP print (15.56) carries a 24 Dec pre-market timestamp (11:46 UTC), not a settled 23 Dec close; its previous close (15.68) is used for the regime score per the live-print rule. VIX fell sharply with the equity rally (22 Dec close 17.35 → 23 Dec close 15.68); it remains below 20 (passes) and below its own 50-day average of ~21.40 (passes).",
+    "10Y Treasury yield rose to 5.03% on 23 Dec from 5.02% on 22 Dec and from 4.99% five sessions ago (17 Dec) — both legs of the rates check ('latest > one-ago' and 'latest > five-ago') are now true, so the regime score's 9th check (rates) fails this run (a sustained rise, a headwind), reversing last run's pass.",
+    "No new FOMC decision in the last 7 days (next scheduled meeting 26–27 Jan 2027, confirmed via WebSearch this run; last move remains the 25bp hike on 9 Dec) — the Fed block is carried forward unchanged, yields refreshed.",
+    "Catalyst window rolled forward to the 5 sessions ending 23 Dec (17–23 Dec): Jabil (16 Dec) has aged past the cutoff with no newer catalyst found for it — dropped. CarMax (17 Dec earnings beat+raise) and Wayfair (18 Dec analyst upgrade) remain inside the window; Gilead Sciences (22 Dec, FDA accelerated approval) is added.",
+    "QQQ/NDX proxy: no reliable, dated close found via WebSearch this run (results were undated or referenced other share classes/older sessions) — the tile is omitted and carries the last good value (17 Dec close) forward.",
+    "Technical picks, industry drill-down, sector ranking and near-misses remain PINNED (last interactive refresh 6–7 Oct); this automated routine has no WebFetch and does not touch them.",
+    "Catalyst alerts carry FMP's live price/cap only, not a computed entry/stop/target — reading the daily tape needs WebFetch, which this automated routine does not have."
+  ],
+  "rejected": [
+    "<b>Jabil (JBL)<\/b> · beat+raise catalyst first priced 16 Dec has now rolled off the 5-session window (17–23 Dec) — dropped, no newer catalyst found for it.",
+    "<b>Cheniere Energy (LNG)<\/b>, <b>Roivant Sciences (ROIV)<\/b> · joined the S&P 500 effective 21 Dec (announced 4 Dec), but no confirmed price reaction on or after the effective date was found — rejected, not a dated, verifiable reaction inside the window.",
+    "<b>GitLab (GTLB)<\/b>, <b>Rubrik (RBRK)<\/b>, <b>PagerDuty (PD)<\/b>, <b>Ulta Beauty (ULTA)<\/b> · beat-and-raise earnings, but all reported 2–4 Dec — outside the 5-session window, rejected as stale.",
+    "<b>Meta Platforms (META)<\/b> · Scotiabank upgrade (target $750) dated 4 Dec is both outside the window and would duplicate a pinned technical pick — rejected.",
+    "<b>CarMax (KMX)<\/b> JPMorgan upgrade<\/b> · a widely-resurfaced JPMorgan upgrade story traced back to a June 2026 event, not a current one — not used; the fiscal Q3 FY2027 earnings beat+raise (17 Dec) was used instead on its own merits."
+  ],
   "indices": [
-    {
-      "id": "SPX",
-      "name": "S&P 500",
-      "q": {
-        "price": 7318.07,
-        "change": -31.09,
-        "pct": -0.42304,
-        "dayLow": 7277.36,
-        "dayHigh": 7322.54,
-        "yearHigh": 7844.52,
-        "yearLow": 6316.91,
-        "ma50": 7429.775,
-        "ma200": 7382.46
-      },
-      "ts": 1797975415,
-      "prev": 7349.16
-    },
-    {
-      "id": "DJI",
-      "name": "Dow Jones",
-      "q": {
-        "price": 49781.23,
-        "change": -18.6,
-        "pct": -0.03735,
-        "dayLow": 49585.4,
-        "dayHigh": 49907.04,
-        "yearHigh": 54744.33,
-        "yearLow": 45057.28,
-        "ma50": 51051.395,
-        "ma200": 50840.16
-      },
-      "ts": 1797975425,
-      "prev": 49799.83
-    },
-    {
-      "id": "RUT",
-      "name": "Russell 2000",
-      "q": {
-        "price": 2676.8665,
-        "change": -18.79231,
-        "pct": -0.69713,
-        "dayLow": 2668.7236,
-        "dayHigh": 2692.1262,
-        "yearHigh": 3069.71,
-        "yearLow": 2404.99,
-        "ma50": 2743.9475,
-        "ma200": 2818.9875
-      },
-      "ts": 1797975008,
-      "prev": 2695.65881
-    },
-    {
-      "id": "VIX",
-      "name": "Volatility",
-      "q": {
-        "price": 17.23,
-        "change": -0.12,
-        "pct": -0.69164,
-        "dayLow": 17.15,
-        "dayHigh": 17.38,
-        "yearHigh": 40.03,
-        "yearLow": 13.38,
-        "ma50": 21.3788,
-        "ma200": 18.8007
-      },
-      "ts": 1798026361,
-      "prev": 17.35,
-      "asOfKind": "live",
-      "asOfNote": "live print 23 Dec 11:46 UTC, not the 22 Dec close",
-      "regimeQ": {
-        "price": 17.35,
-        "dayLow": 17.15,
-        "dayHigh": 17.38,
-        "yearHigh": 40.03,
-        "yearLow": 13.38,
-        "ma50": 21.3788,
-        "ma200": 18.8007
-      },
-      "inRegime": "previous close"
-    }
+    {"id": "SPX", "name": "S&P 500", "q": {"price": 7378.44, "change": 60.37, "pct": 0.82494, "dayLow": 7301.82, "dayHigh": 7380.31, "yearHigh": 7844.52, "yearLow": 6316.91, "ma50": 7419.9917, "ma200": 7385.071}, "ts": 1798061484, "prev": 7318.07},
+    {"id": "DJI", "name": "Dow Jones", "q": {"price": 50106.46, "change": 325.23, "pct": 0.65332, "dayLow": 49794.08, "dayHigh": 50118.84, "yearHigh": 54744.33, "yearLow": 45057.28, "ma50": 51010.008, "ma200": 50850.363}, "ts": 1798061703, "prev": 49781.23},
+    {"id": "RUT", "name": "Russell 2000", "q": {"price": 2688.7798, "change": 11.91328, "pct": 0.44505, "dayLow": 2669.7664, "dayHigh": 2689.76448, "yearHigh": 3069.71, "yearLow": 2404.99, "ma50": 2741.5952, "ma200": 2819.6038}, "ts": 1798061408, "prev": 2676.86652},
+    {"id": "VIX", "name": "Volatility", "q": {"price": 15.56, "change": -0.12, "pct": -0.76531, "dayLow": 15.54, "dayHigh": 17.26, "yearHigh": 40.03, "yearLow": 13.52, "ma50": 21.3966, "ma200": 18.69345}, "ts": 1798112761, "prev": 15.68, "asOfKind": "live", "asOfNote": "live print 24 Dec 11:46 UTC, not the 23 Dec close", "regimeQ": {"price": 15.68, "dayLow": 15.54, "dayHigh": 17.26, "yearHigh": 40.03, "yearLow": 13.52, "ma50": 21.3966, "ma200": 18.69345}, "inRegime": "previous close"}
   ],
   "macro": {
-    "date": "2026-12-22",
-    "y10": 5.02,
+    "date": "2026-12-23",
+    "y10": 5.03,
     "y10prev": 5.02,
-    "y2": 4.85,
-    "y30": 5.41,
-    "y10path": "4.90% on 16 Dec, 4.99% on 17 Dec, 4.98% on 18 Dec, 5.02% on 21 Dec, 5.02% on 22 Dec",
+    "y2": 4.86,
+    "y30": 5.42,
+    "y10path": "4.99% on 17 Dec, 4.98% on 18 Dec, 5.02% on 21 Dec, 5.02% on 22 Dec, 5.03% on 23 Dec",
     "fed": {
-      "range": "4.00\u20134.25%",
+      "range": "4.00–4.25%",
       "move": "25 bp",
       "date": "9 Dec",
-      "vote": "12\u20130",
-      "note": "fourth hike of 2026, effective 10 Dec; Chair Warsh's updated projections show a median of two more hikes in 2027 before cuts \u2014 no new FOMC decision since (next scheduled meeting 27\u201328 Jan 2027), carried forward unchanged",
-      "sources": [
-        {
-          "t": "Federal Reserve",
-          "u": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
-        },
-        {
-          "t": "Central Banking",
-          "u": "https://www.centralbanking.com/node/7978186"
-        }
-      ]
+      "vote": "12–0",
+      "note": "fourth hike of 2026, effective 10 Dec; Chair Warsh's updated projections show a median of two more hikes in 2027 before cuts — no new FOMC decision since (next scheduled meeting 26–27 Jan 2027, confirmed via WebSearch this run), carried forward unchanged, yields refreshed",
+      "sources": [{"t": "Federal Reserve", "u": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"}, {"t": "Central Banking", "u": "https://www.centralbanking.com/node/7978186"}]
     },
-    "y10hist": [
-      {"date": "2026-12-16", "y10": 4.90},
-      {"date": "2026-12-17", "y10": 4.99},
-      {"date": "2026-12-18", "y10": 4.98},
-      {"date": "2026-12-21", "y10": 5.02},
-      {"date": "2026-12-22", "y10": 5.02}
-    ]
+    "y10hist": [{"date": "2026-12-17", "y10": 4.99}, {"date": "2026-12-18", "y10": 4.98}, {"date": "2026-12-21", "y10": 5.02}, {"date": "2026-12-22", "y10": 5.02}, {"date": "2026-12-23", "y10": 5.03}]
   },
   "catalysts": [
     {
-      "tk": "JBL",
-      "name": "Jabil Inc.",
-      "industry": "Hardware, Equipment & Parts",
-      "sector": "Technology",
-      "ctype": "Earnings beat + raise",
-      "cdate": "Reported 16 Dec, shares surged intraday",
-      "cdateISO": "2026-12-16",
-      "what": "Fiscal Q1 FY2027 results (reported 16 Dec): core EPS of $4.96 beat the ~$4.05 consensus on $12.5B revenue (+51% y/y); raised FY2027 guidance on AI-server demand. Shares jumped as much as ~21% intraday on 16 Dec, their best single-session gain since 2009, and were up 34-35% for the week through 19 Dec.",
-      "sources": [
-        {"t": "247wallst.com", "u": "https://247wallst.com/investing/2026/12/17/jabil-stock-soars-21-in-its-best-day-since-2009/"},
-        {"t": "The Motley Fool", "u": "https://www.fool.com/investing/2026/12/16/why-jabil-rocketed-over-20-today/"}
-      ],
-      "cap": "$30.6B",
-      "px": 298.54,
-      "pct": -4.15,
-      "topSector": true
-    },
-    {
-      "tk": "KMX",
-      "name": "CarMax, Inc.",
-      "industry": "Auto - Dealerships",
-      "sector": "Consumer Cyclical",
+      "tk": "KMX", "name": "CarMax, Inc.", "industry": "Auto - Dealerships", "sector": "Consumer Cyclical",
       "ctype": "Earnings beat + raise",
       "cdate": "Reported 17 Dec, shares surged intraday",
       "cdateISO": "2026-12-17",
-      "what": "Fiscal Q3 FY2027 results (reported 17 Dec): adjusted EPS $0.76 vs $0.52 a year ago (+46%), GAAP EPS $0.58 (+35%), revenue +15% to $6.68B; raised retail-unit-margin outlook (now expects down less than $150/unit vs prior less-than-$200 guide) and EPP-margin outlook (~$60/unit from $35). Shares rose as much as ~17% intraday; JPMorgan upgraded to Overweight, target raised to $70 from $65.",
-      "sources": [
-        {"t": "Finviz", "u": "https://finviz.com/news/434843/carmax-crushes-estimates-as-price-driven-volume-surge-pays-off-but-caf-weakness-and-a-looming-comp-wall-cap-the-celebration"},
-        {"t": "TIKR", "u": "https://www.tikr.com/blog/carmax-soars-15-on-blowout-earnings-ceo-says-sales-significantly-outpaced-the-industry"}
-      ],
-      "cap": "$8.3B",
-      "px": 59.06,
-      "pct": 0.24,
-      "topSector": false
+      "what": "Fiscal Q3 FY2027 results (reported 17 Dec before the open): adjusted EPS $0.76 vs $0.52 a year ago (+46%), GAAP EPS $0.58 vs $0.43 (+35%), revenue +15.3% to $6.68B, comparable used-unit sales +13.5%. Raised the FY2027 retail-unit-margin outlook (now expects a decline of less than $150/unit vs the prior less-than-$200 guide) and the EPP-margin outlook. Shares jumped as much as ~17% intraday.",
+      "sources": [{"t": "Finviz", "u": "https://finviz.com/news/434526/carmax-reports-third-quarter-fiscal-2027-results"}, {"t": "SEC 8-K (CarMax)", "u": "https://www.sec.gov/Archives/edgar/data/0001170010/000117001026000114/q3fy27earningsrelease.htm"}],
+      "cap": "$8.4B", "px": 59.78, "pct": 1.2191, "topSector": false,
+      "pricedIn": {"score": null, "band": null, "label": "Priced-in: not scored (no inputs)", "n": 0, "partial": true, "components": {"a": null, "b": null, "c": null, "d": null}, "inputs": {"price": 59.78}},
+      "flags": []
     },
     {
-      "tk": "W",
-      "name": "Wayfair Inc.",
-      "industry": "Specialty Retail",
-      "sector": "Consumer Cyclical",
+      "tk": "W", "name": "Wayfair Inc.", "industry": "Specialty Retail", "sector": "Consumer Cyclical",
       "ctype": "Analyst upgrade",
-      "cdate": "Upgraded 18 Dec",
-      "cdateISO": "2026-12-18",
-      "what": "KeyBanc Capital Markets (KeyCorp) upgraded Wayfair to Overweight from Sector Weight on 18 Dec with a $130 price target \u2014 about 33% above the live price and roughly 38% above the prior close. Reaction was modest (shares only ~2% higher pre-market amid a broad market pullback that day), but the target magnitude clears the >15%-above-price bar.",
-      "sources": [
-        {"t": "MarketBeat", "u": "https://www.marketbeat.com/instant-alerts/analyst-wayfair-nyse-w-upgraded-to-overweight-at-keycorp-2026-12-18/"},
-        {"t": "Defense World", "u": "https://www.defenseworld.net/2026/12/20/keycorp-upgrades-wayfair-nysew-to-overweight.html"}
-      ],
-      "cap": "$13.4B",
-      "px": 97.74,
-      "pct": -3.16,
-      "topSector": false
+      "cdate": "Upgraded 18 Dec", "cdateISO": "2026-12-18",
+      "what": "KeyBanc Capital Markets analyst Bradley Thomas upgraded Wayfair to Overweight from Sector Weight on 18 Dec with a $130 price target — about 37.6% above the prior ($94.51) close, clearing the >15%-above-price bar. Shares rose about 2% in pre-market trading the next session after a decline of more than 6% over the prior month. A single analyst's target, not a cross-checked consensus average — not written as analystTarget.",
+      "sources": [{"t": "Finviz", "u": "https://finviz.com/news/435189/why-is-wayfair-stock-rising-today"}, {"t": "Aktiencheck.de", "u": "https://aktiencheck.de/artikel/wayfair-aktie-keybanc-dreht-auf-bullish"}],
+      "cap": "$13.3B", "px": 97.34, "pct": -0.40925, "topSector": false,
+      "pricedIn": {"score": null, "band": null, "label": "Priced-in: not scored (no inputs)", "n": 0, "partial": true, "components": {"a": null, "b": null, "c": null, "d": null}, "inputs": {"price": 97.34}},
+      "flags": []
+    },
+    {
+      "tk": "GILD", "name": "Gilead Sciences, Inc.", "industry": "Drug Manufacturers - General", "sector": "Healthcare",
+      "ctype": "Approval / launch",
+      "cdate": "FDA accelerated approval 22 Dec", "cdateISO": "2026-12-22",
+      "what": "FDA granted accelerated approval on 22 Dec to Gilead/Kite's anito-cel (branded Zenddmya), a CAR-T cell therapy for relapsed/refractory multiple myeloma after >=3 prior lines, based on the single-arm Phase 2 iMMagine-1 trial (96% overall response, 76% complete response, n=117). Approval is conditional on confirmatory trial data; label carries a boxed warning for CRS/ICANS. Shares rose about 4% on the news; rival Legend Biotech (Carvykti) fell more than 14%.",
+      "sources": [{"t": "AJMC", "u": "https://www.ajmc.com/view/fda-grants-accelerated-approval-to-anito-cel-for-r-r-multiple-myeloma"}, {"t": "Fierce Pharma", "u": "https://www.fiercepharma.com/pharma/gilead-myeloma-car-t-zenddmya-anito-cel-wins-fda-nod-rival-jj-legends-carvykti"}],
+      "cap": "$200.9B", "px": 161.97, "pct": 0.28481, "topSector": false,
+      "pricedIn": {"score": null, "band": null, "label": "Priced-in: not scored (no inputs)", "n": 0, "partial": true, "components": {"a": null, "b": null, "c": null, "d": null}, "inputs": {"price": 161.97}},
+      "flags": []
     }
   ],
   "bg": {
-    "JBL": {
-      "cap": "$30.6B",
-      "what": "Global electronics manufacturing services (EMS) and diversified manufacturing provider, serving cloud/AI-datacenter, networking and industrial customers."
-    },
-    "KMX": {
-      "cap": "$8.3B",
-      "what": "Largest used-vehicle retailer in the US, operating CarMax Sales Operations (retail and wholesale resale) and CarMax Auto Finance (CAF)."
-    },
-    "W": {
-      "cap": "$13.4B",
-      "what": "E-commerce home-goods retailer (Wayfair, Joss & Main, AllModern, Birch Lane, Perigold) with roughly 33 million SKUs across furniture, decor and home-improvement categories."
-    }
+    "KMX": {"cap": "$8.4B", "what": "Largest used-vehicle retailer in the US, operating CarMax Sales Operations (retail and wholesale resale) and CarMax Auto Finance (CAF)."},
+    "W": {"cap": "$13.3B", "what": "E-commerce home-goods retailer (Wayfair, Joss & Main, AllModern, Birch Lane, Perigold) with roughly 33 million SKUs across furniture, decor and home-improvement categories."},
+    "GILD": {"cap": "$200.9B", "what": "Biopharmaceutical company best known for HIV/AIDS therapies (Biktarvy, Descovy) and hepatitis C drugs, now expanding into oncology and cell therapy (Yescarta, Trodelvy) via its Kite unit."}
   },
-  "notices": [
-    "S&P 500 -0.42% to 7318.07, Dow -0.04% to 49781.23, Russell 2000 -0.70% to 2676.87 on 22 Dec \u2014 a pullback after two days of gains. S&P sits ~1.5% below its 50-day average and ~0.9% below its 200-day; Dow is ~2.5%/2.1% below; Russell 2000 is ~2.4%/5.0% below.",
-    "VIX's FMP print (17.23) carries a 23 Dec pre-market timestamp (11:46 UTC), not a settled 22 Dec close; its previous close (17.35) is used for the regime score per the live-print rule. On that basis VIX remains below 20 (passes) and below its own 50-day average of ~21.38 (passes).",
-    "10Y Treasury yield held flat at 5.02% on 22 Dec (unchanged from 21 Dec) versus 4.90% five sessions ago (16 Dec) \u2014 the 'latest > one-ago' leg of the rates check is now false, so the regime score's 9th check (rates) passes this run (flat, not a sustained rise), reversing last run's fail.",
-    "No new FOMC decision in the last 7 days (next scheduled meeting is 27\u201328 Jan 2027; last move remains the 25bp hike on 9 Dec) \u2014 the Fed block is carried forward unchanged, yields refreshed.",
-    "Catalyst window rolled forward to the 5 sessions ending 22 Dec (16\u201322 Dec): Oracle and Cloudflare (both first-priced 15 Dec, after 14 Dec after-close releases) have aged past the cutoff with no newer catalyst for either \u2014 dropped. Jabil (16 Dec) remains inside the window; CarMax (17 Dec earnings beat+raise) and Wayfair (18 Dec analyst upgrade) are added.",
-    "QQQ/NDX proxy: no reliable, dated close found via WebSearch this run (only a stale 18 Dec intraday snapshot and a stale 9 Dec close surfaced, no corroborating current-dated source) \u2014 the tile is omitted and carries the last good value forward.",
-    "Technical picks, industry drill-down, sector ranking and near-misses remain PINNED (last interactive refresh 6\u20137 Oct); this automated routine has no WebFetch and does not touch them.",
-    "Catalyst alerts carry FMP's live price/cap only, not a computed entry/stop/target \u2014 reading the daily tape needs WebFetch, which this automated routine does not have."
-  ],
-  "rejected": [
-    "<b>Micron (MU)</b> \u00b7 record fiscal Q1 FY2027 results reported 17 Dec beat on both revenue ($63.61B) and adjusted EPS ($39.93), but shares fell ~6.2% the next session (18 Dec) on an FQ2 guide that underwhelmed \u2014 classic sell-the-news, rejected.",
-    "<b>Oracle (ORCL)</b>, <b>Cloudflare (NET)</b> \u00b7 both catalysts were first priced 15 Dec (events dated 14 Dec after close), which has now rolled off the 5-session window (16\u201322 Dec) \u2014 dropped, no newer catalyst found for either.",
-    "<b>Rivian (RIVN)</b> \u00b7 search results for a \"18 Dec 2026\" Baird upgrade describe a Baird upgrade dated 18 Dec 2025 republished under a current-looking URL; no genuine 2026 action found \u2014 rejected, not verifiable.",
-    "<b>Cheniere Energy (LNG)</b>, <b>Roivant Sciences (ROIV)</b> \u00b7 joined the S&P 500 effective 21 Dec, but the announcement itself was 4 Dec (outside the window) and no confirmed price reaction on the effective date was found \u2014 rejected, not a dated, verifiable reaction inside the window.",
-    "<b>GE Vernova (GEV)</b> \u00b7 Citi upgrade to Buy with a $988 target, but dated 14 Dec \u2014 outside the 5-session window, rejected as stale."
-  ],
   "sections": {
-    "indices": {
-      "asOf": "2026-12-22",
-      "source": "FMP index quotes (QQQ omitted \u2014 no reliable close found via WebSearch this run)"
-    },
-    "macro": {
-      "asOf": "2026-12-22",
-      "source": "FMP treasury-rates; Fed decision carried forward (no new FOMC in last 7 days)"
-    },
-    "catalysts": {
-      "asOf": "2026-12-22",
-      "source": "WebSearch + FMP company/profile-symbol"
-    }
+    "indices": {"asOf": "2026-12-23", "source": "FMP index quotes (QQQ omitted — no reliable close found via WebSearch this run)"},
+    "macro": {"asOf": "2026-12-23", "source": "FMP treasury-rates; Fed decision carried forward (no new FOMC in last 7 days)"},
+    "catalysts": {"asOf": "2026-12-23", "source": "WebSearch + FMP company/profile-symbol"}
   },
   "fetchlog": [
     {"id": "fmp.indexes.index-quote.^GSPC", "ok": true},
     {"id": "fmp.indexes.index-quote.^DJI", "ok": true},
     {"id": "fmp.indexes.index-quote.^RUT", "ok": true},
-    {"id": "fmp.indexes.index-quote.^VIX", "ok": true, "note": "ts is a 23 Dec pre-market live print; previousClose used for regime score"},
+    {"id": "fmp.indexes.index-quote.^VIX", "ok": true, "note": "ts is a 24 Dec pre-market live print; previousClose used for regime score"},
     {"id": "fmp.economics.treasury-rates", "ok": true},
-    {"id": "websearch.qqq.quote", "ok": false, "note": "no reliable dated close found (stale Dec18/Dec9 snapshots only, no current 2nd source) \u2014 tile omitted"},
-    {"id": "websearch.fomc.check", "ok": true, "note": "confirms no new FOMC decision in last 7 days; next meeting 27-28 Jan 2027"},
+    {"id": "websearch.qqq.quote", "ok": false, "note": "no reliable dated close found (undated or wrong-share-class results only) — tile omitted"},
+    {"id": "websearch.fomc.check", "ok": true, "note": "confirms no new FOMC decision in last 7 days; next meeting 26-27 Jan 2027"},
     {"id": "websearch.catalysts.earnings-sweep", "ok": true},
     {"id": "websearch.catalysts.upgrade-sweep", "ok": true},
-    {"id": "websearch.catalysts.contract-sweep", "ok": true, "note": "no qualifying contract catalyst inside the 5-session window"},
-    {"id": "websearch.catalysts.approval-sweep", "ok": true, "note": "no qualifying approval inside the 5-session window"},
-    {"id": "websearch.catalysts.index-add-check", "ok": true, "note": "Cheniere/Roivant S&P500 add \u2014 rejected, announcement outside window and no confirmed effective-date reaction"},
-    {"id": "websearch.catalysts.jbl-confirm", "ok": true},
+    {"id": "websearch.catalysts.contract-sweep", "ok": true, "note": "no qualifying contract/partnership catalyst inside the 5-session window"},
+    {"id": "websearch.catalysts.approval-sweep", "ok": true, "note": "found Gilead (GILD) FDA accelerated approval, 22 Dec"},
+    {"id": "websearch.catalysts.gild-confirm", "ok": true},
     {"id": "websearch.catalysts.kmx-confirm", "ok": true},
     {"id": "websearch.catalysts.wayfair-confirm", "ok": true},
-    {"id": "websearch.catalysts.micron-check", "ok": true, "note": "confirmed beat but sell-the-news reaction \u2014 rejected"},
-    {"id": "websearch.catalysts.rivian-check", "ok": false, "note": "apparent 2026 article found to describe a 2025 event \u2014 rejected, not verifiable"},
-    {"id": "websearch.catalysts.orcl-net-rollforward", "ok": true, "note": "both events now outside 5-session window \u2014 dropped"},
-    {"id": "fmp.company.profile-symbol.JBL", "ok": true},
+    {"id": "websearch.catalysts.index-add-check", "ok": true, "note": "Cheniere/Roivant S&P500 add — rejected again, no confirmed effective-date reaction"},
+    {"id": "websearch.catalysts.jbl-rollforward", "ok": true, "note": "event now outside 5-session window — dropped"},
     {"id": "fmp.company.profile-symbol.KMX", "ok": true},
     {"id": "fmp.company.profile-symbol.W", "ok": true},
-    {"id": "fmp.company.profile-symbol.MU", "ok": true, "note": "used for rejection context only, not published as a catalyst"}
+    {"id": "fmp.company.profile-symbol.GILD", "ok": true}
   ],
-  "meta": {
-    "targetSession": "2026-12-23",
-    "lastSession": "2026-12-22"
-  }
+  "meta": {"targetSession": "2026-12-24", "lastSession": "2026-12-23"}
 }
