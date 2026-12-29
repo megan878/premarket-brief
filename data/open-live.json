@@ -1,255 +1,250 @@
 {
- "asOf": "Mon 28 Dec 2026 · 09:42 ET · 22:42 HK",
- "note": "Snapshot taken about 12 minutes after the US open, during a broad risk-off move driven by overnight US airstrikes on Cuba.",
- "meta": {
-  "schemaVersion": 1
- },
- "sections": {
-  "indices": {
-   "asOfUTC": "2026-12-28T14:42:21Z",
-   "source": "FMP index-quote"
-  },
-  "quotes": {
-   "asOfUTC": "2026-12-28T14:42:21Z",
-   "source": "FMP company/profile-symbol"
-  },
-  "news": {
-   "asOfUTC": "2026-12-28T14:45:00Z",
-   "source": "web search"
-  }
- },
+ "note": "Snapshot taken about 14 minutes after the US open; a broad risk-off move from yesterday's Cuba strikes has largely faded, with major indices mixed/flat today.",
  "indices": [
   {
    "id": "SPX",
    "name": "S&P 500",
-   "px": 7383.51,
-   "pct": -0.63814,
-   "prev": 7430.93
+   "px": 7413.54,
+   "pct": -0.07319075,
+   "prev": 7418.97
+  },
+  {
+   "id": "QQQ",
+   "name": "Nasdaq-100 ETF",
+   "px": 677.05,
+   "pct": -0.2387,
+   "prev": 678.67,
+   "proxy": true
   },
   {
    "id": "DJI",
    "name": "Dow Jones",
-   "px": 50345.86,
-   "pct": -0.38246,
-   "prev": 50539.15
+   "px": 50517.22,
+   "pct": 0.06992603,
+   "prev": 50481.92
   },
   {
    "id": "RUT",
    "name": "Russell 2000",
-   "px": 2694.59139,
-   "pct": -0.25193,
-   "prev": 2701.39694
+   "px": 2694.51526,
+   "pct": 0.08628388,
+   "prev": 2692.19233
   },
   {
    "id": "VIX",
    "name": "Volatility",
-   "px": 17.0,
-   "pct": 14.70985,
-   "prev": 14.82
+   "px": 15.49,
+   "pct": 0.38885,
+   "prev": 15.43
   }
  ],
  "quotes": {
   "AVT": {
-   "px": 75.9,
-   "pct": -0.13158,
-   "vol": 6512.73352,
+   "px": 75.72,
+   "pct": -1.00667,
+   "vol": 18437.13061,
    "avgVol": 1294146,
-   "change": -0.1
+   "change": -0.77
   },
   "ZS": {
-   "px": 283.25,
-   "pct": -2.13185,
-   "vol": 62078.74274,
-   "avgVol": 3059890,
-   "change": -6.17
+   "px": 295.6,
+   "pct": 1.98378,
+   "vol": 102185.97609,
+   "avgVol": 3050325,
+   "change": 5.75
   },
   "ETN": {
-   "px": 333.1918,
-   "pct": -0.62282,
-   "vol": 105621.34789,
+   "px": 335.255,
+   "pct": -0.24251,
+   "vol": 46082.83796,
    "avgVol": 2569085,
-   "change": -2.0882
+   "change": -0.815
   },
   "META": {
-   "px": 723.72498,
-   "pct": -1.78657,
-   "vol": 1088820,
+   "px": 725.82,
+   "pct": -0.45124,
+   "vol": 623759,
    "avgVol": 19144805,
-   "change": -13.16502
+   "change": -3.29
   },
   "GDDY": {
-   "px": 104.18,
-   "pct": -0.93191,
-   "vol": 18367,
+   "px": 104.1918,
+   "pct": -0.17074,
+   "vol": 15842.12717,
    "avgVol": 2164722,
-   "change": -0.98
+   "change": -0.1782
   },
   "ITT": {
-   "px": 231.375,
-   "pct": -0.1532,
-   "vol": 2521.53333,
+   "px": 229.64,
+   "pct": -0.21292,
+   "vol": 4085.71268,
    "avgVol": 883758,
-   "change": -0.355
+   "change": -0.49
   },
   "VRSN": {
-   "px": 341.64,
-   "pct": -0.21322,
-   "vol": 7934.83323,
+   "px": 344.71,
+   "pct": 0.39025,
+   "vol": 8840.43167,
    "avgVol": 907747,
-   "change": -0.73
+   "change": 1.34
   },
   "PLTR": {
-   "px": 203.93,
-   "pct": -2.03209,
-   "vol": 1425889,
+   "px": 207.98,
+   "pct": 0.56087,
+   "vol": 1129811,
    "avgVol": 23988443,
-   "change": -4.23
+   "change": 1.16
   },
   "GOOGL": {
-   "px": 287.945,
-   "pct": -1.69506,
-   "vol": 2174801,
-   "avgVol": 31904180,
-   "change": -4.965
+   "px": 289.63,
+   "pct": -0.18266,
+   "vol": 1755376.66037,
+   "avgVol": 31868866,
+   "change": -0.53
   },
   "SNAP": {
-   "px": 5.6,
-   "pct": -4.2735,
-   "vol": 1979558.42268,
+   "px": 5.595,
+   "pct": -1.14841,
+   "vol": 1795902,
    "avgVol": 37170804,
-   "change": -0.25
+   "change": -0.065
   },
   "GILD": {
-   "px": 164.241,
-   "pct": 0.55777,
-   "vol": 272096.99633,
+   "px": 165.63,
+   "pct": 0.01811594,
+   "vol": 141076,
    "avgVol": 6499283,
-   "change": 0.911
+   "change": 0.03
   },
-  "W": {
-   "px": 96.0624,
-   "pct": -0.78248,
-   "vol": 29411.26333,
-   "avgVol": 2213530,
-   "change": -0.7576
+  "VTRS": {
+   "px": 19.408,
+   "pct": 0.14448,
+   "vol": 134995.68204,
+   "avgVol": 8993390,
+   "change": 0.028
   },
   "NOK": {
-   "px": 8.155,
-   "pct": -1.50966,
-   "vol": 3731096.14043,
-   "avgVol": 69433017,
-   "change": -0.125
+   "px": 8.2255,
+   "pct": -0.05467801,
+   "vol": 3870820.95716,
+   "avgVol": 68820630,
+   "change": -0.0045
   },
   "GNRC": {
-   "px": 239.62,
-   "pct": 0.02922146,
-   "vol": 44354.46377,
-   "avgVol": 1189490,
-   "change": 0.07
+   "px": 241.37,
+   "pct": -0.34681,
+   "vol": 43849,
+   "avgVol": 1189122,
+   "change": -0.84
   },
   "LTM": {
-   "px": 50.8898,
-   "pct": -1.81401,
-   "vol": 33995.10385,
-   "avgVol": 816827,
-   "change": -0.9402
+   "px": 50.51,
+   "pct": -1.0384,
+   "vol": 2924.1465,
+   "avgVol": 812884,
+   "change": -0.53
   },
   "SNX": {
-   "px": 241.4682,
-   "pct": -0.14961,
-   "vol": 4354.14648,
+   "px": 243.67,
+   "pct": -0.36392,
+   "vol": 17109,
    "avgVol": 754719,
-   "change": -0.3618
+   "change": -0.89
   },
   "NTAP": {
-   "px": 203.751,
-   "pct": -1.1781,
-   "vol": 43727.30183,
-   "avgVol": 2262695,
-   "change": -2.429
+   "px": 201.09,
+   "pct": 0.17935,
+   "vol": 24757.8953,
+   "avgVol": 2243054,
+   "change": 0.36
   },
   "NTNX": {
-   "px": 49.7,
-   "pct": -1.15354,
-   "vol": 80215.92983,
-   "avgVol": 2945127,
-   "change": -0.58
+   "px": 50.1713,
+   "pct": -0.03725842,
+   "vol": 67722.33368,
+   "avgVol": 2935825,
+   "change": -0.0187
   },
   "AAOI": {
-   "px": 31.0349,
-   "pct": -3.58838,
-   "vol": 1158904.76551,
+   "px": 32,
+   "pct": 0.47096,
+   "vol": 918850,
    "avgVol": 10579524,
-   "change": -1.1551
+   "change": 0.15
   },
   "BB": {
-   "px": 12.7,
-   "pct": -2.75651,
-   "vol": 3650012,
-   "avgVol": 14542200,
-   "change": -0.36
+   "px": 13.0378,
+   "pct": -0.01687117,
+   "vol": 1268448,
+   "avgVol": 14640896,
+   "change": -0.0022
   },
   "CIEN": {
-   "px": 264.58,
-   "pct": -1.0361,
-   "vol": 112438.57191,
-   "avgVol": 2970422,
-   "change": -2.77
+   "px": 263.9918,
+   "pct": -0.87049,
+   "vol": 75480.06135,
+   "avgVol": 2970580,
+   "change": -2.3182
   },
   "CSCO": {
-   "px": 132.42,
-   "pct": -0.60797,
-   "vol": 960496.7463,
+   "px": 133.57,
+   "pct": 1.03631,
+   "vol": 829599.47801,
    "avgVol": 21189992,
-   "change": -0.81
+   "change": 1.37
   },
   "FFIV": {
-   "px": 447.023,
-   "pct": -0.68363,
-   "vol": 20966.49313,
-   "avgVol": 879502,
-   "change": -3.077
+   "px": 452.1589,
+   "pct": 0.76189,
+   "vol": 29798.26144,
+   "avgVol": 879655,
+   "change": 3.4189
   },
   "FTNT": {
-   "px": 199.96,
-   "pct": -1.07846,
-   "vol": 298590.68001,
-   "avgVol": 5219520,
-   "change": -2.18
+   "px": 206.6641,
+   "pct": 1.9104,
+   "vol": 318454.25428,
+   "avgVol": 5207655,
+   "change": 3.8741
   }
  },
+ "notes": {},
  "news": [
   {
    "tag": "Macro",
    "top3": false,
-   "title": "US launches airstrikes on Cuba; VIX jumps, futures sink",
-   "text": "The US military struck Cuba at about 02:00 ET Monday, hitting targets Trump said were part of Cuba's drone and missile program; Havana said one person was injured and called it a \"limited but completely unjustified attack.\" Equity futures fell broadly into the open (Dow roughly -0.3% to -0.4%, S&P 500 roughly -0.5%, Nasdaq roughly -1.1%, two sources) and VIX's live print jumped to ~17 from Friday's 14.82 close.",
+   "title": "Cuba-strike selloff fades; markets steadier today",
+   "text": "US indices were little changed today after yesterday's sharper drop on the US airstrikes against Cuba; Korea Times reports the episode continued to pressure world stocks and lift the dollar into Tuesday. VIX remains elevated vs. last week but is off its post-strike spike.",
    "names": [],
    "sources": [
     {
-     "t": "CBS News",
-     "u": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+     "t": "Korea Times",
+     "u": "https://www.koreatimes.co.kr/world/20261229/us-attack-on-cuba-pressures-world-stocks-lifts-dollar"
     },
     {
-     "t": "AP via Daily Herald",
-     "u": "https://www.dailyherald.com/2026/12/28/us-airstrikes-cuba/"
+     "t": "CBS News",
+     "u": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/"
     }
    ]
   },
   {
    "tag": "Technology",
    "top3": true,
-   "title": "Chip-export bill still unsigned; AI names under pressure",
-   "text": "Congress's Export Controls Modernization Act (passed House 331-0, Senate by unanimous consent) still awaits Trump's signature; he told NBC on 24 Dec he intends to sign, with a 1 Jan deadline to act. Semiconductor and AI-infrastructure names remain a swing factor for today's Nasdaq-led futures weakness alongside the Cuba news; no single confirmed reason for today's chip-sector move reconciled across sources, so no specific tickers are tied to it here.",
-   "names": [],
+   "title": "Chip-export bill signing status still unresolved",
+   "text": "Congress's Export Controls Modernization Act (passed 331-0 House, unanimous Senate) still awaits Trump's signature. Reports conflict: Trump said 24 Dec he intends to sign, then was reported noncommittal 27 Dec (\"We'll see\"). No confirmed signing as of this morning; a swing factor for chip/AI-infrastructure names.",
+   "names": [
+    "PLTR",
+    "GOOGL",
+    "META"
+   ],
    "sources": [
     {
-     "t": "ABC7 / AP",
-     "u": "https://abc7news.com/story/see-trump-noncommittal-signing-chip-export-control-bill-congress-passed-unanimously/20189097/"
+     "t": "Washington Times",
+     "u": "https://www.washingtontimes.com/news/2026/dec/27/donald-trump-says-wont-sign-chips-export-control-bill-become-law/"
     },
     {
-     "t": "Free Malaysia Today",
-     "u": "https://www.freemalaysiatoday.com/category/highlight/2026/12/25/trump-says-will-not-veto-us-chip-export-control-bill"
+     "t": "ABC7 Chicago",
+     "u": "https://abc7chicago.com/story/see-trump-noncommittal-signing-chip-export-control-bill-congress-passed-unanimously/20189097/"
     }
    ]
   },
@@ -257,19 +252,33 @@
    "tag": "Your names",
    "top3": false,
    "title": "No company-specific overnight news confirmed for the watchlist",
-   "text": "Searches for AVT, ZS, ETN, META, GDDY, ITT, VRSN, PLTR, GOOGL, SNAP, GILD, W and the near-miss names (NOK, GNRC, LTM, SNX, NTAP, NTNX, AAOI, BB, CIEN, CSCO, FFIV, FTNT) turned up only stale or undated items; none reconciled as today's news. All are lower premarket/early session alongside the broad risk-off move (Cuba strikes, chip-bill uncertainty), not on name-specific catalysts.",
+   "text": "Searches for AVT, ZS, ETN, META, GDDY, ITT, VRSN, PLTR, GOOGL, SNAP, GILD, VTRS and the near-miss names (NOK, GNRC, LTM, SNX, NTAP, NTNX, AAOI, BB, CIEN, CSCO, FFIV, FTNT) turned up only stale or undated items; none reconciled as todays news. Moves look broad-market driven, not name-specific.",
    "names": [],
    "sources": [
     {
-     "t": "CBS News",
-     "u": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+     "t": "Korea Times",
+     "u": "https://www.koreatimes.co.kr/world/20261229/us-attack-on-cuba-pressures-world-stocks-lifts-dollar"
     }
    ]
   }
  ],
  "footnotes": [
-  "QQQ (NDX proxy): no reliable, dated quote reconciled via WebSearch this run (stale or undated sources only) — tile omitted, carried forward from the brief per the hybrid design.",
-  "Futures (ES/NQ/YM/RTY): no absolute point levels found via WebSearch, only percentage moves (Dow ~-0.3/-0.4%, S&P ~-0.5%, Nasdaq ~-1.1%, cross-checked across 2 sources; RTY not found at all) — the structured futures section needs a price level, so it is omitted rather than inventing one; the percentage context is in the news item above instead.",
-  "Chip-export bill signing status as of today is not independently confirmed; one premarket wire implied Trump would not sign new controls, which does not reconcile with his 24 Dec statement that he would — dropped per the cross-check rule, not used as a specific catalyst."
- ]
+  "Futures (ES/NQ/YM/RTY): no dated, reliable levels found via WebSearch this run after three attempts (results returned stale contract data from early December or undated pages) — omitted rather than invented; the cash indices are already open and roughly flat/mixed, limiting the value of a futures read at this point anyway.",
+  "QQQ (NDX proxy): WebSearch cross-check of two sources (Fidelity pre-open ~677.11, Robinhood intraday ~677.05) agree within 0.01%; prior close 678.67 confirmed by CNBC and Fidelity.",
+  "AAOI's live FMP quote (~$32) is sharply below the brief's pinned near-miss price ($130.16, from an earlier scan date) — checked for a stock split (none found); AAOI is a high-beta (4.1) small-cap already near its 52-week low ($30.06), so this looks like a real, if large, move rather than a data error."
+ ],
+ "sections": {
+  "indices": {
+   "asOfUTC": "2026-12-29T14:44:13Z",
+   "source": "FMP index-quote"
+  },
+  "quotes": {
+   "asOfUTC": "2026-12-29T14:45:00Z",
+   "source": "FMP company/profile-symbol"
+  },
+  "news": {
+   "asOfUTC": "2026-12-29T14:48:00Z",
+   "source": "web search"
+  }
+ }
 }
