@@ -1,33 +1,31 @@
 {
  "source": "FMP + WebSearch",
  "notices": [
-  "S&P 500 -0.16% to 7418.97, Dow -0.11% to 50481.92, Russell 2000 -0.34% to 2692.19 on 28 Dec (first full session after the Christmas break), ending the six-day winning streak. S&P remains above both its 50-day (+0.2%) and 200-day (+0.4%) averages; Dow is ~0.9%/0.8% below; Russell 2000 is ~1.7%/4.6% below.",
-  "VIX's FMP print (16.03) carries a 29 Dec pre-market timestamp (11:51 UTC), not a settled 28 Dec close; its previous close (15.43) is used for the regime score per the live-print rule. VIX rose again on 28 Dec (14.82 close 24 Dec -> 15.43 close 28 Dec, +4.1%) and the live pre-market print is a further +3.9% on top of that; using the previous close (15.43) it remains below 20 (passes) and below its own 50-day average of ~21.27 (passes) - unchanged from last run.",
-  "10Y Treasury yield held flat at 5.04% on 28 Dec (same as 24 Dec) and is up from 5.02% five sessions ago (21 Dec) - the 'latest > one-ago' leg of the rates check is now false (5.04 is not greater than 5.04), so the regime score's 9th check (rates) PASSES this run (down or flat), reversing the last two runs' fails.",
+  "S&P 500 -0.34% to 7393.40, Dow -0.05% to 50455.94, Russell 2000 -0.22% to 2686.33 on 29 Dec. S&P 500 is now marginally BELOW both its 50-day (-0.08%) and 200-day (-0.02%) averages for the first time in recent runs (it was above both as of 28 Dec); Dow remains ~0.9%/0.9% below its 50d/200d; Russell 2000 remains ~1.9%/4.8% below.",
+  "VIX's FMP print (15.66) carries a 30 Dec pre-market timestamp (11:46 UTC), not a settled 29 Dec close; its previous close (15.55) is used for the regime score per the live-print rule. VIX rose again on 29 Dec (15.43 close 28 Dec -> 15.55 close 29 Dec, +0.8%) and the live pre-market print is a further +0.7% on top of that; using the previous close (15.55) it remains below 20 (passes) and below its own 50-day average of ~21.21 (passes).",
+  "10Y Treasury yield jumped to 5.07% on 29 Dec from 5.04% on 28 Dec, and is now up from 5.02% five sessions ago (22 Dec) - both legs of the rates check are true (5.07 > 5.04 and 5.07 > 5.02), so the regime score's 9th check (rates) FAILS this run (rising, a headwind), reversing last run's pass.",
+  "Combined effect: with S&P 500 now also below its own 50d/200d averages alongside Dow and Russell 2000, and the rates check failing too, only the two VIX checks pass this run (2 of 9) - the automated inputs to the regime score point to RISK-OFF, a swing from the last run's MIXED read. See the Regime read card for the full breakdown.",
   "No new FOMC decision in the last 7 days (next scheduled meeting 26-27 Jan 2027; last move remains the 25bp hike on 9 Dec) - the Fed block is carried forward unchanged, yields refreshed.",
-  "Catalyst window rolled forward to the 5 sessions ending 28 Dec (21-28 Dec): Wayfair (18 Dec analyst upgrade) has now aged past the cutoff - dropped, no newer catalyst found for it. Gilead Sciences (22 Dec FDA accelerated approval) remains inside the window, re-priced. New this run: Viatris (VTRS) received FDA approval on 22 Dec for Kladglo (fast-acting meloxicam) for acute pain, confirmed via two independent outlets (Zacks, RTTNews) plus the company's own release picked up by Morningstar/PR Newswire - added as an Approval/launch alert.",
-  "Karman Holdings (KRMN, four long-term agreements worth ~$950M, +6.2% on 21 Dec) and WidePoint (WYY, DHS wireless contract up to $3.1B ceiling, +23-27% on 22 Dec) were both considered as major-contract catalysts but rejected: Karman's most recently confirmed market cap is well under the $5B floor (~$4.4-4.5B as of the most recent confirmed snapshot) and WidePoint is a micro-cap - neither clears the cap bar.",
-  "QQQ/NDX proxy: no reliable, dated close found via WebSearch for the 28 Dec session (sources only gave a 24 Dec close, with two sources ~0.2% apart) - the tile is omitted again and carries the last good value (17 Dec close) forward.",
+  "Catalyst window rolled forward to the 5 sessions ending 29 Dec (22-29 Dec): Gilead Sciences and Viatris (both 22 Dec FDA approvals) remain inside the window, re-priced. No new qualifying catalyst found this run despite sweeps for earnings beat+raise, analyst upgrades (>15% target premium), major contracts and index additions - see fetchlog and rejected below.",
+  "QQQ/NDX proxy: no reliable, dated close found via WebSearch for the 29 Dec session - the tile is omitted again; the page carries the last good value (17 Dec close) forward automatically.",
   "Technical picks, industry drill-down, sector ranking and near-misses remain PINNED (last interactive refresh 6-7 Oct); this automated routine has no WebFetch and does not touch them.",
   "Catalyst alerts carry FMP's live price/cap only, not a computed entry/stop/target - reading the daily tape needs WebFetch, which this automated routine does not have."
  ],
  "rejected": [
-  "<b>Wayfair (W)<\/b> \u00b7 the 18 Dec analyst upgrade has now rolled off the 5-session window (21-28 Dec) \u2014 dropped, no newer catalyst found for it.",
-  "<b>Karman Holdings (KRMN)<\/b> four long-term agreements (~$950M, 21 Dec) \u00b7 market cap not confirmed at or above $5B (most recent confirmed figure ~$4.4-4.5B) \u2014 not pursued.",
-  "<b>WidePoint (WYY)<\/b> DHS wireless contract (up to $3.1B ceiling, 22 Dec) \u00b7 market cap far below $5B \u2014 not pursued.",
-  "<b>Mineralys Therapeutics (MLYS)<\/b> possible FDA decision ~22 Dec \u00b7 outcome unconfirmed and market cap well under $5B \u2014 not pursued."
+  "<b>Cheniere Energy (LNG) / Roivant Sciences (ROIV)<\/b> S&P 500 addition effective 21 Dec \u00b7 the effective date falls one trading session before the 5-session catalyst window (22\u201329 Dec) \u2014 not pursued.",
+  "<b>Micron (MU) / Dollar General (DG)<\/b> analyst upgrades (Goldman Sachs / Stifel) surfaced via WebSearch but the reporting dates could not be confirmed as falling inside the 22\u201329 Dec window \u2014 not pursued.",
+  "<b>NATO Patriot / defense contracts (RTX, Lockheed, Boeing)<\/b> large awards reported this week, but no single-name catalyst with a confirmed dated % price reaction clearing the usual beat-the-market move \u2014 not pursued."
  ],
  "indices": [
-  {"id": "SPX", "name": "S&P 500", "q": {"price": 7418.97, "change": -11.96, "pct": -0.16095, "dayLow": 7379.1, "dayHigh": 7422.55, "yearHigh": 7844.52, "yearLow": 6316.91, "ma50": 7405.6914, "ma200": 7391.331}, "ts": 1798493812, "prev": 7430.93},
-  {"id": "QQQ", "name": "Nasdaq-100 ETF", "proxyFor": "NDX", "q": {"price": 667.39, "change": 28.45, "pct": 4.45}, "src": "WebSearch (Yahoo Finance + StockTitan/Unusual Whales agree): 17 Dec close", "carried": {"from": "2026-12-17"}, "asOfKind": "carried", "asOfNote": "17 Dec close, not refreshed (QQQ is not available from the automated source)", "inRegime": false},
-  {"id": "DJI", "name": "Dow Jones", "q": {"price": 50481.92, "change": -57.23, "pct": -0.11324, "dayLow": 50309.73, "dayHigh": 50549.64, "yearHigh": 54744.33, "yearLow": 45057.28, "ma50": 50957.09, "ma200": 50877.973}, "ts": 1798493815, "prev": 50539.15},
-  {"id": "RUT", "name": "Russell 2000", "q": {"price": 2692.1924, "change": -9.20454, "pct": -0.34073, "dayLow": 2686.80012, "dayHigh": 2701.6055, "yearHigh": 3069.71, "yearLow": 2404.99, "ma50": 2739.1409, "ma200": 2821.0996}, "ts": 1798493522, "prev": 2701.39694},
-  {"id": "VIX", "name": "Volatility", "q": {"price": 16.03, "change": 0.6, "pct": 3.88853, "dayLow": 15.5, "dayHigh": 16.05, "yearHigh": 40.03, "yearLow": 13.8, "ma50": 21.2726, "ma200": 18.6153}, "ts": 1798545076, "prev": 15.43, "asOfKind": "live", "asOfNote": "live print 29 Dec 11:51 UTC, not the 28 Dec close", "regimeQ": {"price": 15.43, "dayLow": 15.5, "dayHigh": 16.05, "yearHigh": 40.03, "yearLow": 13.8, "ma50": 21.2726, "ma200": 18.6153}, "inRegime": "previous close"}
+  {"id": "SPX", "name": "S&P 500", "q": {"price": 7393.4, "change": -25.57, "pct": -0.34466, "dayLow": 7376.74, "dayHigh": 7418.03, "yearHigh": 7844.52, "yearLow": 6316.91, "ma50": 7399.1895, "ma200": 7395.063}, "ts": 1798580217, "prev": 7418.97},
+  {"id": "DJI", "name": "Dow Jones", "q": {"price": 50455.94, "change": -25.98, "pct": -0.05146397, "dayLow": 50344.04, "dayHigh": 50584.99, "yearHigh": 54744.33, "yearLow": 45057.28, "ma50": 50923.17, "ma200": 50896.992}, "ts": 1798580222, "prev": 50481.92},
+  {"id": "RUT", "name": "Russell 2000", "q": {"price": 2686.3296, "change": -5.86273, "pct": -0.21777, "dayLow": 2678.425, "dayHigh": 2697.4438, "yearHigh": 3069.71, "yearLow": 2404.99, "ma50": 2737.6392, "ma200": 2822.1157}, "ts": 1798579806, "prev": 2692.19233},
+  {"id": "VIX", "name": "Volatility", "q": {"price": 15.66, "change": 0.11, "pct": 0.7074, "dayLow": 15.62, "dayHigh": 15.85, "yearHigh": 40.03, "yearLow": 13.8, "ma50": 21.2148, "ma200": 18.5676}, "ts": 1798631176, "prev": 15.55, "asOfKind": "live", "asOfNote": "live print 30 Dec 11:46 UTC, not the 29 Dec close", "regimeQ": {"price": 15.55, "dayLow": 15.62, "dayHigh": 15.85, "yearHigh": 40.03, "yearLow": 13.8, "ma50": 21.2148, "ma200": 18.5676}, "inRegime": "previous close"}
  ],
  "macro": {
-  "date": "2026-12-28",
-  "y10": 5.04, "y10prev": 5.04, "y2": 4.85, "y30": 5.44,
-  "y10path": "5.02% on 21 Dec, 5.02% on 22 Dec, 5.03% on 23 Dec, 5.04% on 24 Dec, 5.04% on 28 Dec",
+  "date": "2026-12-29",
+  "y10": 5.07, "y10prev": 5.04, "y2": 4.85, "y30": 5.46,
+  "y10path": "5.02% on 22 Dec, 5.03% on 23 Dec, 5.04% on 24 Dec, 5.04% on 28 Dec, 5.07% on 29 Dec",
   "fed": {
    "range": "4.00\u20134.25%", "move": "25 bp", "date": "9 Dec", "vote": "12\u20130",
    "note": "fourth hike of 2026, effective 10 Dec; Chair Warsh's updated projections show a median of two more hikes in 2027 before cuts \u2014 no new FOMC decision since (next scheduled meeting 26\u201327 Jan 2027), carried forward unchanged, yields refreshed",
@@ -37,11 +35,11 @@
    ]
   },
   "y10hist": [
-   {"date": "2026-12-21", "y10": 5.02},
    {"date": "2026-12-22", "y10": 5.02},
    {"date": "2026-12-23", "y10": 5.03},
    {"date": "2026-12-24", "y10": 5.04},
-   {"date": "2026-12-28", "y10": 5.04}
+   {"date": "2026-12-28", "y10": 5.04},
+   {"date": "2026-12-29", "y10": 5.07}
   ]
  },
  "catalysts": [
@@ -50,38 +48,39 @@
    "ctype": "Approval / launch", "cdate": "FDA accelerated approval 22 Dec", "cdateISO": "2026-12-22",
    "what": "FDA granted accelerated approval on 22 Dec to Gilead/Kite's anito-cel (branded Zenddmya), a CAR-T cell therapy for relapsed/refractory multiple myeloma after >=3 prior lines, based on the single-arm Phase 2 iMMagine-1 trial (96% overall response, 76% complete response, n=117). Approval is conditional on confirmatory trial data; label carries a boxed warning for CRS/ICANS. Shares rose about 4% on the news; rival Legend Biotech (Carvykti) fell more than 14%.",
    "sources": [{"t": "AJMC"}, {"t": "Fierce Pharma"}],
-   "cap": "$205.4B", "px": 165.6, "pct": 1.38982, "topSector": false
+   "cap": "$205.8B", "px": 165.89, "pct": 0.17512, "topSector": false
   },
   {
    "tk": "VTRS", "name": "Viatris Inc.", "industry": "Drug Manufacturers - Specialty & Generic", "sector": "Healthcare",
    "ctype": "Approval / launch", "cdate": "FDA approval 22 Dec", "cdateISO": "2026-12-22",
    "what": "FDA approved Viatris's Kladglo (fast-acting meloxicam) on 22 Dec for moderate-to-severe acute pain in adults, including postoperative pain, based on two Phase 3 trials (989 adults recovering from bunionectomy or herniorrhaphy) showing superior pain relief vs placebo over the first 48 hours. A non-opioid oral treatment (15mg twice daily) competing with Vertex's Journavx; Viatris projects up to $500M in US peak annual sales. Shares rose in after-hours trading on the announcement; availability expected early 2027.",
    "sources": [{"t": "Zacks"}, {"t": "RTTNews"}],
-   "cap": "$22.2B", "px": 19.38, "pct": -1.02145, "topSector": false
+   "cap": "$22.1B", "px": 19.29, "pct": -0.4644, "topSector": false
   }
  ],
  "bg": {
-  "GILD": {"cap": "$205.4B", "what": "Biopharmaceutical company best known for HIV/AIDS therapies (Biktarvy, Descovy) and hepatitis C drugs, now expanding into oncology and cell therapy (Yescarta, Trodelvy) via its Kite unit."},
-  "VTRS": {"cap": "$22.2B", "what": "Global pharmaceutical company formed from the Mylan/Pfizer Upjohn merger, selling branded, generic, complex-generic and biosimilar medicines (Lipitor, EpiPen, Wixela, Fulphila) worldwide."}
+  "GILD": {"cap": "$205.8B", "what": "Biopharmaceutical company best known for HIV/AIDS therapies (Biktarvy, Descovy) and hepatitis C drugs, now expanding into oncology and cell therapy (Yescarta, Trodelvy) via its Kite unit."},
+  "VTRS": {"cap": "$22.1B", "what": "Global pharmaceutical company formed from the Mylan/Pfizer Upjohn merger, selling branded, generic, complex-generic and biosimilar medicines (Lipitor, EpiPen, Wixela, Fulphila) worldwide."}
  },
  "sections": {
-  "indices": {"asOf": "2026-12-28", "source": "FMP index quotes (QQQ omitted \u2014 no reliable close found via WebSearch this run)"},
-  "macro": {"asOf": "2026-12-28", "source": "FMP treasury-rates; Fed decision carried forward (no new FOMC in last 7 days)"},
-  "catalysts": {"asOf": "2026-12-28", "source": "WebSearch + FMP company/profile-symbol"}
+  "indices": {"asOf": "2026-12-29", "source": "FMP index quotes (QQQ omitted \u2014 no reliable close found via WebSearch this run)"},
+  "macro": {"asOf": "2026-12-29", "source": "FMP treasury-rates; Fed decision carried forward (no new FOMC in last 7 days)"},
+  "catalysts": {"asOf": "2026-12-29", "source": "WebSearch + FMP company/profile-symbol"}
  },
  "fetchlog": [
   {"id": "fmp.indexes.index-quote.^GSPC", "ok": true},
   {"id": "fmp.indexes.index-quote.^DJI", "ok": true},
   {"id": "fmp.indexes.index-quote.^RUT", "ok": true},
-  {"id": "fmp.indexes.index-quote.^VIX", "ok": true, "note": "ts is a 29 Dec pre-market live print; previousClose used for regime score"},
+  {"id": "fmp.indexes.index-quote.^VIX", "ok": true, "note": "ts is a 30 Dec pre-market live print; previousClose used for regime score"},
   {"id": "fmp.economics.treasury-rates", "ok": true},
-  {"id": "websearch.qqq.quote", "ok": false, "note": "no reliable 28 Dec close found (sources only gave a 24 Dec close, ~0.2% apart) \u2014 tile omitted, carried forward"},
-  {"id": "websearch.catalysts.earnings-sweep", "ok": true, "note": "no new qualifying beat+raise inside the 21-28 Dec window"},
-  {"id": "websearch.catalysts.upgrade-sweep", "ok": true, "note": "no new qualifying upgrade (>15% above price) inside the window"},
-  {"id": "websearch.catalysts.contract-sweep", "ok": true, "note": "Karman and WidePoint found but cap not confirmed $5B+; not used"},
-  {"id": "websearch.catalysts.approval-sweep", "ok": true, "note": "Viatris Kladglo approval (22 Dec) confirmed via two independent outlets; added. Gilead (22 Dec) carried."},
+  {"id": "websearch.qqq.quote", "ok": false, "note": "no reliable 29 Dec close found \u2014 tile omitted, carried forward by the builder"},
+  {"id": "websearch.catalysts.earnings-sweep", "ok": true, "note": "no new qualifying beat+raise inside the 22-29 Dec window"},
+  {"id": "websearch.catalysts.upgrade-sweep", "ok": true, "note": "Micron (Goldman) and Dollar General (Stifel) upgrades surfaced but dates unconfirmed inside window; not used"},
+  {"id": "websearch.catalysts.contract-sweep", "ok": true, "note": "NATO/RTX, Lockheed, Boeing defense awards found but no confirmed single-name dated % reaction; not used"},
+  {"id": "websearch.catalysts.approval-sweep", "ok": true, "note": "no new FDA approval dated inside the 22-29 Dec window; GILD/VTRS (22 Dec) carried, still inside window"},
+  {"id": "websearch.catalysts.index-add-sweep", "ok": true, "note": "Cheniere Energy / Roivant S&P 500 addition effective 21 Dec \u2014 outside the 5-session window; not used"},
   {"id": "fmp.company.profile-symbol.GILD", "ok": true},
   {"id": "fmp.company.profile-symbol.VTRS", "ok": true}
  ],
- "meta": {}
+ "meta": {"lastSession": "2026-12-29"}
 }
