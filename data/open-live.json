@@ -1,84 +1,84 @@
 {
-  "note": "Snapshot taken shortly after the US open. Indices are little changed (SPX/DJI marginally higher, RUT marginally lower); the Cuba-strike selloff from Monday (28 Dec) has continued to fade. Futures were not available this run (no dated, reliable levels found via WebSearch).",
-  "notes": {},
-  "footnotes": [
-    "Futures (ES/NQ/YM/RTY): no dated, reliable levels found via WebSearch this run after repeated attempts (search results returned Dec 2025 lookalikes or undated pages) — omitted rather than invented; the cash indices are already open, limiting the value of a futures read at this point anyway.",
-    "QQQ (NDX proxy): WebSearch cross-check of two sources (a trader-note premarket print ~678.35 and an intraday snapshot ~677.48) agree within ~0.13%; prior close 674.72 per CNBC's quote page (29 Dec close).",
-    "Chip export bill: Trump confirmed (27 Dec, AP via Washington Times) he will not sign the Export Controls Modernization Act, but it becomes law without his signature regardless — this resolves the 'still unresolved' note carried in the previous open-update."
-  ],
-  "indices": [
-    {"id": "SPX", "name": "S&P 500", "px": 7398.32, "pct": 0.06654584, "prev": 7393.4},
-    {"id": "QQQ", "name": "Nasdaq-100 ETF", "px": 677.9, "pct": 0.4714, "prev": 674.72, "proxy": true},
-    {"id": "DJI", "name": "Dow Jones", "px": 50481.41, "pct": 0.05047969, "prev": 50455.94},
-    {"id": "RUT", "name": "Russell 2000", "px": 2679.81673, "pct": -0.24244, "prev": 2686.32943},
-    {"id": "VIX", "name": "Volatility", "px": 15.54, "pct": -0.06430868, "prev": 15.55}
-  ],
-  "futures": {},
-  "quotes": {
-    "AVT": {"px": 75.92, "pct": -0.30204, "vol": 9812.79723, "avgVol": 1283489, "change": -0.23},
-    "ZS": {"px": 310.6687, "pct": 5.77396, "vol": 325627.99673, "avgVol": 3037527, "change": 16.9587},
-    "ETN": {"px": 333.11, "pct": -0.0150078, "vol": 67140, "avgVol": 2565768, "change": -0.05},
-    "META": {"px": 716.34, "pct": -0.79355, "vol": 938833, "avgVol": 19053019, "change": -5.73},
-    "GDDY": {"px": 106.485, "pct": 1.04859, "vol": 18484, "avgVol": 2164316, "change": 1.105},
-    "ITT": {"px": 228.47, "pct": -0.29892, "vol": 3659.22223, "avgVol": 883253, "change": -0.685},
-    "VRSN": {"px": 354.39999, "pct": 1.50365, "vol": 16289, "avgVol": 905012, "change": 5.24999},
-    "PLTR": {"px": 213.575, "pct": 2.41931, "vol": 2588560, "avgVol": 23731861, "change": 5.045},
-    "GOOGL": {"px": 284.42, "pct": -0.39573, "vol": 1879790, "avgVol": 31919480, "change": -1.13},
-    "SNAP": {"px": 5.68, "pct": 1.79211, "vol": 2868910, "avgVol": 37201049, "change": 0.1},
-    "GILD": {"px": 166.94, "pct": 0.63295, "vol": 127276.00419, "avgVol": 6482146, "change": 1.05},
-    "VTRS": {"px": 19.385, "pct": 0.49248, "vol": 159440, "avgVol": 8990000, "change": 0.095},
-    "NOK": {"px": 8.285, "pct": 0.60716, "vol": 2259400.99736, "avgVol": 68316992, "change": 0.05},
-    "GNRC": {"px": 237.7633, "pct": -0.54242, "vol": 17808.69082, "avgVol": 1188435, "change": -1.2967},
-    "LTM": {"px": 50.67, "pct": 1.21854, "vol": 5991.77902, "avgVol": 806288, "change": 0.61},
-    "SNX": {"px": 246.9488, "pct": 1.37887, "vol": 14878.93388, "avgVol": 748328, "change": 3.3588},
-    "NTAP": {"px": 204.85648, "pct": 1.62036, "vol": 24394.67724, "avgVol": 2229479, "change": 3.26648},
-    "NTNX": {"px": 51.305, "pct": 2.16049, "vol": 36812.4434, "avgVol": 2918149, "change": 1.085},
-    "AAOI": {"px": 30.6, "pct": -0.71382, "vol": 787395.73395, "avgVol": 10518309, "change": -0.22},
-    "BB": {"px": 14.0496, "pct": 8.49112, "vol": 7694637, "avgVol": 14748757, "change": 1.0996},
-    "CIEN": {"px": 265.0283, "pct": 0.01445338, "vol": 50249.32875, "avgVol": 2974147, "change": 0.0383},
-    "CSCO": {"px": 138.1, "pct": 2.3342, "vol": 1511749.57222, "avgVol": 21263847, "change": 3.15},
-    "FFIV": {"px": 474.3368, "pct": 3.80042, "vol": 59360.5815, "avgVol": 882414, "change": 17.3668},
-    "FTNT": {"px": 215.74, "pct": 3.71617, "vol": 683273, "avgVol": 5198460, "change": 7.73}
+ "asOf": "Thu 31 Dec 2026 \u00b7 09:42 ET \u00b7 22:47 HK",
+ "note": "Snapshot taken ~11 minutes before the US open (pre-market quotes, not post-open prints). QQQ and ES/NQ/YM/RTY futures could not be confirmed fresh from two reconciling sources this run and are omitted rather than guessed; see footnotes.",
+ "meta": {"schemaVersion": 1},
+ "sections": {
+  "indices": {"asOfUTC": "2026-12-31T14:42:46Z", "source": "FMP index-quote"},
+  "quotes": {"asOfUTC": "2026-12-31T14:44:30Z", "source": "FMP company/profile-symbol"},
+  "news": {"asOfUTC": "2026-12-31T14:50:00Z", "source": "WebSearch"}
+ },
+ "indices": [
+  {"id": "SPX", "name": "S&P 500", "px": 7284.44, "pct": -0.64107, "prev": 7331.44},
+  {"id": "DJI", "name": "Dow Jones", "px": 49609.88, "pct": -0.70579, "prev": 49962.51},
+  {"id": "RUT", "name": "Russell 2000", "px": 2625.9123, "pct": -0.72821, "prev": 2645.1746},
+  {"id": "VIX", "name": "Volatility", "px": 18.15, "pct": 7.90725, "prev": 16.82}
+ ],
+ "quotes": {
+  "AVT": {"px": 75.61, "pct": -1.13755, "vol": 11146.05934, "avgVol": 1280205, "change": -0.87},
+  "ZS": {"px": 306.64, "pct": 0.73918, "vol": 87557.00037, "avgVol": 3040833, "change": 2.25},
+  "ETN": {"px": 325.95001, "pct": -1.56731, "vol": 61253, "avgVol": 2561739, "change": -5.18999},
+  "META": {"px": 699.0873, "pct": -0.8654, "vol": 734883.87129, "avgVol": 18984607, "change": -6.1027},
+  "GDDY": {"px": 105.0658, "pct": -0.39268, "vol": 10067.35582, "avgVol": 2158077, "change": -0.4142},
+  "ITT": {"px": 223.22, "pct": -1.13385, "vol": 9225.44544, "avgVol": 883491, "change": -2.56},
+  "VRSN": {"px": 349.515, "pct": -0.55058, "vol": 9481.75752, "avgVol": 903669, "change": -1.935},
+  "PLTR": {"px": 213.18, "pct": 0.12211, "vol": 1897298, "avgVol": 23558511, "change": 0.26},
+  "GOOGL": {"px": 281.13, "pct": -0.32618, "vol": 1391578.11848, "avgVol": 31925040, "change": -0.92},
+  "SNAP": {"px": 5.79, "pct": -1.86441, "vol": 1141258, "avgVol": 37165083, "change": -0.11},
+  "NOK": {"px": 8.17, "pct": -1.14942, "vol": 1447412, "avgVol": 67947382, "change": -0.09499992},
+  "GNRC": {"px": 234.676, "pct": -1.71462, "vol": 7645.54068, "avgVol": 1186348, "change": -4.094},
+  "LTM": {"px": 49.63, "pct": -1.76168, "vol": 6348, "avgVol": 804938, "change": -0.89},
+  "SNX": {"px": 243.61, "pct": -1.28454, "vol": 23950.7154, "avgVol": 746632, "change": -3.17},
+  "NTAP": {"px": 203.1451, "pct": -1.4098, "vol": 27345.48926, "avgVol": 2225683, "change": -2.9049},
+  "NTNX": {"px": 52.2, "pct": -0.40069, "vol": 59774, "avgVol": 2913152, "change": -0.21},
+  "AAOI": {"px": 29.66, "pct": -1.46179, "vol": 723394.21161, "avgVol": 10477169, "change": -0.44},
+  "BB": {"px": 14.575, "pct": 0.86505, "vol": 6067558, "avgVol": 15162435, "change": 0.125},
+  "CIEN": {"px": 258, "pct": -1.19107, "vol": 53824, "avgVol": 2978327, "change": -3.11},
+  "CSCO": {"px": 137.01, "pct": -0.26933, "vol": 740648.26165, "avgVol": 21357303, "change": -0.37},
+  "FFIV": {"px": 465.79, "pct": -0.00644026, "vol": 32533.03447, "avgVol": 884807, "change": -0.03},
+  "FTNT": {"px": 215.95, "pct": 0.52602, "vol": 328456.38491, "avgVol": 5213805, "change": 1.13}
+ },
+ "notes": {
+  "ZS": "Being acquired by CrowdStrike in an all-stock deal (announced 23 Nov 2026, ~$43.9B, 1.135 CRWD shares per ZS share); its price now largely tracks CRWD via merger arbitrage, not the pinned (6 Oct) technical setup."
+ },
+ "news": [
+  {
+   "tag": "Rates",
+   "top3": false,
+   "title": "Fed minutes lean hawkish; futures slip into year-end",
+   "text": "December FOMC minutes showed a majority of officials favoring further rate hikes in 2027, pressuring futures and pushing the 10-year back toward 5% into the final session of 2026.",
+   "names": [],
+   "sources": [
+    {"t": "CoinCodex", "u": "https://coincodex.com/article/97761/stock-market-today-stock-market-today-dow-sp-500-and-nasdaq-futures-fall-as-fed-minutes-signal-more-rate-hikes-in-2027/"},
+    {"t": "JournalArta", "u": "https://journalarta.com/en/2026/12/31/stock-market-today-dow-and-nasdaq-futures-slipped-on-fed-concerns-and-iran-risks/"}
+   ]
   },
-  "news": [
-    {
-      "tag": "Technology",
-      "top3": true,
-      "title": "Chip-export bill: Trump won't sign it, but it becomes law anyway",
-      "text": "AP reported (27 Dec) that Trump will not sign the Export Controls Modernization Act, reversing his 24 Dec statement that he intended to; the bill still becomes law without his signature since Congress passed it unanimously (331-0 House, unanimous Senate). This resolves the 'still unresolved' swing factor flagged in the previous open-update.",
-      "names": ["PLTR", "GOOGL", "META"],
-      "sources": [
-        {"t": "Washington Times (AP)", "u": "https://www.washingtontimes.com/news/2026/dec/27/donald-trump-says-wont-sign-chips-export-control-bill-become-law/"},
-        {"t": "KUTV", "u": "https://kutv.com/news/nation-world/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him"}
-      ]
-    },
-    {
-      "tag": "Macro",
-      "top3": false,
-      "title": "Cuba-strike selloff continues to fade",
-      "text": "Monday's (28 Dec) US airstrikes on Cuba triggered a muted, thin-holiday-trade selloff (Nasdaq -0.9%, S&P -0.5%, Dow -0.4% at the open that day); cruise lines and airlines were hit hardest, defense names held up. Today's indices are little changed, consistent with that reaction continuing to fade.",
-      "names": [],
-      "sources": [
-        {"t": "Al Jazeera", "u": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike"},
-        {"t": "Euronews", "u": "https://euronews.com/2026/12/28/wall-street-slips-and-dollar-rises-after-us-strikes-on-cuba"}
-      ]
-    },
-    {
-      "tag": "Your names",
-      "top3": false,
-      "title": "No company-specific overnight news confirmed for the watchlist",
-      "text": "Targeted searches for AVT, ZS, ETN, META, GDDY, ITT, VRSN, PLTR, GOOGL, SNAP, GILD, VTRS and the near-miss names (NOK, GNRC, LTM, SNX, NTAP, NTNX, AAOI, BB, CIEN, CSCO, FFIV, FTNT) turned up only stale or undated items; none reconciled as today's news. BB's large move (+8.5%) and several other near-misses showing outsized moves could not be tied to a dated, sourced story this run.",
-      "names": [],
-      "sources": [
-        {"t": "Al Jazeera", "u": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike"}
-      ]
-    }
-  ],
-  "sections": {
-    "indices": {"asOfUTC": "2026-12-30T14:46:00Z", "source": "FMP index-quote"},
-    "futures": {"asOfUTC": null, "source": ""},
-    "quotes": {"asOfUTC": "2026-12-30T14:46:00Z", "source": "FMP company/profile-symbol"},
-    "news": {"asOfUTC": "2026-12-30T14:46:00Z", "source": "web search"}
+  {
+   "tag": "Geopolitical",
+   "top3": false,
+   "title": "Iran risk and oil add to pre-open weakness",
+   "text": "Reports the US is weighing fresh strikes and renewed Strait of Hormuz tension lifted oil and added to the hawkish-Fed drag on futures ahead of the open.",
+   "names": [],
+   "sources": [
+    {"t": "JournalArta", "u": "https://journalarta.com/en/2026/12/31/stock-market-today-dow-and-nasdaq-futures-slipped-on-fed-concerns-and-iran-risks/"},
+    {"t": "Investrade Morning Preview", "u": "https://investrade.com/morning-preview-december-31-2026/"}
+   ]
   },
-  "meta": {"snapshotUTC": "2026-12-30T14:46:00Z"}
+  {
+   "tag": "Technology",
+   "top3": true,
+   "title": "China chip-export law takes effect 1 Jan without Trump's signature",
+   "text": "Trump said he will neither sign nor veto the Export Controls Modernization Act of 2026, letting it become law 1 Jan 2027; China's commerce ministry has threatened countermeasures. This is last week's decision (24-28 Dec), not overnight news, but it is the live driver behind today's tech-sector pressure.",
+   "names": [],
+   "sources": [
+    {"t": "Bloomberg Law", "u": "https://news.bloomberglaw.com/ip-law/trump-signals-hell-allow-china-chip-restrictions-to-take-effect"},
+    {"t": "Euronews", "u": "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill"}
+   ]
+  }
+ ],
+ "footnotes": [
+  "QQQ (NDX proxy) omitted: no same-day pre-market quote could be confirmed from two reconciling WebSearch sources (FMP blocks NDX/QQQ on the free plan).",
+  "Futures (ES/NQ/YM/RTY) omitted: WebSearch sources for Dow/S&P/Nasdaq futures gave inconsistent readings (roughly -0.3% to -0.6%, and in points terms ranging from -10 to -291 for Dow alone depending on source/timestamp), and no source gave a Russell 2000 (RTY) futures figure at all. Per the no-invented-numbers rule, the whole futures section is left out this run rather than publishing a guess.",
+  "Only 3 overnight news items met the 'last 12 hours, dated, two-source' bar; WebSearch returned mostly undated or days-old coverage for the watchlist names and top-3 sectors despite repeated queries. The chip-export-law item is disclosed as last week's decision, included because it is the live driver behind today's tech weakness.",
+  "ZS (Zscaler) is pending acquisition by CrowdStrike (announced 23 Nov 2026) - its technical pick levels from the 6 Oct pinned scan are stale in a way regular price drift does not capture; see note."
+ ]
 }
